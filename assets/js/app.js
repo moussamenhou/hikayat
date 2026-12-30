@@ -106,41 +106,51 @@ function coverSVG(pal, variant) {
 }
 const variants = { lager: 'lager', wohnung: 'wohnung', arzt: 'arzt', amt: 'amt', ausbildung: 'ausbildung', nachbarn: 'nachbarn' };
 
-/* ---------- tts ---------- */
-const tts = {
-  supported: 'speechSynthesis' in window,
-  voice: null,
-  current: null,
+/* ---------- audio ---------- */
+let AUDIO = null;
+async function loadAudio() {
+  if (AUDIO) return AUDIO;
+  try {
+    const r = await fetch('data/audio.json', { cache: 'no-cache' });
+    AUDIO = await r.json();
+  } catch { AUDIO = {}; }
+  return AUDIO;
+}
+
+const player = {
+  el: new Audio(),
   queue: [],
   stop() {
-    if (!this.supported) return;
+    this.el.pause();
+    this.el.onended = null;
+    this.el.onerror = null;
     this.queue = [];
-    window.speechSynthesis.cancel();
-    this.current = null;
-    $$('.sent.playing').forEach((el) => el.classList.remove('playing'));
-  },
-  pick() {
-    if (!this.supported) return null;
-    if (this.voice) return this.voice;
-    const vs = window.speechSynthesis.getVoices();
-    const de = vs.filter((v) => v.lang && v.lang.toLowerCase().startsWith('de'));
-    this.voice = de.find((v) => /de[-_]DE/i.test(v.lang) && /premium|enhanced|natural/i.test(v.name)) || de.find((v) => /de[-_]DE/i.test(v.lang)) || de[0] || null;
-    return this.voice;
-  },
-  say(text, el, rate = state.rate) {
-    if (!this.supported) { toast('هاد الجهاز ما عندوش صوت. تقدر تقرا عادي.'); return; }
-    const v = this.pick();
-    if (!v) { toast('ما كاينش صوت ألماني مثبّت فهاد الجهاز.'); return; }
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = v.lang; u.voice = v; u.rate = rate; u.pitch = 1;
     $$('.sent.playing').forEach((x) => x.classList.remove('playing'));
-    if (el) { el.classList.add('playing'); u.onend = () => el.classList.remove('playing'); u.onerror = () => el.classList.remove('playing'); }
-    this.current = u;
-    window.speechSynthesis.speak(u);
+  },
+  mark(el) {
+    $$('.sent.playing').forEach((x) => x.classList.remove('playing'));
+    if (el) el.classList.add('playing');
+  },
+  playList(els, i = 0) {
+    this.stop();
+    this.queue = els;
+    this.playAt(i);
+  },
+  playAt(i) {
+    const el = this.queue[i];
+    if (!el) { this.mark(null); return; }
+    this.mark(el);
+    const src = el.dataset.audio;
+    if (!src) { toast('ما كاينش صوت لهاد الجملة.'); this.mark(null); return; }
+    this.el.src = src;
+    this.el.playbackRate = state.rate;
+    this.el.onended = () => this.playAt(i + 1);
+    this.el.onerror = () => { toast('الملف الصوتي ما تحمّلش. تحقّق من الإنترنت وعاود.'); this.mark(null); };
+    const p = this.el.play();
+    if (p && p.catch) p.catch(() => { toast('الملف الصوتي ما تحمّلش. تحقّق من الإنترنت وعاود.'); this.mark(null); });
   }
 };
-if ('speechSynthesis' in window) window.speechSynthesis.onvoiceschanged = () => { tts.voice = null; tts.pick(); };
+player.el.preload = 'none';
 
 /* ---------- router ---------- */
 function parseHash() {
@@ -149,7 +159,7 @@ function parseHash() {
   return { view: parts[0] || 'home', a: parts[1], b: parts[2] };
 }
 async function route() {
-  tts.stop();
+  player.stop();
   const { view, a, b } = parseHash();
   const main = $('#main');
   main.className = 'main';
@@ -304,7 +314,7 @@ function markup(text, vm) {
   }).join('');
 }
 
-function readerHTML(data, c, st) {
+function readerHTML(data, c, st, audio) {
   const vm = vocabMap(c.vocab);
   const total = data.chapters.length;
   return `<div class="reader-top">
@@ -322,11 +332,13 @@ function readerHTML(data, c, st) {
       <p class="reader-h1-de" dir="ltr">${esc(c.title_de)}</p>
     </header>
     <article id="article">
-      ${c.paragraphs.map((p, i) => `<div class="par" data-i="${i}">
+      ${c.paragraphs.map((p, i) => {
+        const sents = (audio && audio[`${data.id}/${c.n}`] && audio[`${data.id}/${c.n}`][i]) || splitSentences(p.de);
+        return `<div class="par" data-i="${i}">
         <button class="par-btn" data-play="${i}" aria-label="اسمع الفقرة"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
-        <p class="par-de" dir="ltr">${splitSentences(p.de).map((s) => `<span class="sent" data-t="${esc(s)}">${markup(s, vm)}</span>`).join(' ')}</p>
+        <p class="par-de" dir="ltr">${sents.map((sen, si) => `<span class="sent" data-audio="audio/${data.id}/${c.n}/${i}-${si}.mp3">${markup(sen, vm)}</span>`).join(' ')}</p>
         <p class="par-ar">${esc(p.ar)}</p>
-      </div>`).join('')}
+      </div>`; }).join('')}
     </article>
     <div class="reader-foot">
       <a class="btn btn-ghost btn-sm" href="#/read/${data.id}/${Math.max(1, c.n - 1)}" ${c.n === 1 ? 'aria-disabled="true" style="visibility:hidden"' : ''}>→ الفصل السابق</a>
@@ -408,9 +420,10 @@ async function renderReader(id, n) {
   const data = await story(id);
   const c = data.chapters.find((x) => x.n === n) || data.chapters[0];
   const st = storyState(id);
+  const audio = await loadAudio();
   document.body.classList.add('reading');
   $('#main').className = 'main reader-page';
-  $('#main').innerHTML = readerHTML(data, c, st);
+  $('#main').innerHTML = readerHTML(data, c, st, audio);
   document.documentElement.style.setProperty('--fs-read', FONTS[state.font] + 'rem');
   state.last = { id, n }; save();
 
@@ -427,22 +440,22 @@ async function renderReader(id, n) {
   $('#rbPlus').addEventListener('click', () => setFont(1));
 
   /* rate */
-  const rates = [0.8, 1, 1.15];
+  const rates = [0.85, 1, 1.15];
   $('#rateVal').textContent = state.rate + '×';
   $('#rbRate').addEventListener('click', () => {
     const i = rates.indexOf(state.rate);
     state.rate = rates[(i + 1) % rates.length]; save();
+    player.el.playbackRate = state.rate;
     $('#rateVal').textContent = state.rate + '×';
   });
 
   $('#rbTheme').addEventListener('click', toggleTheme);
 
   /* sentence play */
-  $$('.sent').forEach((s) => s.addEventListener('click', () => tts.say(s.dataset.t, s)));
+  $$('.sent').forEach((el) => el.addEventListener('click', () => player.playList([el], 0)));
   $$('.par-btn').forEach((b) => b.addEventListener('click', () => {
     const p = b.closest('.par');
-    const text = $$('.sent', p).map((s) => s.dataset.t).join(' ');
-    tts.say(text, null);
+    player.playList($$('.sent', p), 0);
   }));
   /* word tooltip */
   let tip;
@@ -461,22 +474,8 @@ async function renderReader(id, n) {
   });
 
   /* chapter play queue */
-  $('#rbPlay').addEventListener('click', () => {
-    const sents = $$('.sent');
-    let i = 0;
-    const step = () => {
-      if (i >= sents.length) return;
-      const el = sents[i++];
-      tts.say(el.dataset.t, el);
-      const u = window.speechSynthesis;
-      const check = setInterval(() => {
-        if (!window.speechSynthesis.speaking) { clearInterval(check); setTimeout(step, 260); }
-      }, 300);
-      setTimeout(() => clearInterval(check), 30000);
-    };
-    step();
-  });
-  $('#rbStop').addEventListener('click', () => tts.stop());
+  $('#rbPlay').addEventListener('click', () => player.playList($$('.sent'), 0));
+  $('#rbStop').addEventListener('click', () => player.stop());
 
   /* vocab save */
   $$('[data-save]').forEach((b) => b.addEventListener('click', () => {
