@@ -8,7 +8,7 @@
       "theme_de": "Arbeit",
       "theme_ar": "العمل",
       "level": "B1",
-      "minutes": 19,
+      "minutes": 15,
       "words": 703,
       "chapters": 5,
       "palette": {
@@ -29,7 +29,7 @@
       "theme_de": "Wohnen",
       "theme_ar": "السكن",
       "level": "B1",
-      "minutes": 19,
+      "minutes": 14,
       "words": 653,
       "chapters": 5,
       "palette": {
@@ -50,7 +50,7 @@
       "theme_de": "Gesundheit",
       "theme_ar": "الصحة",
       "level": "B1",
-      "minutes": 18,
+      "minutes": 14,
       "words": 629,
       "chapters": 5,
       "palette": {
@@ -71,7 +71,7 @@
       "theme_de": "Behörden",
       "theme_ar": "الإدارة",
       "level": "B1",
-      "minutes": 19,
+      "minutes": 14,
       "words": 653,
       "chapters": 5,
       "palette": {
@@ -92,7 +92,7 @@
       "theme_de": "Ausbildung",
       "theme_ar": "التكوين",
       "level": "B1",
-      "minutes": 19,
+      "minutes": 14,
       "words": 678,
       "chapters": 5,
       "palette": {
@@ -113,7 +113,7 @@
       "theme_de": "Alltag",
       "theme_ar": "الحياة اليومية",
       "level": "B1",
-      "minutes": 19,
+      "minutes": 14,
       "words": 676,
       "chapters": 5,
       "palette": {
@@ -125,6 +125,69 @@
       "summary_ar": "رشيد ساكن فدار فدورتموند، وجارو الألماني عيّطو لـ«Grillabend». ما عرفش شنو يجيب، ووصل ف السبعة بالضبط، وبقاو غير هوما بجوج. قصة على الصغيرات اللي كتفرق بين الثقافات، وعلى كيفاش كتولّي جار مزيان.",
       "summary_de": "Rachid wohnt in Dortmund. Sein Nachbar lädt ihn zum Grillabend ein. Er weiß nicht, was er mitbringen soll, kommt punkt sieben, und steht mit dem Nachbarn allein im Garten. Eine Geschichte über kleine kulturelle Unterschiede.",
       "file": "data/s6.json"
+    },
+    {
+      "id": "fuehrerschein",
+      "no": "07",
+      "title_de": "Der Führerschein",
+      "title_ar": "رخصة السياقة",
+      "theme_de": "Mobilität",
+      "theme_ar": "التنقل",
+      "level": "B1",
+      "minutes": 14,
+      "words": 633,
+      "chapters": 5,
+      "palette": {
+        "bg": "#1c2b4a",
+        "ink": "#101a2e",
+        "accent": "#f0d9a8",
+        "paper": "#eef1f7"
+      },
+      "summary_ar": "أيوب بدا الدروس ديال السياقة فألمانيا: الثمن، الأسئلة ديال النظرية، أول درس فالكرهبة، وفشل فالامتحان. قصة على الصبر، على الفلوس، وعلى الفرحة ديال «bestanden».",
+      "summary_de": "Ayoub macht in Deutschland den Führerschein: Kosten, Theorieunterricht, die erste Fahrstunde und ein durchgefallener Prüfungstermin. Eine Geschichte über Geduld, Geld und den Moment, in dem das Wort „bestanden“ fällt.",
+      "file": "data/s7.json"
+    },
+    {
+      "id": "kurs",
+      "no": "08",
+      "title_de": "Der Integrationskurs",
+      "title_ar": "كورس الاندماج",
+      "theme_de": "Sprache",
+      "theme_ar": "اللغة",
+      "level": "B1",
+      "minutes": 14,
+      "words": 666,
+      "chapters": 5,
+      "palette": {
+        "bg": "#4a1f2b",
+        "ink": "#301018",
+        "accent": "#e9c7b0",
+        "paper": "#f6ece9"
+      },
+      "summary_ar": "نادية جاتها ورقة من مكتب الأجانب: خاصها تدوز كورس الاندماج. قسم فيه ناس من عشر بلدان، أستاذة صبورة، عرض قدام القسم، وامتحان B1. قصة على الخوف من الهدرة، وعلى المرة اللي كتلقى فيها صوتك.",
+      "summary_de": "Nadia bekommt einen Brief von der Ausländerbehörde: Sie muss den Integrationskurs besuchen. Ein Kursraum mit Menschen aus zehn Ländern, eine geduldige Lehrerin, ein Vortrag vor der Klasse und die B1-Prüfung.",
+      "file": "data/s8.json"
+    },
+    {
+      "id": "sonntag",
+      "no": "09",
+      "title_de": "Der Sonntag",
+      "title_ar": "الأحد",
+      "theme_de": "Alltag",
+      "theme_ar": "الحياة اليومية",
+      "level": "B1",
+      "minutes": 14,
+      "words": 651,
+      "chapters": 5,
+      "palette": {
+        "bg": "#33302a",
+        "ink": "#1d1b17",
+        "accent": "#e6d3a8",
+        "paper": "#f4f1e8"
+      },
+      "summary_ar": "يوسف فاق نهار الأحد وبغا يشري الخبز، ولكن كلشي مسدود. المكنسة الكهربائية جابت ليه مشكل مع الجار، والمشي فالپارك بدّل ليه النهار. قصة على الصمت الألماني، وعلى كيفاش كتتعلم ترتاح.",
+      "summary_de": "Youssef wacht am Sonntag auf und will Brot kaufen: alles geschlossen. Der Staubsauger bringt ihm Ärger mit dem Nachbarn, und ein Spaziergang im Park verändert den Tag. Eine Geschichte über die deutsche Stille.",
+      "file": "data/s9.json"
     }
   ],
   "updated": "2026-12-30"

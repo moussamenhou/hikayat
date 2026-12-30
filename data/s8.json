@@ -1,0 +1,681 @@
+{
+  "id": "kurs",
+  "no": "08",
+  "title_de": "Der Integrationskurs",
+  "title_ar": "كورس الاندماج",
+  "theme_de": "Sprache",
+  "theme_ar": "اللغة",
+  "level": "B1",
+  "minutes": 14,
+  "words": 666,
+  "palette": {
+    "bg": "#4a1f2b",
+    "ink": "#301018",
+    "accent": "#e9c7b0",
+    "paper": "#f6ece9"
+  },
+  "summary_ar": "نادية جاتها ورقة من مكتب الأجانب: خاصها تدوز كورس الاندماج. قسم فيه ناس من عشر بلدان، أستاذة صبورة، عرض قدام القسم، وامتحان B1. قصة على الخوف من الهدرة، وعلى المرة اللي كتلقى فيها صوتك.",
+  "summary_de": "Nadia bekommt einen Brief von der Ausländerbehörde: Sie muss den Integrationskurs besuchen. Ein Kursraum mit Menschen aus zehn Ländern, eine geduldige Lehrerin, ein Vortrag vor der Klasse und die B1-Prüfung.",
+  "chapters": [
+    {
+      "n": 1,
+      "title_de": "Der Brief",
+      "title_ar": "الورقة",
+      "paragraphs": [
+        {
+          "de": "Der Brief kommt an einem Dienstag. „Sie sind verpflichtet, an einem Integrationskurs teilzunehmen.“ Nadia liest den Satz dreimal. Sie wohnt seit acht Monaten in Bremen und spricht noch wenig Deutsch.",
+          "ar": "الورقة جات نهار الثلاثاء. «نتي ملزمة تتبعي كورس الاندماج.» قرات نادية الجملة ثلاث مرات. ساكنة فبريمن من ثمانية أشهر ومازال كتهدر شوية بالألمانية."
+        },
+        {
+          "de": "Ihr Mann sagt: „Das ist gut. Der Kurs ist kostenlos, wenn du den Antrag richtig machst.“ Nadia ist nicht sicher. Sechs Monate Unterricht, fünf Tage pro Woche, mit Menschen, die sie nicht kennt.",
+          "ar": "راجلها قال: «هادشي مزيان. الكورس مجاني إذا درتي الطلب مزيان.» نادية ماشي متأكدة. ستة أشهر ديال الدرس، خمسة نهارات فالسيمانة، مع ناس ما كتعرفهمش."
+        },
+        {
+          "de": "Am ersten Tag steht sie zehn Minuten zu früh vor dem Gebäude. Sie trägt ein Heft und zwei Stifte. Eine Frau mit grauen Haaren kommt und sagt: „Sie müssen die Neue sein. Ich bin Frau Sommer.“",
+          "ar": "أول نهار وقفات عشر دقايق بكري قدّام البناية. ماسكة كرّاسة وجوج ستيلوات. جات وحدة شعرها رمادي وقالت: «نتي الجديدة، صحيح؟ أنا مدام زومر.»"
+        },
+        {
+          "de": "Im Raum sitzen zwölf Leute aus zehn Ländern. Ein Mann aus Syrien, eine Frau aus der Türkei, zwei Brüder aus Eritrea. Alle haben dasselbe Problem: Sie wollen sprechen, aber sie haben Angst, Fehler zu machen.",
+          "ar": "فالبيت قاعدين اثناش واحد من عشر بلدان. راجل من سوريا، مرا من تركيا، جوج خوت من إريتريا. كلهم عندهم نفس المشكل: باغيين يهدرو، ولكن خايفين يغلطو."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "verpflichtet sein",
+          "ar": "يكون ملزم"
+        },
+        {
+          "de": "teilnehmen an",
+          "ar": "يشارك فـ"
+        },
+        {
+          "de": "der Integrationskurs",
+          "ar": "كورس الاندماج"
+        },
+        {
+          "de": "kostenlos",
+          "ar": "مجاني"
+        },
+        {
+          "de": "der Antrag",
+          "ar": "الطلب"
+        },
+        {
+          "de": "der Unterricht",
+          "ar": "الدرس"
+        },
+        {
+          "de": "zu früh",
+          "ar": "بكري"
+        },
+        {
+          "de": "das Gebäude",
+          "ar": "البناية"
+        },
+        {
+          "de": "die Angst",
+          "ar": "الخوف"
+        },
+        {
+          "de": "der Fehler",
+          "ar": "الغلطة"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Ich wohne seit acht Monaten in Bremen»",
+        "body_ar": "مع seit كتستعمل الداتيف: seit acht Monaten، seit einem Jahr. والفعل كيكون فالحاضر حيت الحالة مازالة كاينة.",
+        "examples": [
+          {
+            "de": "Sie wohnt seit acht Monaten in Bremen.",
+            "ar": "ساكنة فبريمن من ثمانية أشهر."
+          },
+          {
+            "de": "Ich lerne seit einem Jahr Deutsch.",
+            "ar": "كنتعلم الألمانية من عام."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Warum bekommt Nadia den Brief?",
+          "q_ar": "علاش جاتها الورقة؟",
+          "options": [
+            "Sie muss einen Integrationskurs machen",
+            "Sie hat eine Strafe bekommen",
+            "Sie braucht einen neuen Pass"
+          ],
+          "answer": 0,
+          "why_ar": "الورقة كتقول بلي ملزمة بكورس الاندماج."
+        },
+        {
+          "q_de": "Wie lange dauert der Kurs?",
+          "q_ar": "شحال كيدوم الكورس؟",
+          "options": [
+            "Sechs Monate",
+            "Zwei Wochen",
+            "Drei Jahre"
+          ],
+          "answer": 0,
+          "why_ar": "ستة أشهر، خمسة نهارات فالسيمانة."
+        },
+        {
+          "q_de": "Was haben alle im Kurs gemeinsam?",
+          "q_ar": "شنو كيجمع كل الناس فالكورس؟",
+          "options": [
+            "Sie wollen sprechen, aber haben Angst vor Fehlern",
+            "Sie sind alle aus Syrien",
+            "Sie sprechen schon perfekt"
+          ],
+          "answer": 0,
+          "why_ar": "كلهم باغيين يهدرو وخايفين يغلطو."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_de": "Fehler sind erlaubt",
+      "title_ar": "الغلطة مسموحة",
+      "paragraphs": [
+        {
+          "de": "Frau Sommer schreibt einen Satz an die Tafel: „Fehler sind Beweise, dass du lernst.“ Dann sagt sie: „In diesem Raum lacht niemand über einen Fehler. Wenn jemand lacht, geht er raus.“",
+          "ar": "كتبات مدام زومر جملة على التابلوه: «الغلطات دليل بلي كتتعلم.» من بعد قالت: «فهاد البيت حتى واحد ما كيضحك على غلطة. اللي كيضحك كيخرج.»"
+        },
+        {
+          "de": "In der ersten Woche spricht Nadia kaum. Sie schreibt alles mit und wiederholt die Sätze zu Hause vor dem Spiegel. Ihr Mann hört zu und verbessert sie manchmal. Das nervt sie, aber es hilft.",
+          "ar": "فالسيمانة الأولى بصعوبة كتهدر نادية. كتكتب كلشي وكتعاود الجمل فالدار قدّام المرايا. راجلها كيسمعها وكيصلّح ليها شي مرات. هادشي كيضّايقها، ولكن كيعاون."
+        },
+        {
+          "de": "In der dritten Woche fragt Frau Sommer sie direkt: „Nadia, was hast du am Wochenende gemacht?“ Nadia sagt drei Sätze, mit Fehlern. Die Klasse hört zu. Niemand lacht. Frau Sommer sagt: „Gut. Und jetzt im Perfekt.“",
+          "ar": "فالسيمانة الثالثة سولاتها مدام زومر نيشان: «نادية، شنو درتي فالويكاند؟» قالت نادية ثلاثة جمل، بغلطات. القسم كيسمع. حتى واحد ما ضحك. مدام زومر قالت: «مزيان. ودابا فالماضي.»"
+        },
+        {
+          "de": "Am Abend merkt Nadia, dass sie zum ersten Mal im Kurs laut gesprochen hat, ohne dass ihr Herz schnell geworden ist. Sie schreibt in ihr Heft: „Heute habe ich drei Sätze gesagt. Das ist nicht viel. Aber es ist ein Anfang.“",
+          "ar": "بالليل حسّات نادية بلي أول مرة هدرات بالعالي فالكورس بلا ما يدق قلبها. كتبات فكرّاستها: «اليوم قلت ثلاثة جمل. ماشي بزاف. ولكنها بداية.»"
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Tafel",
+          "ar": "التابلوه"
+        },
+        {
+          "de": "der Beweis",
+          "ar": "الدليل"
+        },
+        {
+          "de": "lachen über",
+          "ar": "يضحك على"
+        },
+        {
+          "de": "mit schreiben",
+          "ar": "يكتب مع"
+        },
+        {
+          "de": "wiederholen",
+          "ar": "يعاود"
+        },
+        {
+          "de": "verbessern",
+          "ar": "يصلّح"
+        },
+        {
+          "de": "nerven",
+          "ar": "يضّايق / يزعّج"
+        },
+        {
+          "de": "helfen",
+          "ar": "يعاون"
+        },
+        {
+          "de": "das Wochenende",
+          "ar": "الويكاند"
+        },
+        {
+          "de": "der Anfang",
+          "ar": "البداية"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الماضي القريب (Perfekt) مع haben",
+        "body_ar": "فالهدرة على الويكاند كتستعمل Perfekt: «Ich habe gearbeitet», «Ich habe gekocht», «Ich bin gefahren». الأفعال اللي كتاخد sein هي اللي كتدل على الحركة ولا التبديل.",
+        "examples": [
+          {
+            "de": "Was hast du am Wochenende gemacht?",
+            "ar": "شنو درتي فالويكاند؟"
+          },
+          {
+            "de": "Ich habe gekocht und einen Film gesehen.",
+            "ar": "طيّبت وشفت فيلم."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was steht an der Tafel?",
+          "q_ar": "شنو مكتوب فالتابلوه؟",
+          "options": [
+            "Fehler sind Beweise, dass du lernst",
+            "Hausaufgaben bis Montag",
+            "Deutsch ist schwer"
+          ],
+          "answer": 0,
+          "why_ar": "هاد الجملة كتباتها الأستاذة."
+        },
+        {
+          "q_de": "Wie übt Nadia zu Hause?",
+          "q_ar": "كيفاش كتتمرّن نادية فالدار؟",
+          "options": [
+            "Sie wiederholt Sätze vor dem Spiegel",
+            "Sie sieht fern",
+            "Sie schreibt Briefe"
+          ],
+          "answer": 0,
+          "why_ar": "كتعاود الجمل قدّام المرايا."
+        },
+        {
+          "q_de": "Was schreibt sie am Abend in ihr Heft?",
+          "q_ar": "شنو كتبات بالليل فكرّاستها؟",
+          "options": [
+            "Heute habe ich drei Sätze gesagt. Das ist ein Anfang.",
+            "Ich will den Kurs verlassen.",
+            "Deutsch ist zu schwer."
+          ],
+          "answer": 0,
+          "why_ar": "كتبات بلي قالت ثلاثة جمل وهادشي بداية."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_de": "Der Vortrag",
+      "title_ar": "العرض",
+      "paragraphs": [
+        {
+          "de": "In der fünften Woche sagt Frau Sommer: „Jeder hält einen Vortrag. Fünf Minuten über ein Thema, das euch wichtig ist.“ Nadia erschrickt. Fünf Minuten allein vor zwölf Menschen, auf Deutsch.",
+          "ar": "فالسيمانة الخامسة قالت مدام زومر: «كل واحد غادي يدير عرض. خمسة دقايق على موضوع مهم ليه.» تخلّعات نادية. خمسة دقايق بوحدها قدّام اثناش واحد، بالألمانية."
+        },
+        {
+          "de": "Sie wählt ein Thema, das sie kennt: „Meine Stadt in Marokko“. Sie schreibt den Text auf, lernt ihn auswendig und übt mit dem Handy. Ihre Tochter filmt sie und lacht: „Mama, du sprichst wie eine Lehrerin.“",
+          "ar": "ختارات موضوع كتعرفو: «مدينتي فالمغرب». كتبات النص، حفظاتو، وتمرّنات بالتيليفون. بنتها صوّرتها وضحكت: «ماما، كتهدري بحال شي أستاذة.»"
+        },
+        {
+          "de": "Am Tag des Vortrags zittern ihre Hände. Sie schaut auf ihr Blatt, dann in die Gesichter. Ein Mann nickt ihr zu. Sie legt das Blatt weg und spricht frei, langsam, mit Fehlern.",
+          "ar": "نهار العرض يدينها كانو كترتعشو. شافت فالورقة، من بعد فالوجوه. راجل هزّ ليها راسو. حطّات الورقة وهدرات بلاها، بشوية، بغلطات."
+        },
+        {
+          "de": "Als sie fertig ist, klatscht die Klasse. Frau Sommer sagt: „Nadia, das war der beste Vortrag des Tages. Nicht wegen der Grammatik. Wegen der Ruhe.“ Nadia setzt sich und merkt, dass sie weint.",
+          "ar": "ملي سالات، صفّق القسم. مدام زومر قالت: «نادية، هادا أحسن عرض فاليوم. ماشي من ناحية القواعد. من ناحية الهدوء.» قعدات نادية وحسّات بلي كتّبكي."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "der Vortrag",
+          "ar": "العرض"
+        },
+        {
+          "de": "erschrecken",
+          "ar": "يتخلّع"
+        },
+        {
+          "de": "wählen",
+          "ar": "يختار"
+        },
+        {
+          "de": "auswendig lernen",
+          "ar": "يحفظ"
+        },
+        {
+          "de": "filmen",
+          "ar": "يصوّر"
+        },
+        {
+          "de": "der Tag des Vortrags",
+          "ar": "نهار العرض"
+        },
+        {
+          "de": "das Blatt",
+          "ar": "الورقة"
+        },
+        {
+          "de": "frei sprechen",
+          "ar": "يهدر بلا ورقة"
+        },
+        {
+          "de": "klatschen",
+          "ar": "يصفّق"
+        },
+        {
+          "de": "die Ruhe",
+          "ar": "الهدوء"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الجملة الثانوية مع weil وwegen",
+        "body_ar": "«weil» + فعل فالأخير: «weil die Grammatik nicht perfekt war». و«wegen» + اسم فالداتيف: «wegen der Grammatik». الجوج كيعطيو السبب.",
+        "examples": [
+          {
+            "de": "Das war gut, weil du ruhig gesprochen hast.",
+            "ar": "كان مزيان حيت هدرتي بهدوء."
+          },
+          {
+            "de": "Nicht wegen der Grammatik.",
+            "ar": "ماشي بسبب القواعد."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Wie lang muss der Vortrag sein?",
+          "q_ar": "شحال خاصو يدوم العرض؟",
+          "options": [
+            "Fünf Minuten",
+            "Zwanzig Minuten",
+            "Eine Minute"
+          ],
+          "answer": 0,
+          "why_ar": "خمسة دقايق."
+        },
+        {
+          "q_de": "Welches Thema wählt Nadia?",
+          "q_ar": "أشمن موضوع ختارات نادية؟",
+          "options": [
+            "Meine Stadt in Marokko",
+            "Meine Arbeit",
+            "Deutsche Grammatik"
+          ],
+          "answer": 0,
+          "why_ar": "«مدينتي فالمغرب»."
+        },
+        {
+          "q_de": "Warum war der Vortrag gut?",
+          "q_ar": "علاش كان العرض مزيان؟",
+          "options": [
+            "Wegen der Ruhe, nicht wegen der Grammatik",
+            "Weil sie alles vorgelesen hat",
+            "Weil sie schnell gesprochen hat"
+          ],
+          "answer": 0,
+          "why_ar": "الأستاذة قالت: من ناحية الهدوء ماشي القواعد."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_de": "Die Prüfung",
+      "title_ar": "الامتحان",
+      "paragraphs": [
+        {
+          "de": "Sechs Monate später sitzt Nadia in einem Prüfungsraum. Die B1-Prüfung hat vier Teile: Hören, Lesen, Schreiben und Sprechen. Sie hat jeden Abend geübt, auch wenn sie müde war.",
+          "ar": "ستة أشهر من بعد قعدات نادية فبيت الامتحان. امتحان B1 فيه أربعة أجزاء: السمع، القراءة، الكتابة، والهدرة. تمرّنات كل عشية، حتى ملي كانت عييّانة."
+        },
+        {
+          "de": "Beim Hören versteht sie fast alles. Beim Lesen ist ein Text über Mietverträge, und sie erinnert sich an den Brief von damals. Beim Schreiben muss sie eine E-Mail an eine Freundin schreiben, formell und freundlich.",
+          "ar": "فالسمع فهمات تقريباً كلشي. فالقراءة كان نص على عقود الكرا، وتفكّرت الورقة ديال ديك المرة. فالكتابة خاصها تكتب إيميل لصاحبتها، رسمي وطيب."
+        },
+        {
+          "de": "Beim Sprechen sitzt sie mit zwei anderen Prüflingen an einem Tisch. Die Aufgabe: „Planen Sie zusammen ein Fest.“ Nadia schlägt vor: „Wir können am Samstag feiern, weil alle Zeit haben.“ Die Prüferin nickt.",
+          "ar": "فالهدرة قعدات مع جوج ممتحنين آخرين على طاولة. المهمة: «خططو بجوج حفلة.» اقترحات نادية: «نقدرو نديروها نهار السبت، حيت كلشي عندو الوقت.» هزّات الممتحنة راسها."
+        },
+        {
+          "de": "Draußen wartet ihr Mann. „Und?“ fragt er. „Ich weiß es nicht“, sagt sie. Und dann sagt sie einen Satz, den sie vor sechs Monaten nicht sagen konnte: „Ich habe alles verstanden. Alles.“",
+          "ar": "برّا كان كيتسنّاها راجلها. «و؟» سول. «ما عرفتش،» قالت. ومن بعد قالت جملة ما كانتش قادرة تقولها ستة أشهر هادي: «فهمت كلشي. كلشي.»"
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Prüfung",
+          "ar": "الامتحان"
+        },
+        {
+          "de": "der Teil",
+          "ar": "الجزء"
+        },
+        {
+          "de": "das Hören",
+          "ar": "السمع"
+        },
+        {
+          "de": "das Lesen",
+          "ar": "القراءة"
+        },
+        {
+          "de": "das Schreiben",
+          "ar": "الكتابة"
+        },
+        {
+          "de": "das Sprechen",
+          "ar": "الهدرة"
+        },
+        {
+          "de": "sich erinnern an",
+          "ar": "يتفكّر"
+        },
+        {
+          "de": "formell",
+          "ar": "رسمي"
+        },
+        {
+          "de": "der Prüfling",
+          "ar": "الممتحن"
+        },
+        {
+          "de": "vorschlagen",
+          "ar": "يقترح"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Wir können am Samstag feiern» — können + الفعل فالأخير",
+        "body_ar": "ملي كتقترح، كتستعمل können ولا sollten + الفعل فآخر الجملة: «Wir können am Samstag feiern.» هادي صيغة مؤدبة ومفيدة فالإدارة والخبار.",
+        "examples": [
+          {
+            "de": "Wir können am Samstag feiern.",
+            "ar": "نقدرو نديرو الحفلة نهار السبت."
+          },
+          {
+            "de": "Wir sollten früher anfangen.",
+            "ar": "خاصنا نبداو بكري."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Wie viele Teile hat die B1-Prüfung?",
+          "q_ar": "شحال من جزء فامتحان B1؟",
+          "options": [
+            "Vier",
+            "Zwei",
+            "Sechs"
+          ],
+          "answer": 0,
+          "why_ar": "السمع، القراءة، الكتابة، الهدرة."
+        },
+        {
+          "q_de": "Was muss sie beim Schreiben machen?",
+          "q_ar": "شنو خاصها تكتب؟",
+          "options": [
+            "Eine E-Mail an eine Freundin",
+            "Einen Lebenslauf",
+            "Einen Vertrag"
+          ],
+          "answer": 0,
+          "why_ar": "إيميل لصاحبتها."
+        },
+        {
+          "q_de": "Was sagt sie am Ende zu ihrem Mann?",
+          "q_ar": "شنو قالت لراجلها فالأخير؟",
+          "options": [
+            "Ich habe alles verstanden.",
+            "Ich will nach Hause.",
+            "Die Prüfung war zu schwer."
+          ],
+          "answer": 0,
+          "why_ar": "قالت: «فهمت كلشي.»"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_de": "Das Zertifikat",
+      "title_ar": "الشهادة",
+      "paragraphs": [
+        {
+          "de": "Der Brief kommt sechs Wochen später. Nadia öffnet ihn im Treppenhaus, weil sie nicht warten kann. „Sie haben die Prüfung bestanden: B1, mit 89 von 100 Punkten.“ Sie setzt sich auf die Treppe.",
+          "ar": "الورقة جات ستة أسابيع من بعد. حلّاتها نادية فالدرج حيت ما قدراتش تتسنّى. «نجحتي فالامتحان: B1، ب 89 من 100 نقطة.» قعدات على الدرج."
+        },
+        {
+          "de": "Mit dem Zertifikat kann sie sich für eine Ausbildung bewerben, einen Antrag auf Niederlassung stellen und bei der Arbeit mehr sprechen. Es ist nur ein Papier. Aber es ist ein Papier, das Türen öffnet.",
+          "ar": "بالشهادة تقدر تترشّح لتكوين مهني، تدير طلب الإقامة الدائمة، وتهدر أكثر فالخدمة. ماهي غير ورقة. ولكنها ورقة كتحلّ بيبان."
+        },
+        {
+          "de": "Frau Sommer schreibt ihr eine Nachricht: „Ich habe es gesehen. Ich bin stolz auf dich. Und ich vermisse deine Vorträge.“ Nadia antwortet mit einem Foto vom Zertifikat und einem Satz mit drei Fehlern.",
+          "ar": "مدام زومر صيفطات ليها رسالة: «شفت الخبر. أنا فخورة بيك. وكنت وحشتيني العروض ديالك.» جاوبات نادية بتصويرة الشهادة وبجملة فيها ثلاثة غلطات."
+        },
+        {
+          "de": "Am Abend kocht sie für ihre Familie und ruft ihre Mutter an. „Mama, ich habe es geschafft.“ Ihre Mutter sagt: „Ich wusste es. Du warst immer die, die nicht aufgegeben hat.“",
+          "ar": "بالليل طيّبات لعائلتها وعيّطات لمو. «أمي، وصلت.» مو قالت: «كنت عارفة. دايماً كنتي هي اللي ما كتسلمش.»"
+        }
+      ],
+      "vocab": [
+        {
+          "de": "das Zertifikat",
+          "ar": "الشهادة"
+        },
+        {
+          "de": "bestehen",
+          "ar": "ينجح"
+        },
+        {
+          "de": "die Punkte",
+          "ar": "النقاط"
+        },
+        {
+          "de": "sich bewerben",
+          "ar": "يترشّح"
+        },
+        {
+          "de": "der Antrag auf Niederlassung",
+          "ar": "طلب الإقامة الدائمة"
+        },
+        {
+          "de": "das Papier",
+          "ar": "الورقة"
+        },
+        {
+          "de": "Türen öffnen",
+          "ar": "يحلّ بيبان"
+        },
+        {
+          "de": "stolz auf",
+          "ar": "فخور بـ"
+        },
+        {
+          "de": "vermissen",
+          "ar": "يتوحّش"
+        },
+        {
+          "de": "aufgeben",
+          "ar": "يسلّم / يستسلم"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Ich bin stolz auf dich» — حروف الجر مع المشاعر",
+        "body_ar": "بعض المشاعر كتجي مع حرف جر ثابت: stolz auf (+ Akk.)، Angst vor (+ Dat.)، zufrieden mit (+ Dat.). خاصك تحفظهم مع بعضهم.",
+        "examples": [
+          {
+            "de": "Ich bin stolz auf dich.",
+            "ar": "أنا فخورة بيك."
+          },
+          {
+            "de": "Sie hat Angst vor der Prüfung.",
+            "ar": "خايفة من الامتحان."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Wie viele Punkte hat Nadia?",
+          "q_ar": "شحال من نقطة جابت نادية؟",
+          "options": [
+            "89 von 100",
+            "50 von 100",
+            "100 von 100"
+          ],
+          "answer": 0,
+          "why_ar": "89 من 100."
+        },
+        {
+          "q_de": "Was kann sie mit dem Zertifikat machen?",
+          "q_ar": "شنو تقدر تدير بالشهادة؟",
+          "options": [
+            "Sich für eine Ausbildung bewerben",
+            "Sofort Lehrerin werden",
+            "Ohne Prüfung studieren"
+          ],
+          "answer": 0,
+          "why_ar": "تقدر تترشّح لتكوين مهني."
+        },
+        {
+          "q_de": "Was sagt ihre Mutter?",
+          "q_ar": "شنو قالت مو؟",
+          "options": [
+            "Du warst immer die, die nicht aufgegeben hat.",
+            "Das war Glück.",
+            "Warum so spät?"
+          ],
+          "answer": 0,
+          "why_ar": "قالت ليها دايماً كنتي اللي ما كتسلمش."
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "q_de": "Was ist ein Integrationskurs?",
+      "q_ar": "شنو هو كورس الاندماج؟",
+      "options": [
+        "Ein Deutschkurs mit Landeskunde für Zugewanderte",
+        "Ein Sportkurs",
+        "Ein Kurs für den Führerschein"
+      ],
+      "answer": 0,
+      "why_ar": "كورس ألمانية ومعرفة بالبلاد للمهاجرين."
+    },
+    {
+      "q_de": "Wie lange dauert der Kurs in der Geschichte?",
+      "q_ar": "شحال دام الكورس فالقصة؟",
+      "options": [
+        "Sechs Monate",
+        "Zwei Jahre",
+        "Einen Monat"
+      ],
+      "answer": 0,
+      "why_ar": "ستة أشهر."
+    },
+    {
+      "q_de": "Was sagt Frau Sommer über Fehler?",
+      "q_ar": "شنو قالت مدام زومر على الغلطات؟",
+      "options": [
+        "Fehler sind Beweise, dass du lernst",
+        "Fehler sind gefährlich",
+        "Fehler sind verboten"
+      ],
+      "answer": 0,
+      "why_ar": "الغلطات دليل على التعلم."
+    },
+    {
+      "q_de": "Ergänze: Sie wohnt ___ acht Monaten in Bremen.",
+      "q_ar": "كمّل: ساكنة فبريمن ___ ثمانية أشهر.",
+      "options": [
+        "seit",
+        "vor",
+        "für"
+      ],
+      "answer": 0,
+      "why_ar": "مع المدة اللي بدات: seit + داتيف."
+    },
+    {
+      "q_de": "Ergänze: Ich bin stolz ___ dich.",
+      "q_ar": "كمّل: أنا فخورة ___",
+      "options": [
+        "auf",
+        "von",
+        "an"
+      ],
+      "answer": 0,
+      "why_ar": "stolz auf + أكوساتيف."
+    },
+    {
+      "q_de": "Welches Wort passt? Sie hat die Prüfung ___.",
+      "q_ar": "أشمن كلمة كتمشي؟ نجحات فالامتحان.",
+      "options": [
+        "bestanden",
+        "verloren",
+        "vergessen"
+      ],
+      "answer": 0,
+      "why_ar": "«bestehen» = ينجح."
+    },
+    {
+      "q_de": "Was bedeutet „aufgeben“?",
+      "q_ar": "شنو كتعني «aufgeben»؟",
+      "options": [
+        "يستسلم / يسلّم",
+        "يبدا",
+        "يعاود"
+      ],
+      "answer": 0,
+      "why_ar": "كتعني يتخلى / يستسلم."
+    },
+    {
+      "q_de": "Was ist die Botschaft der Geschichte?",
+      "q_ar": "شنو رسالة القصة؟",
+      "options": [
+        "Sprechen lernt man durch Sprechen, mit Fehlern",
+        "Nur perfekte Sätze sind gut",
+        "Man soll im Kurs schweigen"
+      ],
+      "answer": 0,
+      "why_ar": "الهدرة كتتعلم بالهدرة، بالغلطات."
+    }
+  ]
+}

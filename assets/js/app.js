@@ -93,7 +93,22 @@ function coverSVG(pal, variant) {
       <path d="M10 130h26l8-22 10 44 9-30 7 8h80"/></g>`,
     nachbarn: `<g stroke="${a}" stroke-width="1.1" opacity=".34" fill="none">
       <path d="M18 160h84"/><path d="M34 160c0-16 8-26 8-26s8 10 8 26"/><path d="M58 160c0-16 8-26 8-26s8 10 8 26"/>
-      <circle cx="42" cy="108" r="3"/><circle cx="60" cy="94" r="2.5"/><circle cx="78" cy="112" r="2"/></g>`
+      <circle cx="42" cy="108" r="3"/><circle cx="60" cy="94" r="2.5"/><circle cx="78" cy="112" r="2"/></g>`,
+    fuehrerschein: `<g stroke="${a}" stroke-width="1.1" opacity=".36" fill="none">
+      <path d="M30 40c14 18 6 40-2 60s-14 42 2 66"/>
+      <path d="M74 40c-14 18-6 40 2 60s14 42-2 66"/>
+      <path d="M52 60v12M52 84v12M52 108v12M52 132v12"/>
+      <circle cx="60" cy="186" r="13"/><circle cx="60" cy="186" r="4"/></g>`,
+    kurs: `<g stroke="${a}" stroke-width="1.1" opacity=".34" fill="none">
+      <rect x="14" y="52" width="92" height="74" rx="4"/>
+      <path d="M22 72h56M22 88h44M22 104h62"/>
+      <path d="M30 150h44a10 10 0 0 1 10 10v6H40a10 10 0 0 1-10-10z"/>
+      <circle cx="94" cy="176" r="7"/><circle cx="76" cy="184" r="5"/></g>`,
+    sonntag: `<g stroke="${a}" stroke-width="1.1" opacity=".34" fill="none">
+      <path d="M60 30a26 26 0 0 1 26 26H34a26 26 0 0 1 26-26z"/>
+      <path d="M60 16v-8M32 34l-6-6M88 34l6-6"/>
+      <path d="M10 118h100M10 150h100"/>
+      <path d="M26 118v-16h20v16M74 118v-22h22v22"/></g>`
   };
   return `<svg viewBox="0 0 120 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
     <defs><radialGradient id="g${variant}" cx="70%" cy="18%" r="90%">
@@ -104,7 +119,7 @@ function coverSVG(pal, variant) {
     ${motifs[variant] || ''}
   </svg>`;
 }
-const variants = { lager: 'lager', wohnung: 'wohnung', arzt: 'arzt', amt: 'amt', ausbildung: 'ausbildung', nachbarn: 'nachbarn' };
+const variants = { lager: 'lager', wohnung: 'wohnung', arzt: 'arzt', amt: 'amt', ausbildung: 'ausbildung', nachbarn: 'nachbarn', fuehrerschein: 'fuehrerschein', kurs: 'kurs', sonntag: 'sonntag' };
 
 /* ---------- audio ---------- */
 let AUDIO = null;
@@ -212,6 +227,14 @@ function cardHTML(s) {
 }
 function renderHome() {
   const main = $('#main');
+  const chapters = STORIES.reduce((n, s) => n + s.chapters, 0);
+  const words = STORIES.reduce((n, s) => n + s.words, 0);
+  const setStat = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  setStat('statStories', STORIES.length);
+  setStat('statChapters', chapters);
+  setStat('statWords', words.toLocaleString('en-US'));
+  const note = document.getElementById('shelfNote');
+  if (note) note.textContent = `${STORIES.length} قصص · ${chapters} فصل · ${words.toLocaleString('en-US')} كلمة ألمانية`;
   const shelf = $('#shelf');
   if (shelf && STORIES.length) {
     shelf.innerHTML = STORIES.map(cardHTML).join('');

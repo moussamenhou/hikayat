@@ -1,0 +1,681 @@
+{
+  "id": "sonntag",
+  "no": "09",
+  "title_de": "Der Sonntag",
+  "title_ar": "الأحد",
+  "theme_de": "Alltag",
+  "theme_ar": "الحياة اليومية",
+  "level": "B1",
+  "minutes": 14,
+  "words": 651,
+  "palette": {
+    "bg": "#33302a",
+    "ink": "#1d1b17",
+    "accent": "#e6d3a8",
+    "paper": "#f4f1e8"
+  },
+  "summary_ar": "يوسف فاق نهار الأحد وبغا يشري الخبز، ولكن كلشي مسدود. المكنسة الكهربائية جابت ليه مشكل مع الجار، والمشي فالپارك بدّل ليه النهار. قصة على الصمت الألماني، وعلى كيفاش كتتعلم ترتاح.",
+  "summary_de": "Youssef wacht am Sonntag auf und will Brot kaufen: alles geschlossen. Der Staubsauger bringt ihm Ärger mit dem Nachbarn, und ein Spaziergang im Park verändert den Tag. Eine Geschichte über die deutsche Stille.",
+  "chapters": [
+    {
+      "n": 1,
+      "title_de": "Alles ist zu",
+      "title_ar": "كلشي مسدود",
+      "paragraphs": [
+        {
+          "de": "Es ist Sonntag, neun Uhr. Youssef zieht seine Jacke an und geht zur Bäckerei an der Ecke. Die Tür ist zu. Kein Licht, kein Schild, nichts. Er schaut auf sein Handy: Sonntag, richtig.",
+          "ar": "نهار الأحد، التسعة. لبس يوسف الجاكيط ديالو ومشى للمخبزة اللي فالزاوية. الباب مسدود. لا ضو، لا لافتة، والو. شاف فالتيليفون: الأحد، صحيح."
+        },
+        {
+          "de": "Er geht weiter zum Supermarkt. Auch zu. Die Apotheke? Zu. Der Friseur? Zu. Die ganze Straße ist still, als wäre sie ausgeschaltet. In seiner Stadt in Marokko wäre jetzt alles voll.",
+          "ar": "مشى للسوبرمارشي. حتى هو مسدود. الفارماسيان؟ مسدود. الحجّام؟ مسدود. الشارع كامل هادي، بحال إلا طفاوه. فمدينتو فالمغرب، دابا كلشي عامر."
+        },
+        {
+          "de": "Er setzt sich auf eine Bank und ruft seinen Freund an. „Warum ist alles zu?“ Sein Freund lacht. „Weil Sonntag ist. In Deutschland darf man sonntags nicht arbeiten. Das ist ein Gesetz, kein Zufall.“",
+          "ar": "قعد على بنكة وعيّط على صاحبو. «علاش كلشي مسدود؟» ضحك صاحبو. «حيت الأحد. فألمانيا ما كاينش الخدمة نهار الأحد. هادا قانون، ماشي صدفة.»"
+        },
+        {
+          "de": "Youssef versteht die Worte, aber nicht das Gefühl. Ein Tag, an dem nichts geht. Er denkt an seine Mutter, die samstags und sonntags im Laden stand. Für sie wäre dieser Tag ein Geschenk gewesen.",
+          "ar": "يوسف فهم الكلمات، ولكن ماشي الإحساس. نهار كامل والو ما كيمشي. فكّر فمو، اللي كانت كتوقف فالحانوت السبت والأحد. عندها كان هاد النهار يكون هدية."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Bäckerei",
+          "ar": "المخبزة"
+        },
+        {
+          "de": "die Ecke",
+          "ar": "الزاوية"
+        },
+        {
+          "de": "geschlossen",
+          "ar": "مسدود"
+        },
+        {
+          "de": "das Schild",
+          "ar": "اللافتة"
+        },
+        {
+          "de": "ausgeschaltet",
+          "ar": "مطفي"
+        },
+        {
+          "de": "die Bank",
+          "ar": "البنكة"
+        },
+        {
+          "de": "das Gesetz",
+          "ar": "القانون"
+        },
+        {
+          "de": "der Zufall",
+          "ar": "الصدفة"
+        },
+        {
+          "de": "das Gefühl",
+          "ar": "الإحساس"
+        },
+        {
+          "de": "das Geschenk",
+          "ar": "الهدية"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«als wäre sie ausgeschaltet» — التشبيه",
+        "body_ar": "باش تقول «بحال إلا»، كتستعمل als + Konjunktiv II: «als wäre sie ausgeschaltet». فالهدرة اليومية كافية، ولكن كتعطي النص نكهة أدبية.",
+        "examples": [
+          {
+            "de": "Die Straße ist still, als wäre sie ausgeschaltet.",
+            "ar": "الشارع هادي، بحال إلا مطفي."
+          },
+          {
+            "de": "Er tut, als wäre nichts passiert.",
+            "ar": "كيدير بحال إلا والو ما وقع."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Warum ist die Bäckerei geschlossen?",
+          "q_ar": "علاش المخبزة مسدودة؟",
+          "options": [
+            "Es ist Sonntag",
+            "Sie ist kaputt",
+            "Es ist zu früh"
+          ],
+          "answer": 0,
+          "why_ar": "الأحد، وكلشي مسدود."
+        },
+        {
+          "q_de": "Was sagt sein Freund über den Sonntag?",
+          "q_ar": "شنو قال صاحبو على الأحد؟",
+          "options": [
+            "Sonntags darf man nicht arbeiten, das ist ein Gesetz",
+            "Sonntags ist alles teurer",
+            "Sonntags fahren keine Busse"
+          ],
+          "answer": 0,
+          "why_ar": "قانون: نهار الأحد ما كاينش الخدمة."
+        },
+        {
+          "q_de": "Woran denkt Youssef?",
+          "q_ar": "فشنو فكّر يوسف؟",
+          "options": [
+            "An seine Mutter im Laden",
+            "An seine Arbeit",
+            "An den Bus"
+          ],
+          "answer": 0,
+          "why_ar": "فكّر فمو اللي كانت كتوقف فالحانوت."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_de": "Die Ruhezeit",
+      "title_ar": "وقت الهدوء",
+      "paragraphs": [
+        {
+          "de": "Um eins saugt Youssef seine Wohnung. Zehn Minuten später klingelt es. Ein Mann mit grauem Bart steht vor der Tür: Herr Albrecht aus dem Erdgeschoss. „Es ist Sonntag“, sagt er. „Ruhezeit.“",
+          "ar": "فالوحدة، شرع يوسف يشفط دارو بالمكنسة. عشر دقايق من بعد رنّ الجرس. راجل بلحية رمادية واقف فالباب: السيد ألبرشت من الطابق الأرضي. «اليوم الأحد،» قال. «وقت الهدوء.»"
+        },
+        {
+          "de": "Youssef versteht nicht. „Ich arbeite nur in meiner Wohnung“, sagt er. „Ja“, sagt Herr Albrecht. „Aber ich höre es. Bitte nicht am Sonntag. Und auch nicht zwischen eins und drei am Mittag.“",
+          "ar": "ما فهمش يوسف. «أنا كنخدم غير فدارِي،» قال. «إيه،» قال السيد ألبرشت. «ولكن كنسمعو. عافاك ماشي نهار الأحد. وحتى بين الوحدة والثلاثة فالنص النهار.»"
+        },
+        {
+          "de": "Youssef wird ärgerlich. Dann atmet er und fragt: „Kannst du mir die Regeln erklären?“ Herr Albrecht bleibt stehen. „Natürlich. Sonntag ist Ruhetag. Mittags auch. Abends ab zehn. Das steht in der Hausordnung.“",
+          "ar": "يوسف تغضّب. من بعد تنفّس وسول: «واش تقدر تشرح ليا القواعد؟» بقى السيد ألبرشت واقف. «بالتأكيد. الأحد نهار راحة. والنص النهار حتى هو. وبالليل من العشرة. هادشي مكتوب فنظام العمارة.»"
+        },
+        {
+          "de": "Später liest Youssef die Hausordnung zum ersten Mal richtig. Drei Seiten, kleine Schrift, viele Regeln. Er merkt: Diese Regeln sind nicht gegen ihn. Sie sind für alle, auch für ihn.",
+          "ar": "من بعد قرا يوسف نظام العمارة أول مرة بالجد. ثلاث صفحات، خط صغير، قواعد بزاف. فهم حاجة: هاد القواعد ماشي ضدو. هي للجميع، حتى ليه."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "saugen",
+          "ar": "يشفط (بالمكنسة)"
+        },
+        {
+          "de": "die Ruhezeit",
+          "ar": "وقت الهدوء"
+        },
+        {
+          "de": "der Bart",
+          "ar": "اللحية"
+        },
+        {
+          "de": "ärgerlich werden",
+          "ar": "يتغضّب"
+        },
+        {
+          "de": "atmen",
+          "ar": "يتنفّس"
+        },
+        {
+          "de": "erklären",
+          "ar": "يشرح"
+        },
+        {
+          "de": "der Ruhetag",
+          "ar": "نهار الراحة"
+        },
+        {
+          "de": "die Hausordnung",
+          "ar": "نظام العمارة"
+        },
+        {
+          "de": "die Schrift",
+          "ar": "الخط"
+        },
+        {
+          "de": "gegen",
+          "ar": "ضد"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Bitte nicht am Sonntag» — الأمر المؤدب بالنفي",
+        "body_ar": "باش تطلب من شي واحد ما يديرش حاجة بطريقة مؤدبة: «Bitte nicht am Sonntag». و«Bitte nicht so laut» (عافاك ماشي بالعالي).",
+        "examples": [
+          {
+            "de": "Bitte nicht am Sonntag.",
+            "ar": "عافاك ماشي نهار الأحد."
+          },
+          {
+            "de": "Bitte nicht zwischen eins und drei.",
+            "ar": "عافاك ماشي بين الوحدة والثلاثة."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Warum klingelt Herr Albrecht?",
+          "q_ar": "علاش رنّ السيد ألبرشت؟",
+          "options": [
+            "Youssef saugt am Sonntag",
+            "Youssef hört Musik",
+            "Youssef hat Besuch"
+          ],
+          "answer": 0,
+          "why_ar": "كان كيشفط نهار الأحد."
+        },
+        {
+          "q_de": "Wann ist Mittagsruhe?",
+          "q_ar": "إيمتى وقت الهدوء فالنص النهار؟",
+          "options": [
+            "Zwischen eins und drei",
+            "Zwischen zehn und zwölf",
+            "Den ganzen Tag"
+          ],
+          "answer": 0,
+          "why_ar": "بين الوحدة والثلاثة."
+        },
+        {
+          "q_de": "Was denkt Youssef über die Hausordnung?",
+          "q_ar": "شنو فكّر يوسف فنظام العمارة؟",
+          "options": [
+            "Die Regeln sind für alle, auch für ihn",
+            "Die Regeln sind gegen ihn",
+            "Die Regeln sind unnötig"
+          ],
+          "answer": 0,
+          "why_ar": "فهم بلي القواعد للجميع، حتى ليه."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_de": "Der Spaziergang",
+      "title_ar": "المشية",
+      "paragraphs": [
+        {
+          "de": "Am Nachmittag geht Youssef in den Park. Es ist voll: Familien mit Decken, Kinder auf Fahrrädern, alte Männer mit Hunden. Alle sind draußen, weil drinnen nichts zu tun ist.",
+          "ar": "بعد النص النهار مشى يوسف للپارك. عامر: عائلات بالزرابي، دراري على البيسكليتات، شياب بالكلاب. كلهم برّا، حيت لداخل ما كاينش ما يتدار."
+        },
+        {
+          "de": "Er setzt sich auf eine Wiese und hört zu. Ein Vater erklärt seinem Sohn das Fahrradfahren. Zwei Frauen lachen über etwas. Ein Junge verkauft Eis aus einem kleinen Wagen.",
+          "ar": "قعد على شي عشب وسمع. بابا كيشرح لولدو كيفاش يسوق البيسكليت. جوج عيالات كيضحكو على شي حاجة. ولد كيبيع الݣلاص من عربة صغيرة."
+        },
+        {
+          "de": "Ein Mann setzt sich neben ihn und sagt: „Schönes Wetter, oder?“ Youssef antwortet: „Ja, sehr schön.“ Der Mann fragt: „Du bist nicht von hier, oder?“ Und dann sprechen sie zwanzig Minuten.",
+          "ar": "راجل قعد حداه وقال: «الجو زوين، صحيح؟» جاوب يوسف: «إيه، زوين بزاف.» الراجل سول: «نتا ماشي من هنا، صحيح؟» ومن بعد هدرو عشرين دقيقة."
+        },
+        {
+          "de": "Der Mann heißt Peter. Er arbeitet in einer Werkstatt und war noch nie in Afrika. „Ich möchte einmal nach Marokko“, sagt er. „Meine Frau sagt, es ist schön.“ Youssef lächelt zum ersten Mal an diesem Tag.",
+          "ar": "الراجل سميتو بيتر. كيخدم فورشة وعمرو ما مشى لإفريقيا. «بغيت نمشي مرة للمغرب،» قال. «مراتي كتقول زوين.» تبسّم يوسف أول مرة فهاد النهار."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "der Spaziergang",
+          "ar": "المشية"
+        },
+        {
+          "de": "die Decke",
+          "ar": "الزربية"
+        },
+        {
+          "de": "das Fahrrad",
+          "ar": "البيسكليت"
+        },
+        {
+          "de": "die Wiese",
+          "ar": "العشب"
+        },
+        {
+          "de": "das Eis",
+          "ar": "الݣلاص"
+        },
+        {
+          "de": "der Wagen",
+          "ar": "العربة"
+        },
+        {
+          "de": "neben",
+          "ar": "حدا"
+        },
+        {
+          "de": "das Wetter",
+          "ar": "الجو"
+        },
+        {
+          "de": "die Werkstatt",
+          "ar": "الورشة"
+        },
+        {
+          "de": "einmal",
+          "ar": "مرة"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Du bist nicht von hier, oder?» — السؤال التأكيدي",
+        "body_ar": "«oder?» فآخر الجملة كتعني «صحيح؟». و«nicht wahr?» حتى هي، ولكن «oder» هي الأكثر استعمالاً فالهدرة اليومية.",
+        "examples": [
+          {
+            "de": "Du bist nicht von hier, oder?",
+            "ar": "نتا ماشي من هنا، صحيح؟"
+          },
+          {
+            "de": "Schönes Wetter, oder?",
+            "ar": "الجو زوين، صحيح؟"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Warum sind alle im Park?",
+          "q_ar": "علاش كلهم فالپارك؟",
+          "options": [
+            "Weil drinnen nichts zu tun ist",
+            "Weil es ein Fest gibt",
+            "Weil die Geschäfte offen sind"
+          ],
+          "answer": 0,
+          "why_ar": "حيت لداخل ما كاينش ما يتدار."
+        },
+        {
+          "q_de": "Wer setzt sich neben Youssef?",
+          "q_ar": "شكون قعد حدا يوسف؟",
+          "options": [
+            "Ein Mann namens Peter",
+            "Sein Kollege",
+            "Ein Polizist"
+          ],
+          "answer": 0,
+          "why_ar": "راجل سميتو بيتر."
+        },
+        {
+          "q_de": "Was möchte Peter machen?",
+          "q_ar": "شنو باغي يدير بيتر؟",
+          "options": [
+            "Einmal nach Marokko reisen",
+            "Nach Afrika ziehen",
+            "Ein Fahrrad kaufen"
+          ],
+          "answer": 0,
+          "why_ar": "باغي يمشي مرة للمغرب."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_de": "Der Anruf nach Hause",
+      "title_ar": "الاتصال للدار",
+      "paragraphs": [
+        {
+          "de": "Am Abend ruft er seine Mutter an. Sie erzählt von der Hochzeit seiner Cousine, vom neuen Laden nebenan, vom Regen. Ihre Stimme ist laut und schnell, wie immer.",
+          "ar": "بالليل عيّط لمو. حكات ليه على عرس بنت خالتو، على الحانوت الجديد اللي حداها، وعلى الشتا. صوتها كان عالي وسريع، بحال دايماً."
+        },
+        {
+          "de": "„Und du?“ fragt sie. „Ist es gut in Deutschland?“ Youssef schweigt kurz. Er könnte sagen: Es ist still. Es ist einsam. Alles ist zu am Sonntag. Aber er sagt: „Ja, Mama. Es ist gut.“",
+          "ar": "«ونتا؟» سولات. «واش مزيان فألمانيا؟» سكت يوسف شوية. يقدر يقول: هادي. بوحدي. كلشي مسدود نهار الأحد. ولكن قال: «إيه، أمي. مزيان.»"
+        },
+        {
+          "de": "Nach dem Gespräch sitzt er am Fenster. Er denkt an den Lärm in Casablanca, an die Hupen, an den Ruf des Verkäufers, an die Nachbarn, die immer reden. Er vermisst den Lärm mehr als das Essen.",
+          "ar": "من بعد الهدرة قعد حد الشرجم. فكّر فالصداع فالدار البيضاء، فالكلاكسونات، فصوت البيّاع، فالجيران اللي دايماً كيهدرو. توحّش الصداع أكثر من الماكلة."
+        },
+        {
+          "de": "Dann schaut er auf die Straße. Es ist dunkel und ruhig. Ein Mann geht mit seinem Hund. Eine Frau liest unter einer Lampe. Zum ersten Mal denkt er: Vielleicht ist diese Ruhe nicht leer. Vielleicht ist sie etwas.",
+          "ar": "من بعد شاف فالشارع. ظلام وهدوء. راجل كيتمشى مع كلبو. مرا كتقرا تحت شي لمبة. أول مرة فكّر: يمكن هاد الهدوء ماشي خاوي. يمكن هو شي حاجة."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Hochzeit",
+          "ar": "العرس"
+        },
+        {
+          "de": "die Cousine",
+          "ar": "بنت الخالة/الخال"
+        },
+        {
+          "de": "der Regen",
+          "ar": "الشتا"
+        },
+        {
+          "de": "einsam",
+          "ar": "بوحدو / بالوحدة"
+        },
+        {
+          "de": "der Lärm",
+          "ar": "الصداع"
+        },
+        {
+          "de": "die Hupe",
+          "ar": "الكلاكسون"
+        },
+        {
+          "de": "vermissen",
+          "ar": "يتوحّش"
+        },
+        {
+          "de": "die Lampe",
+          "ar": "اللمبة"
+        },
+        {
+          "de": "leer",
+          "ar": "خاوي"
+        },
+        {
+          "de": "vielleicht",
+          "ar": "يمكن"
+        }
+      ],
+      "grammar": {
+        "title_ar": "المقارنة: «mehr als»",
+        "body_ar": "باش تقارن كتستعمل als: «Er vermisst den Lärm mehr als das Essen» (كيتوحّش الصداع أكثر من الماكلة). و«so ... wie» للمساواة.",
+        "examples": [
+          {
+            "de": "Er vermisst den Lärm mehr als das Essen.",
+            "ar": "كيتوحّش الصداع أكثر من الماكلة."
+          },
+          {
+            "de": "Ihre Stimme ist laut und schnell, wie immer.",
+            "ar": "صوتها عالي وسريع، بحال دايماً."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was erzählt seine Mutter?",
+          "q_ar": "شنو حكات مو؟",
+          "options": [
+            "Von einer Hochzeit, einem Laden und dem Regen",
+            "Von ihrer Arbeit",
+            "Von einem Umzug"
+          ],
+          "answer": 0,
+          "why_ar": "حكات على العرس، الحانوت، والشتا."
+        },
+        {
+          "q_de": "Was sagt er, als sie fragt, ob es gut ist?",
+          "q_ar": "شنو قال ملي سولاتو واش مزيان؟",
+          "options": [
+            "Ja, Mama. Es ist gut.",
+            "Nein, es ist schlimm.",
+            "Ich will zurückkommen."
+          ],
+          "answer": 0,
+          "why_ar": "قال ليها: إيه أمي، مزيان."
+        },
+        {
+          "q_de": "Was vermisst er am meisten?",
+          "q_ar": "شنو توحّش أكثر؟",
+          "options": [
+            "Den Lärm",
+            "Das Essen",
+            "Das Wetter"
+          ],
+          "answer": 0,
+          "why_ar": "توحّش الصداع أكثر من الماكلة."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_de": "Der Sonntag als Geschenk",
+      "title_ar": "الأحد بحال هدية",
+      "paragraphs": [
+        {
+          "de": "Ein paar Wochen später klingelt es wieder. Dieses Mal ist es Herr Albrecht mit zwei Tassen Kaffee. „Ich habe gehört, dass du sonntags jetzt nicht mehr saugst“, sagt er und lächelt.",
+          "ar": "شي سيمانة من بعد رنّ الجرس عاود. هاد المرة هو السيد ألبرشت بجوج كيسان قهوة. «سمعت بلي ماباقيتيش كتشفط نهار الأحد،» قال وهو كيتبسّم."
+        },
+        {
+          "de": "Sie sitzen auf dem Balkon und reden. Herr Albrecht war früher Lehrer. Er erzählt von seiner Frau, die gestorben ist, und von seinen Enkeln, die weit weg wohnen. Youssef hört zu, ohne etwas zu sagen.",
+          "ar": "قعدو فالبالكون وهدرو. السيد ألبرشت كان أستاذ. حكى على مراتو اللي ماتت، وعلى ولاد ولادو اللي ساكنين بعيد. يوسف كان كيسمع بلا ما يهدر."
+        },
+        {
+          "de": "„Weißt du“, sagt Herr Albrecht, „die Sonntage waren für mich immer die schwersten. Aber wenn man jemanden hat, der Kaffee trinkt, sind sie besser.“ Youssef nickt. Er versteht diesen Satz besser als alle Regeln der Hausordnung.",
+          "ar": "«واش عارف،» قال السيد ألبرشت، «الأحد دايماً كان أصعب نهار عندي. ولكن ملي كتلقى شي واحد يشرب معاك قهوة، كيولّي أحسن.» هزّ يوسف راسو. فهم هاد الجملة أكثر من كل قواعد العمارة."
+        },
+        {
+          "de": "Am Abend schreibt er in sein Heft: „Sonntag: alles zu. Aber nicht alles leer.“ Dann stellt er den Wecker für Montag und schläft ruhig, zum ersten Mal seit Wochen, ohne Musik.",
+          "ar": "بالليل كتب فكرّاستو: «الأحد: كلشي مسدود. ولكن ماشي كلشي خاوي.» من بعد وجّد المنبّه للاثنين ونام بهدوء، أول مرة من أسابيع، بلا موسيقى."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Tasse",
+          "ar": "الكاس"
+        },
+        {
+          "de": "der Balkon",
+          "ar": "البالكون"
+        },
+        {
+          "de": "der Lehrer",
+          "ar": "الأستاذ"
+        },
+        {
+          "de": "gestorben",
+          "ar": "مات"
+        },
+        {
+          "de": "die Enkel",
+          "ar": "ولاد الولاد"
+        },
+        {
+          "de": "weit weg",
+          "ar": "بعيد"
+        },
+        {
+          "de": "schwer",
+          "ar": "صعيب / ثقيل"
+        },
+        {
+          "de": "jemand",
+          "ar": "شي واحد"
+        },
+        {
+          "de": "ruhig",
+          "ar": "هادي"
+        },
+        {
+          "de": "ohne",
+          "ar": "بلا"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«wenn man jemanden hat» — wenn + الفاعل فالأكوساتيف",
+        "body_ar": "jemand فالأكوساتيف كتولي jemanden: «Wenn man jemanden hat...». و«man» كتعني «المرء/الواحد» وكتستعمل بزاف فالحكم العامة.",
+        "examples": [
+          {
+            "de": "Wenn man jemanden hat, sind die Sonntage besser.",
+            "ar": "ملي يكون عندك شي واحد، الأحد كيولّي أحسن."
+          },
+          {
+            "de": "Man darf sonntags nicht arbeiten.",
+            "ar": "ما كاينش الخدمة نهار الأحد."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was bringt Herr Albrecht mit?",
+          "q_ar": "شنو جاب السيد ألبرشت؟",
+          "options": [
+            "Zwei Tassen Kaffee",
+            "Einen Kuchen",
+            "Die Hausordnung"
+          ],
+          "answer": 0,
+          "why_ar": "جوج كيسان قهوة."
+        },
+        {
+          "q_de": "Was sagt Herr Albrecht über Sonntage?",
+          "q_ar": "شنو قال السيد ألبرشت على الأحد؟",
+          "options": [
+            "Mit jemandem sind sie besser",
+            "Sie sind immer schön",
+            "Man soll arbeiten"
+          ],
+          "answer": 0,
+          "why_ar": "ملي يكون شي واحد معاك، كيولّي أحسن."
+        },
+        {
+          "q_de": "Was schreibt Youssef in sein Heft?",
+          "q_ar": "شنو كتب يوسف فكرّاستو؟",
+          "options": [
+            "Sonntag: alles zu. Aber nicht alles leer.",
+            "Ich will zurück nach Marokko.",
+            "Deutschland ist zu still."
+          ],
+          "answer": 0,
+          "why_ar": "«كلشي مسدود، ولكن ماشي كلشي خاوي.»"
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "q_de": "Warum sind die Geschäfte am Sonntag geschlossen?",
+      "q_ar": "علاش الحوانت مسدودة نهار الأحد؟",
+      "options": [
+        "Weil es ein Gesetz gibt",
+        "Weil alle Urlaub haben",
+        "Weil es zu teuer ist"
+      ],
+      "answer": 0,
+      "why_ar": "قانون الأحد فألمانيا."
+    },
+    {
+      "q_de": "Was ist die Ruhezeit?",
+      "q_ar": "شنو هي Ruhezeit؟",
+      "options": [
+        "Eine Zeit, in der man leise sein muss",
+        "Eine Pause im Büro",
+        "Ein Feiertag"
+      ],
+      "answer": 0,
+      "why_ar": "وقت خاص بالهدوء."
+    },
+    {
+      "q_de": "Was macht Youssef im Park?",
+      "q_ar": "شنو دار يوسف فالپارك؟",
+      "options": [
+        "Er spricht mit einem Mann",
+        "Er arbeitet",
+        "Er kauft Brot"
+      ],
+      "answer": 0,
+      "why_ar": "هدر مع بيتر."
+    },
+    {
+      "q_de": "Ergänze: Er vermisst den Lärm mehr ___ das Essen.",
+      "q_ar": "كمّل: كيتوحّش الصداع أكثر ___ الماكلة.",
+      "options": [
+        "als",
+        "wie",
+        "von"
+      ],
+      "answer": 0,
+      "why_ar": "فالمقارنة كتستعمل als."
+    },
+    {
+      "q_de": "Ergänze: ___ man jemanden hat, sind die Sonntage besser.",
+      "q_ar": "كمّل: ___ يكون عندك شي واحد، الأحد كيولّي أحسن.",
+      "options": [
+        "Wenn",
+        "Dass",
+        "Ob"
+      ],
+      "answer": 0,
+      "why_ar": "شرط: wenn."
+    },
+    {
+      "q_de": "Welches Wort passt? Er schläft ruhig, ___ Musik.",
+      "q_ar": "أشمن كلمة كتمشي؟ نام بهدوء، ___ موسيقى.",
+      "options": [
+        "ohne",
+        "mit",
+        "für"
+      ],
+      "answer": 0,
+      "why_ar": "«ohne» = بلا."
+    },
+    {
+      "q_de": "Was bedeutet „einsam“?",
+      "q_ar": "شنو كتعني «einsam»؟",
+      "options": [
+        "بالوحدة",
+        "عامر",
+        "فرحان"
+      ],
+      "answer": 0,
+      "why_ar": "كتعني بوحدو/بالوحدة."
+    },
+    {
+      "q_de": "Was ist die Botschaft der Geschichte?",
+      "q_ar": "شنو رسالة القصة؟",
+      "options": [
+        "Ruhe kann ein Geschenk sein, wenn man sie versteht",
+        "Deutschland ist zu still",
+        "Man soll sonntags arbeiten"
+      ],
+      "answer": 0,
+      "why_ar": "الهدوء يقدر يكون هدية ملي تفهمو."
+    }
+  ]
+}

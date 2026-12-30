@@ -1,0 +1,681 @@
+{
+  "id": "fuehrerschein",
+  "no": "07",
+  "title_de": "Der Führerschein",
+  "title_ar": "رخصة السياقة",
+  "theme_de": "Mobilität",
+  "theme_ar": "التنقل",
+  "level": "B1",
+  "minutes": 14,
+  "words": 633,
+  "palette": {
+    "bg": "#1c2b4a",
+    "ink": "#101a2e",
+    "accent": "#f0d9a8",
+    "paper": "#eef1f7"
+  },
+  "summary_ar": "أيوب بدا الدروس ديال السياقة فألمانيا: الثمن، الأسئلة ديال النظرية، أول درس فالكرهبة، وفشل فالامتحان. قصة على الصبر، على الفلوس، وعلى الفرحة ديال «bestanden».",
+  "summary_de": "Ayoub macht in Deutschland den Führerschein: Kosten, Theorieunterricht, die erste Fahrstunde und ein durchgefallener Prüfungstermin. Eine Geschichte über Geduld, Geld und den Moment, in dem das Wort „bestanden“ fällt.",
+  "chapters": [
+    {
+      "n": 1,
+      "title_de": "Der Vertrag bei der Fahrschule",
+      "title_ar": "العقد مع مدرسة السياقة",
+      "paragraphs": [
+        {
+          "de": "Ayoub arbeitet seit einem Jahr in einer Bäckerei in der Nähe von Stuttgart. Jeden Morgen fährt er mit dem Bus, und jeden Morgen ist der Bus zu spät. „Ich brauche den Führerschein“, sagt er zu seinem Kollegen.",
+          "ar": "أيوب كيخدم عام فمخبزة قريب من شتوتغارت. كل صباح كيمشي بالطوبيس، وكل صباح الطوبيس كيتأخر. «خاصني رخصة السياقة»، قال للكوليك ديالو."
+        },
+        {
+          "de": "Der Kollege lacht. „Dann spar schon mal. In Deutschland kostet der Führerschein zwischen 2.000 und 3.500 Euro.“ Ayoub schweigt. Das ist mehr als zwei Monatslöhne.",
+          "ar": "ضحك الكوليك. «إذن بدا تجمع. فألمانيا الرخصة كتدير بين 2000 و3500 يورو.» سكت أيوب. هادشي أكثر من خلاص شهرين."
+        },
+        {
+          "de": "Eine Woche später sitzt er in einem kleinen Büro. Die Frau erklärt ihm den Vertrag: Grundgebühr, Fahrstunden, Sonderfahrten, Prüfungsgebühr. Er rechnet langsam mit, Zeile für Zeile, und unterschreibt.",
+          "ar": "سيمانة من بعد قعد فمكتب صغير. المرا شرحات ليه العقد: الثمن الأساسي، دروس السياقة، المشاوير الخاصة، ثمن الامتحان. حسب بشوية، سطر بسطر، ووقّع."
+        },
+        {
+          "de": "Zu Hause hängt er ein Blatt an die Wand: „Ziel: 30 Fahrstunden. Danach Prüfung.“ Er hat Angst vor dem Geld und Angst vor dem Fahren. Aber er hat auch einen Plan.",
+          "ar": "فالدار علّق ورقة فالحائط: «الهدف: 30 درس. من بعد الامتحان.» كان خايف من الفلوس ومن السياقة. ولكن كان عندو خطة."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "der Führerschein",
+          "ar": "رخصة السياقة"
+        },
+        {
+          "de": "die Fahrschule",
+          "ar": "مدرسة السياقة"
+        },
+        {
+          "de": "sparen",
+          "ar": "يوفّر / يجمع"
+        },
+        {
+          "de": "der Monatslohn",
+          "ar": "خلاص الشهر"
+        },
+        {
+          "de": "die Grundgebühr",
+          "ar": "الثمن الأساسي"
+        },
+        {
+          "de": "die Fahrstunde",
+          "ar": "درس السياقة"
+        },
+        {
+          "de": "die Sonderfahrt",
+          "ar": "المشوار الخاص (طريق سريع، ليل)"
+        },
+        {
+          "de": "die Prüfungsgebühr",
+          "ar": "ثمن الامتحان"
+        },
+        {
+          "de": "unterschreiben",
+          "ar": "يوقّع"
+        },
+        {
+          "de": "das Ziel",
+          "ar": "الهدف"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الأرقام الكبيرة: tausend وEuro",
+        "body_ar": "2.000 كتقرا «zweitausend»، و3.500 «dreitausendfünfhundert». فالألمانية النقطة كتفصل الآلاف، والفاصلة كتفصل الأرقام العشرية: 2,5 = zwei Komma fünf.",
+        "examples": [
+          {
+            "de": "Der Führerschein kostet zwischen 2.000 und 3.500 Euro.",
+            "ar": "الرخصة كتدير بين 2000 و3500 يورو."
+          },
+          {
+            "de": "Er braucht noch 1,5 Fahrstunden.",
+            "ar": "مازال محتاج درس ونص."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Warum will Ayoub den Führerschein machen?",
+          "q_ar": "علاش أيوب باغي الرخصة؟",
+          "options": [
+            "Weil der Bus jeden Morgen zu spät kommt",
+            "Weil er ein Auto verkaufen will",
+            "Weil sein Chef es verlangt"
+          ],
+          "answer": 0,
+          "why_ar": "الطوبيس كيتأخر كل صباح."
+        },
+        {
+          "q_de": "Wie viel kostet der Führerschein in Deutschland?",
+          "q_ar": "شحال كتدير الرخصة فألمانيا؟",
+          "options": [
+            "Zwischen 500 und 800 Euro",
+            "Zwischen 2.000 und 3.500 Euro",
+            "Genau 1.000 Euro"
+          ],
+          "answer": 1,
+          "why_ar": "الكوليك قال بين 2000 و3500 يورو."
+        },
+        {
+          "q_de": "Was hängt er an die Wand?",
+          "q_ar": "شنو علّق فالحائط؟",
+          "options": [
+            "Ein Foto vom Auto",
+            "Einen Plan mit seinem Ziel",
+            "Den Vertrag"
+          ],
+          "answer": 1,
+          "why_ar": "ورقة فيها الهدف ديالو."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_de": "Die Theorie und der Erste-Hilfe-Kurs",
+      "title_ar": "النظرية وكورس الإسعافات",
+      "paragraphs": [
+        {
+          "de": "Zweimal pro Woche sitzt Ayoub abends im Unterricht. Der Lehrer zeigt Bilder: Vorfahrt, Schilder, Bremswege. Ayoub versteht etwa siebzig Prozent. Die anderen Wörter schreibt er in ein Heft.",
+          "ar": "جوج مرات فالسيمانة كيقعد أيوب بالليل فالقسم. الأستاذ كيوري تصاور: الأولوية، الإشارات، مسافة الوقوف. أيوب كيفهم تقريباً سبعين فالمية. الكلمات الأخرى كيكتبهم فكرّاسة."
+        },
+        {
+          "de": "Für die Prüfung muss er außerdem einen Erste-Hilfe-Kurs machen. Er sitzt an einem Samstag acht Stunden in einem Raum, übt Verbände und die stabile Seitenlage. Am Ende bekommt er ein Zertifikat.",
+          "ar": "للامتحان خاصو حتى كورس الإسعافات الأولية. قعد نهار السبت ثمانية سوايع فبيت، تدرّب على الرباطات وعلى الوضعية الجانبية. فالأخير خدا شهادة."
+        },
+        {
+          "de": "In der App übt er jeden Abend dreißig Minuten. Nach vier Wochen kennt er die meisten Fragen. Sein Kollege fragt: „Bist du sicher?“ Ayoub antwortet: „Nein. Aber ich bin vorbereitet.“",
+          "ar": "فالتطبيق كيتمرّن كل عشية تلاتين دقيقة. من بعد أربعة أسابيع عرف أغلب الأسئلة. الكوليك سولو: «واش متأكد؟» جاوب أيوب: «لا. ولكن أنا واجد.»"
+        },
+        {
+          "de": "Am Prüfungstag sitzt er in einem Raum mit zwanzig Leuten. Ein Bildschirm zeigt Fragen, er klickt Antworten. Nach dreißig Minuten steht sein Ergebnis: bestanden, mit null Fehlerpunkten. Er traut sich nicht zu lächeln, bis er draußen ist.",
+          "ar": "نهار الامتحان قعد فبيت مع عشرين واحد. شاشة كتوري الأسئلة، وهو كيكليكي على الأجوبة. من بعد تلاتين دقيقة بانت النتيجة: ناجح، بلا حتى غلطة. ما تجرّأش يتبسّم حتى خرج."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "der Unterricht",
+          "ar": "الدرس / الحصة"
+        },
+        {
+          "de": "die Vorfahrt",
+          "ar": "أولوية المرور"
+        },
+        {
+          "de": "das Schild",
+          "ar": "الإشارة (اللافتة)"
+        },
+        {
+          "de": "der Bremsweg",
+          "ar": "مسافة الوقوف"
+        },
+        {
+          "de": "der Erste-Hilfe-Kurs",
+          "ar": "كورس الإسعافات الأولية"
+        },
+        {
+          "de": "der Verband",
+          "ar": "الرباطة"
+        },
+        {
+          "de": "die stabile Seitenlage",
+          "ar": "الوضعية الجانبية الآمنة"
+        },
+        {
+          "de": "das Zertifikat",
+          "ar": "الشهادة"
+        },
+        {
+          "de": "üben",
+          "ar": "يتمرّن"
+        },
+        {
+          "de": "bestehen",
+          "ar": "ينجح"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Ich bin vorbereitet» — الصفة من الفعل",
+        "body_ar": "بعض الأفعال كتعطي صفة: vorbereiten → vorbereitet (واجد/محضّر)، bestehen → bestanden (ناجح). كتستعمل مع sein: «Die Prüfung ist bestanden.»",
+        "examples": [
+          {
+            "de": "Ich bin vorbereitet.",
+            "ar": "أنا واجد."
+          },
+          {
+            "de": "Die Prüfung ist bestanden.",
+            "ar": "الامتحان منجح فيه."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was muss Ayoub zusätzlich für die Prüfung machen?",
+          "q_ar": "شنو خاصو يزيد للامتحان؟",
+          "options": [
+            "Einen Erste-Hilfe-Kurs",
+            "Einen Sprachkurs",
+            "Ein Praktikum"
+          ],
+          "answer": 0,
+          "why_ar": "كورس الإسعافات الأولية إلزامي."
+        },
+        {
+          "q_de": "Wie übt er die Theorie?",
+          "q_ar": "كيفاش كيتمرّن على النظرية؟",
+          "options": [
+            "Jeden Abend dreißig Minuten in der App",
+            "Nur im Unterricht",
+            "Mit seinem Chef"
+          ],
+          "answer": 0,
+          "why_ar": "كل عشية تلاتين دقيقة فالتطبيق."
+        },
+        {
+          "q_de": "Wie viele Fehlerpunkte hat er?",
+          "q_ar": "شحال من غلطة دار؟",
+          "options": [
+            "Null",
+            "Drei",
+            "Zehn"
+          ],
+          "answer": 0,
+          "why_ar": "ناجح بلا حتى غلطة."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_de": "Die erste Fahrstunde",
+      "title_ar": "أول درس فالكرهبة",
+      "paragraphs": [
+        {
+          "de": "Der Fahrlehrer heißt Herr Beck. Er ist ruhig und raucht nicht, obwohl Ayoub das erwartet hatte. „Setz dich rein. Sitz einstellen, Spiegel, Gurt.“ Ayoub macht alles dreimal, bis es sitzt.",
+          "ar": "أستاذ السياقة سميتو السيد بيك. هادي وما كيدخّنش، ولو كان أيوب كيتوقع هادشي. «قعد. عدّل الكرسي، المرايا، الحزام.» دار أيوب كلشي ثلاث مرات حتى مشى مزيان."
+        },
+        {
+          "de": "Das Auto hat Schaltgetriebe. Die Kupplung ist das Schwerste. Beim ersten Versuch springt der Motor ab, und das Auto ruckelt. „Nochmal“, sagt Herr Beck. „Ganz langsam kommen lassen.“",
+          "ar": "الكرهبة عندها ڤيطاسات. الكومبريسر (الكلاّتش) هو الصعيب. فأول محاولة طفا المحرك والكرهبة تهرّست. «عاود،» قال السيد بيك. «خليها تجي بشوية بزاف.»"
+        },
+        {
+          "de": "Nach zwanzig Minuten fährt Ayoub zum ersten Mal allein los, zehn Meter, dann bremst er. Herr Beck nickt. „Gut. Du hast Gefühl im Fuß.“ Ayoub schwitzt, aber er lächelt.",
+          "ar": "من بعد عشرين دقيقة ساق أيوب بوحدو أول مرة، عشرة متر، من بعد حبس. هزّ السيد بيك راسو. «مزيان. عندك إحساس فرجلك.» أيوب كان كيعرّق، ولكن كان متبسّم."
+        },
+        {
+          "de": "Am Ende der Stunde sagt Herr Beck: „Du brauchst wahrscheinlich 35 Stunden, nicht 30.“ Ayoub rechnet im Kopf und sagt nichts. Es ist mehr Geld. Aber es ist auch ein Weg, und er geht ihn.",
+          "ar": "فآخر الدرس قال السيد بيك: «غالباً خاصك 35 درس، ماشي 30.» حسب أيوب فراسو وما قال والو. فلوس أكثر. ولكن هادا طريق، وهو ماشي فيه."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "der Fahrlehrer",
+          "ar": "أستاذ السياقة"
+        },
+        {
+          "de": "der Spiegel",
+          "ar": "المرايا"
+        },
+        {
+          "de": "der Gurt",
+          "ar": "الحزام"
+        },
+        {
+          "de": "das Schaltgetriebe",
+          "ar": "الڤيطاسات"
+        },
+        {
+          "de": "die Kupplung",
+          "ar": "الكلاّتش"
+        },
+        {
+          "de": "abspringen",
+          "ar": "يطفي (المحرك)"
+        },
+        {
+          "de": "ruckeln",
+          "ar": "يتهرّس / يتقفّز"
+        },
+        {
+          "de": "bremsen",
+          "ar": "يفرن / يحبس"
+        },
+        {
+          "de": "das Gefühl",
+          "ar": "الإحساس"
+        },
+        {
+          "de": "wahrscheinlich",
+          "ar": "غالباً"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Setz dich rein» — الأفعال الانعكاسية فالأمر",
+        "body_ar": "sich setzen، sich anziehen، sich hinsetzen: فالأمر كتحيّد -en وكتزيد الضمير: «Setz dich!». مع Sie: «Setzen Sie sich!».",
+        "examples": [
+          {
+            "de": "Setz dich rein.",
+            "ar": "قعد لداخل."
+          },
+          {
+            "de": "Stellen Sie den Sitz ein.",
+            "ar": "عدّل الكرسي."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was ist beim Fahren am schwersten?",
+          "q_ar": "شنو الصعيب فالسواقة؟",
+          "options": [
+            "Die Kupplung",
+            "Der Gurt",
+            "Die Spiegel"
+          ],
+          "answer": 0,
+          "why_ar": "الكلاّتش، حيت المحرك كيطفي."
+        },
+        {
+          "q_de": "Was sagt der Fahrlehrer am Ende?",
+          "q_ar": "شنو قال أستاذ السياقة فالأخير؟",
+          "options": [
+            "Du brauchst 35 Stunden.",
+            "Du musst aufhören.",
+            "Du bist fertig."
+          ],
+          "answer": 0,
+          "why_ar": "قال ليه غالباً خاصو 35 درس."
+        },
+        {
+          "q_de": "Wie reagiert Ayoub darauf?",
+          "q_ar": "كيفاش تفاعل أيوب؟",
+          "options": [
+            "Er sagt nichts und rechnet",
+            "Er wird böse",
+            "Er lacht"
+          ],
+          "answer": 0,
+          "why_ar": "حسب فراسو وسكت."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_de": "Durchgefallen",
+      "title_ar": "طاح فالامتحان",
+      "paragraphs": [
+        {
+          "de": "Nach acht Monaten meldet ihn Herr Beck zur praktischen Prüfung an. Ayoub fährt gut, aber er ist nervös. Am Morgen trinkt er keinen Kaffee, weil seine Hände zittern.",
+          "ar": "من بعد ثمانية أشهر سجّلو السيد بيك فالامتحان العملي. أيوب كيسوق مزيان، ولكن كان متوتّر. فالصباح ما شربش قهوة حيت يديه كانو كترتعشو."
+        },
+        {
+          "de": "Der Prüfer sitzt hinten und schaut auf ein Tablet. Alles läuft gut, bis zum Einparken. Ayoub fährt zweimal zu weit zurück und berührt fast den Pfosten. „Stop“, sagt der Prüfer. „Das war es leider nicht.“",
+          "ar": "الممتحن قعد مورا وكيشوف فتابليت. كلشي مشى مزيان، حتى للپاركينغ. رجع أيوب جوج مرات بزاف وكاد يمسّ البوطو. «حبس،» قال الممتحن. «للأسف ماشي هاد المرة.»"
+        },
+        {
+          "de": "Ayoub steigt aus. Er ist wütend auf sich selbst. Acht Monate, tausend Euro, und alles in zwei Minuten. Er ruft seine Schwester an und sagt nur: „Ich habe es nicht geschafft.“",
+          "ar": "طلع أيوب من الكرهبة. كان غضبان على راسو. ثمانية أشهر، ألف يورو، وكلشي فجوج دقايق. عيّط لخوتو وقال غير: «ما وصلتش.»"
+        },
+        {
+          "de": "Seine Schwester sagt: „Ayoub. Du hast die Theorie bestanden und du fährst sicher. Nur das Parken war schlecht.“ Am Abend übt er auf einem leeren Parkplatz, mit seinem Kollegen, zwei Stunden lang. Hinten, langsam, gerade.",
+          "ar": "خوتو قالت: «أيوب. نجحتي فالنظرية وكتسوق بأمان. غير الپاركينغ كان خايب.» بالليل تمرّن فباركينغ خاوي، مع الكوليك ديالو، ساعتين. للور، بشوية، نيشان."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "durchfallen",
+          "ar": "يطيح فالامتحان"
+        },
+        {
+          "de": "anmelden",
+          "ar": "يسجّل"
+        },
+        {
+          "de": "die praktische Prüfung",
+          "ar": "الامتحان العملي"
+        },
+        {
+          "de": "der Prüfer",
+          "ar": "الممتحن"
+        },
+        {
+          "de": "einparken",
+          "ar": "يدير الپاركينغ"
+        },
+        {
+          "de": "der Pfosten",
+          "ar": "البوطو"
+        },
+        {
+          "de": "wütend",
+          "ar": "غضبان"
+        },
+        {
+          "de": "auf sich selbst",
+          "ar": "على راسو"
+        },
+        {
+          "de": "der Parkplatz",
+          "ar": "الپاركينغ"
+        },
+        {
+          "de": "gerade",
+          "ar": "نيشان / مستقيم"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Ich habe es nicht geschafft» — النفي فالماضي",
+        "body_ar": "باش تقول بلي ما وصلتيش لشي حاجة: «Ich habe es nicht geschafft». و«schaffen» كتعني «يوصل/ينجح»، وكتجي بزاف فالكلام اليومي.",
+        "examples": [
+          {
+            "de": "Ich habe es nicht geschafft.",
+            "ar": "ما وصلتش / ما نجحتش."
+          },
+          {
+            "de": "Nur das Parken war schlecht.",
+            "ar": "غير الپاركينغ كان خايب."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Warum fällt Ayoub durch?",
+          "q_ar": "علاش طاح أيوب؟",
+          "options": [
+            "Beim Einparken",
+            "Weil er zu schnell fuhr",
+            "Weil er den Gurt nicht hatte"
+          ],
+          "answer": 0,
+          "why_ar": "غلط فالپاركينغ ومسّ البوطو."
+        },
+        {
+          "q_de": "Wie fühlt er sich danach?",
+          "q_ar": "كيفاش حسّ من بعد؟",
+          "options": [
+            "Wütend auf sich selbst",
+            "Gleichgültig",
+            "Erfreut"
+          ],
+          "answer": 0,
+          "why_ar": "كان غضبان على راسو."
+        },
+        {
+          "q_de": "Was macht er am Abend?",
+          "q_ar": "شنو دار بالليل؟",
+          "options": [
+            "Er übt zwei Stunden auf einem Parkplatz",
+            "Er geht schlafen",
+            "Er ruft die Fahrschule an"
+          ],
+          "answer": 0,
+          "why_ar": "تمرّن ساعتين فباركينغ خاوي."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_de": "Bestanden",
+      "title_ar": "نجحت",
+      "paragraphs": [
+        {
+          "de": "Vier Wochen später sitzt Ayoub wieder im Auto mit dem Prüfer hinten. Dieses Mal atmet er langsam. „Bitte einparken“, sagt der Prüfer. Ayoub schaut in den Spiegel, fährt langsam zurück und hält genau in der Linie.",
+          "ar": "أربعة أسابيع من بعد عاود قعد أيوب فالكرهبة والممتحن مورا. هاد المرة تنفّس بشوية. «الپاركينغ عافاك،» قال الممتحن. شاف أيوب فالمرايا، رجع بشوية، وحبس بالضبط فالنقشة."
+        },
+        {
+          "de": "Nach fünfzig Minuten sagt der Prüfer: „Gratuliere. Bestanden.“ Ayoub sagt nichts. Er schaut aus dem Fenster, dann gibt er dem Prüfer die Hand und sagt: „Danke. Wirklich.“",
+          "ar": "من بعد خمسين دقيقة قال الممتحن: «مبروك. نجحت.» ما قال أيوب والو. شاف من الشرجم، من بعد سلّم على الممتحن وقال: «شكراً. بصدق.»"
+        },
+        {
+          "de": "Er ruft Herrn Beck an. Der lacht und sagt: „Ich wusste es. Du warst nur nervös.“ Ayoub ruft seine Schwester an, dann seine Mutter in Marokko. Seine Mutter schreit so laut, dass er das Handy vom Ohr nehmen muss.",
+          "ar": "عيّط للسيد بيك. ضحك وقال: «كنت عارف. غير كنتي متوتّر.» عيّط أيوب لخوتو، من بعد لمو فالمغرب. مو عيّطات بالعالي حتى خاصو يبعّد التيليفون من ودنو."
+        },
+        {
+          "de": "Eine Woche später fährt er zum ersten Mal allein. Er fährt langsam, sehr korrekt, und hält an jeder roten Ampel. Es ist nichts Besonderes. Aber es ist sein Auto, seine Straße, seine Freiheit.",
+          "ar": "سيمانة من بعد ساق بوحدو أول مرة. ساق بشوية، بشكل صحيح بزاف، وحبس فكل ضو أحمر. ماشي حاجة كبيرة. ولكن هادي الكرهبة ديالو، الطريق ديالو، الحرية ديالو."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "gratulieren",
+          "ar": "يهنّي"
+        },
+        {
+          "de": "bestanden",
+          "ar": "ناجح"
+        },
+        {
+          "de": "der Prüfer",
+          "ar": "الممتحن"
+        },
+        {
+          "de": "die Linie",
+          "ar": "النقشة / الخط"
+        },
+        {
+          "de": "die Hand geben",
+          "ar": "يسلّم (يعطي اليد)"
+        },
+        {
+          "de": "schreien",
+          "ar": "يعيّط / يصرخ"
+        },
+        {
+          "de": "korrekt",
+          "ar": "صحيح"
+        },
+        {
+          "de": "die Ampel",
+          "ar": "الضو (إشارة المرور)"
+        },
+        {
+          "de": "besonders",
+          "ar": "خاص / مميز"
+        },
+        {
+          "de": "die Freiheit",
+          "ar": "الحرية"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«zum ersten Mal» — المرة الأولى",
+        "body_ar": "«zum ersten Mal» (المرة الأولى)، «zum zweiten Mal» (المرة الثانية). و«einmal/zweimal» كتعني مرة/جوج مرات.",
+        "examples": [
+          {
+            "de": "Er fährt zum ersten Mal allein.",
+            "ar": "ساق بوحدو أول مرة."
+          },
+          {
+            "de": "Er fährt zweimal zu weit zurück.",
+            "ar": "رجع جوج مرات بزاف."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was macht Ayoub dieses Mal besser?",
+          "q_ar": "شنو دار مزيان هاد المرة؟",
+          "options": [
+            "Er atmet langsam und parkt genau in der Linie",
+            "Er fährt schneller",
+            "Er spricht mehr"
+          ],
+          "answer": 0,
+          "why_ar": "تنفّس بشوية وحبس بالضبط فالنقشة."
+        },
+        {
+          "q_de": "Was sagt der Prüfer?",
+          "q_ar": "شنو قال الممتحن؟",
+          "options": [
+            "Gratuliere. Bestanden.",
+            "Noch einmal.",
+            "Das war es nicht."
+          ],
+          "answer": 0,
+          "why_ar": "هنّاه: نجحت."
+        },
+        {
+          "q_de": "Wie reagiert seine Mutter?",
+          "q_ar": "كيفاش تفاعلات مو؟",
+          "options": [
+            "Sie schreit vor Freude",
+            "Sie schweigt",
+            "Sie weint leise"
+          ],
+          "answer": 0,
+          "why_ar": "عيّطات بالعالي من الفرحة."
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "q_de": "Was kostet der Führerschein in Deutschland ungefähr?",
+      "q_ar": "شحال كتدير الرخصة فألمانيا تقريباً؟",
+      "options": [
+        "2.000 bis 3.500 Euro",
+        "200 Euro",
+        "10.000 Euro"
+      ],
+      "answer": 0,
+      "why_ar": "هاد هو المدى اللي قالو الكوليك."
+    },
+    {
+      "q_de": "Was braucht man außer Theorie und Fahrstunden noch?",
+      "q_ar": "شنو خاص غير النظرية والدروس؟",
+      "options": [
+        "Einen Erste-Hilfe-Kurs",
+        "Ein Attest vom Chef",
+        "Einen Sprachtest"
+      ],
+      "answer": 0,
+      "why_ar": "كورس الإسعافات الأولية إلزامي."
+    },
+    {
+      "q_de": "Warum fällt Ayoub beim ersten Mal durch?",
+      "q_ar": "علاش طاح أول مرة؟",
+      "options": [
+        "Wegen des Einparkens",
+        "Wegen der Ampel",
+        "Weil er zu langsam fuhr"
+      ],
+      "answer": 0,
+      "why_ar": "الپاركينغ هو اللي خسّرو."
+    },
+    {
+      "q_de": "Ergänze: Ich habe es nicht ___.",
+      "q_ar": "كمّل: ما ___.",
+      "options": [
+        "geschafft",
+        "schaffen",
+        "schaffte"
+      ],
+      "answer": 0,
+      "why_ar": "فالماضي: geschafft."
+    },
+    {
+      "q_de": "Ergänze: Er fährt ___ ersten Mal allein.",
+      "q_ar": "كمّل: ساق ___ مرة بوحدو.",
+      "options": [
+        "zum",
+        "im",
+        "am"
+      ],
+      "answer": 0,
+      "why_ar": "«zum ersten Mal» تعبير ثابت."
+    },
+    {
+      "q_de": "Welches Wort passt? Der Motor ___ beim ersten Versuch ab.",
+      "q_ar": "أشمن كلمة كتمشي؟ المحرك ___ فأول محاولة.",
+      "options": [
+        "springt",
+        "fährt",
+        "steht"
+      ],
+      "answer": 0,
+      "why_ar": "«abspringen» = يطفي."
+    },
+    {
+      "q_de": "Was ist die wichtigste Lehre?",
+      "q_ar": "شنو أهم درس؟",
+      "options": [
+        "Nach dem Durchfallen weiterüben",
+        "Nie eine Prüfung machen",
+        "Sofort aufgeben"
+      ],
+      "answer": 0,
+      "why_ar": "تمرّن وعاود حتى نجح."
+    },
+    {
+      "q_de": "Was bedeutet „bestanden“?",
+      "q_ar": "شنو كتعني «bestanden»؟",
+      "options": [
+        "Man hat die Prüfung geschafft",
+        "Man ist durchgefallen",
+        "Man wartet noch"
+      ],
+      "answer": 0,
+      "why_ar": "كتعني بلي نجحت فالامتحان."
+    }
+  ]
+}
