@@ -1,0 +1,682 @@
+{
+  "id": "lager",
+  "no": "01",
+  "title_de": "Der erste Tag im Lager",
+  "title_ar": "أول يوم في المخزن",
+  "theme_de": "Arbeit",
+  "theme_ar": "العمل",
+  "level": "B1",
+  "minutes": 19,
+  "words": 703,
+  "palette": {
+    "bg": "#123c33",
+    "ink": "#0a231e",
+    "accent": "#d9b26a",
+    "paper": "#f4efe4"
+  },
+  "summary_ar": "ياسين وصل من الدار البيضاء وبدأ أول خدمة ليه فمخزن كبير فـلودفيغسهافن. أول يوم: ساعة بكري، حذاء السلامة، غلطة فالباركود، وقعدة قهوة مع الكوليك. قصة على الخوف من البدايات، وعلى كيفاش كتولي جزء من الفريق.",
+  "summary_de": "Yassine kommt aus Casablanca und hat seinen ersten Arbeitstag in einem großen Lager in Ludwigshafen. Ein Tag zwischen Nervosität, Sicherheitsschuhen, einem Fehler mit dem Scanner und der ersten Pause mit den Kollegen.",
+  "chapters": [
+    {
+      "n": 1,
+      "title_de": "Fünf Uhr morgens",
+      "title_ar": "الخمسة ديال الصباح",
+      "paragraphs": [
+        {
+          "de": "Der Wecker klingelt um fünf Uhr. Yassine liegt noch zwei Minuten im Bett und schaut an die Decke. Heute ist sein erster Arbeitstag in Deutschland. Er hat drei Wochen auf diesen Anruf gewartet, und jetzt hat er Angst, dass er etwas falsch macht.",
+          "ar": "رنّ المنبّه فالساعة الخمسة. بقى ياسين جوج دقايق فالفراش كيشوف للسقف. اليوم هو أول نهار خدمة ليه فألمانيا. تسنّى ثلاثة أسابيع على داك الاتصال، ودابا خايف يغلط فشي حاجة."
+        },
+        {
+          "de": "In der kleinen Küche macht er Kaffee und isst ein halbes Brot. Seine Mutter hat ihm am Abend vorher geschrieben: „Sei einfach du selbst.“ Er liest die Nachricht dreimal, dann zieht er seine Jacke an.",
+          "ar": "فالمطبخ الصغير وجّد قهوة وكلا نصف خبزة. مو ليه كانت كتبات ليه البارح بالليل: «كون غير على طبيعتك». قرا الرسالة ثلاثة مرات، من بعد لبس الجاكيط ديالو."
+        },
+        {
+          "de": "Draußen ist es noch dunkel und kalt. Der Bus kommt pünktlich, aber er ist schon voll. Yassine steht zwischen zwei Männern mit Thermoskannen und hört zu, wie sie über Fußball reden. Er versteht nicht alles, aber er lächelt.",
+          "ar": "برّا مازال ظلام وبرد. الطوبيس جا ف الوقت، ولكن كان عامر. وقف ياسين بين جوج رجال عندهم ترموسات وكيسمعهم كيهدرو على الكورة. ما فهمش كلشي، ولكن تبسّم."
+        },
+        {
+          "de": "Um Viertel vor sechs steigt er aus. Vor ihm liegt ein großes graues Gebäude mit dem Namen der Firma über dem Tor. Yassine atmet tief ein. Er hat so lange von dieser Tür geträumt, und jetzt steht er davor.",
+          "ar": "فالربع قبل الستة طلّع. قدّامو بناء رمادي كبير مكتوب عليه سميّة الشركة فوق الباب. تنفّس ياسين بعمق. شحال من ليلة حلم بهاد الباب، ودابا هو واقف قدّامو."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "der Wecker",
+          "ar": "المنبّه"
+        },
+        {
+          "de": "die Decke",
+          "ar": "السقف",
+          "note": "die Decken"
+        },
+        {
+          "de": "warten auf (+ Akk.)",
+          "ar": "يتسنّى شي حاجة"
+        },
+        {
+          "de": "der Arbeitstag",
+          "ar": "يوم الخدمة"
+        },
+        {
+          "de": "pünktlich",
+          "ar": "ف الوقت"
+        },
+        {
+          "de": "voll",
+          "ar": "عامر"
+        },
+        {
+          "de": "die Thermoskanne",
+          "ar": "الترموس"
+        },
+        {
+          "de": "das Tor",
+          "ar": "الباب الكبير / البوّابة"
+        },
+        {
+          "de": "tief einatmen",
+          "ar": "يتنفّس بعمق"
+        },
+        {
+          "de": "von etwas träumen",
+          "ar": "يحلم بشي حاجة"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الفعل في آخر الجملة: weil و dass",
+        "body_ar": "من بعد weil (حيت) و dass (بلي) الفعل كيمشي لآخر الجملة. هادي وحدة من أهم القواعد فـ B1، حيت كتستعمل بزاف فالهدرة اليومية.",
+        "examples": [
+          {
+            "de": "Er hat Angst, weil er etwas falsch macht.",
+            "ar": "خايف حيت كيغلط فشي حاجة."
+          },
+          {
+            "de": "Er weiß, dass er pünktlich sein muss.",
+            "ar": "عارف بلي خاصو يكون ف الوقت."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Wie lange hat Yassine auf den Anruf gewartet?",
+          "q_ar": "شحال تسنّى ياسين على الاتصال؟",
+          "options": [
+            "Drei Tage",
+            "Drei Wochen",
+            "Drei Monate"
+          ],
+          "answer": 1,
+          "why_ar": "النص قال: «تسنا ثلاثة أسابيع على هاد الاتصال»."
+        },
+        {
+          "q_de": "Was schreibt seine Mutter?",
+          "q_ar": "شنو كتبات ليه مو؟",
+          "options": [
+            "Sei einfach du selbst.",
+            "Komm sofort zurück.",
+            "Ruf mich nicht an."
+          ],
+          "answer": 0,
+          "why_ar": "الرسالة كانت: «كون غير على طبيعتك»."
+        },
+        {
+          "q_de": "Wie fühlt Yassine vor dem Gebäude?",
+          "q_ar": "كيفاش كان حاس ياسين قدّام البناء؟",
+          "options": [
+            "Er ist wütend.",
+            "Er ist gleichgültig.",
+            "Er ist nervös und bewegt."
+          ],
+          "answer": 2,
+          "why_ar": "كان متوتّر (خايف يغلط) وفنفس الوقت متأثر حيت حلم بهاد النهار."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_de": "Die Sicherheitsschuhe",
+      "title_ar": "حذاء السلامة",
+      "paragraphs": [
+        {
+          "de": "Am Empfang wartet eine Frau mit einem Klemmbrett. „Du bist Yassine, oder? Ich bin Frau Krause, die Schichtleiterin.“ Sie gibt ihm die Hand und spricht langsam, damit er sie besser versteht. Das gefällt ihm.",
+          "ar": "فالاستقبال كانت كتسنّى وحدة عندها كلّيبورد. «نتا ياسين، صحيح؟ أنا مدام كراوزه، مسؤولة الوردية.» سلّمت عليه وهدات فالهدرة باش يفهمها مزيان. هاد الشي عجبو."
+        },
+        {
+          "de": "„Ohne Sicherheitsschuhe darfst du nicht in die Halle“, sagt sie. Sie gehen zusammen in einen kleinen Raum, wo Kleidung in Regalen liegt. Yassine bekommt eine orange Weste, Handschuhe und ein Paar schwere Schuhe in Größe 43.",
+          "ar": "«بلا حذاء السلامة ما تقدرش تدخل للهالة»، قالت. مشاو بجوج لبيت صغير فيه الحدّام مرتّب فرفوف. خدا ياسين ڤيست برتقالية، ڭان (قفّازات) وصباط ثقيل رقم 43."
+        },
+        {
+          "de": "Die Schuhe drücken ein bisschen, aber das stört ihn nicht. In der Halle ist es laut: Maschinen, Gabelstapler, Stimmen. Frau Krause zeigt ihm die Regale und erklärt, wie die Nummern funktionieren. Er wiederholt alles leise für sich.",
+          "ar": "الصباط كيعصر شوية، ولكن ما ضايقو. فالهالة الصداع: ماشينات، رافعات (كلاركات)، أصوات. ورّاتو مدام كراوزه الرفوف وشرحت ليه كيفاش كتخدم الأرقام. كان كيعاود كلشي بشوية لراسو."
+        },
+        {
+          "de": "„Heute arbeitest du mit Amina“, sagt sie. „Sie ist seit zwei Jahren hier und zeigt dir alles.“ Yassine nickt. Er hat plötzlich ein gutes Gefühl. Er ist nicht allein.",
+          "ar": "«اليوم غادي تخدم مع أمينة»، قالت. «هي هنا عامين وغادي تفهّمك كلشي.» هزّ راسو ياسين. حسّ فجأة بإحساس زوين. ماشي بوحدو."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "der Empfang",
+          "ar": "الاستقبال"
+        },
+        {
+          "de": "das Klemmbrett",
+          "ar": "لوح الكتابة"
+        },
+        {
+          "de": "die Schichtleiterin",
+          "ar": "مسؤولة الوردية"
+        },
+        {
+          "de": "die Halle",
+          "ar": "الهالة / المخزن الكبير"
+        },
+        {
+          "de": "der Handschuh",
+          "ar": "القفّاز"
+        },
+        {
+          "de": "drücken",
+          "ar": "يعصر / يضغط"
+        },
+        {
+          "de": "laut",
+          "ar": "فيه صداع / عالي"
+        },
+        {
+          "de": "der Gabelstapler",
+          "ar": "الرافعة (الكلارك)"
+        },
+        {
+          "de": "erklären",
+          "ar": "يشرح"
+        },
+        {
+          "de": "wiederholen",
+          "ar": "يعاود"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الأمر (Imperativ) مع du و Sie",
+        "body_ar": "باش تعطي أمر بالطريقة المؤدبة، كتستعمل الفعل فالأول وزيد Sie: «Zeigen Sie mir...». مع du كتحيّد -st: «Zeig mir...». فالصناعة والخدمة، Sie هي القاعدة.",
+        "examples": [
+          {
+            "de": "Zeigen Sie mir bitte die Regale.",
+            "ar": "ورّيني الرفوف من فضلك."
+          },
+          {
+            "de": "Warte hier, ich komme gleich.",
+            "ar": "تسنّى هنا، أنا جاي دغيا."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was braucht Yassine, um in die Halle zu gehen?",
+          "q_ar": "شنو خاص ياسين باش يدخل للهالة؟",
+          "options": [
+            "Einen Ausweis",
+            "Sicherheitsschuhe",
+            "Ein Formular"
+          ],
+          "answer": 1,
+          "why_ar": "قالت ليه: «بلا حذاء السلامة ما تدخلش»."
+        },
+        {
+          "q_de": "Wer zeigt Yassine heute die Arbeit?",
+          "q_ar": "شكون غادي يوريه الخدمة اليوم؟",
+          "options": [
+            "Frau Krause",
+            "Ein Praktikant",
+            "Amina"
+          ],
+          "answer": 2,
+          "why_ar": "مدام كراوزه قالت بلي غادي يخدم مع أمينة."
+        },
+        {
+          "q_de": "Warum fühlt er sich am Ende besser?",
+          "q_ar": "علاش حسّ براسو مزيان فالأخير؟",
+          "options": [
+            "Weil er nicht allein ist.",
+            "Weil die Schuhe passen.",
+            "Weil er mehr Geld bekommt."
+          ],
+          "answer": 0,
+          "why_ar": "النص قال: «ماشي بوحدو» — حيت عندو شكون يعاونو."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_de": "Ein Fehler mit dem Scanner",
+      "title_ar": "غلطة بالماسح",
+      "paragraphs": [
+        {
+          "de": "Amina ist ruhig und freundlich. Sie zeigt ihm den Scanner: „Du liest den Code auf der Palette, dann den Code auf dem Regal. Immer in dieser Reihenfolge.“ Yassine probiert es. Die ersten zehn Paletten klappen ohne Problem.",
+          "ar": "أمينة هادية وطيبة. ورّاتو الماسح: «كتقرا الكود اللي على الباليط، من بعد الكود اللي على الرف. دايماً بهاد الترتيب.» جرّب ياسين. أول عشر باليطات دازو بلا مشكل."
+        },
+        {
+          "de": "Dann kommt ein Lastwagen mit einer neuen Lieferung. Alles geht schnell, die Kollegen rufen Nummern, und Yassine wird nervös. Er scannt eine Palette zweimal. Auf dem kleinen Bildschirm erscheint ein rotes Zeichen.",
+          "ar": "من بعد جا كاميون بشحنة جديدة. كلشي كيدوز بالزربة، الكوليك كيعيّطو الأرقام، وياسين توتّر. مسح باليط جوج مرات. فالشاشة الصغيرة بانت علامة حمراء."
+        },
+        {
+          "de": "Sein Herz schlägt schneller. Er denkt: Jetzt habe ich es kaputt gemacht. Doch Amina kommt, schaut auf den Bildschirm und sagt: „Kein Problem. Das passiert am Anfang oft. Wir korrigieren das zusammen.“",
+          "ar": "قلبو بدا يدق بزربة. فكّر: دابا خسّرت كلشي. ولكن أمينة جات، شافت الشاشة وقالت: «ماشي مشكل. هاد الشي كيوقع بزاف فالبداية. غادي نصلّحوها بجوج.»"
+        },
+        {
+          "de": "Zusammen löschen sie den falschen Eintrag und scannen die Palette neu. Yassine atmet aus. Er merkt: Ein Fehler ist nicht das Ende. Man kann ihn reparieren, wenn man ihn zugibt.",
+          "ar": "بجوج مسحو الدخلة الغالطة وعاودو مسحو الباليط. تنفّس ياسين. فهم حاجة: الغلطة ماشي هي النهاية. تقدر تصلّحها إذا عترفت بها."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "der Scanner",
+          "ar": "الماسح"
+        },
+        {
+          "de": "der Code",
+          "ar": "الكود"
+        },
+        {
+          "de": "die Palette",
+          "ar": "الباليط"
+        },
+        {
+          "de": "die Reihenfolge",
+          "ar": "الترتيب"
+        },
+        {
+          "de": "klappen",
+          "ar": "تمشي مزيان / تنجح"
+        },
+        {
+          "de": "die Lieferung",
+          "ar": "الشحنة / التوصيل"
+        },
+        {
+          "de": "der Lastwagen",
+          "ar": "الكاميون"
+        },
+        {
+          "de": "der Bildschirm",
+          "ar": "الشاشة"
+        },
+        {
+          "de": "korrigieren",
+          "ar": "يصلّح"
+        },
+        {
+          "de": "zugeben",
+          "ar": "يعترف"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الأفعال المنفصلة (trennbare Verben)",
+        "body_ar": "أفعال بحال aufstehen، anfangen، zumachen كيتفرّقو: الجزء الأول كيمشي للفعل والبادئة كتمشي لآخر الجملة.",
+        "examples": [
+          {
+            "de": "Die Lieferung kommt an und wir fangen sofort an.",
+            "ar": "الشحنة كتوصل وحنا كنبداو دغيا."
+          },
+          {
+            "de": "Er schreibt die Nummer auf.",
+            "ar": "كيكتب الرقم."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was macht Yassine falsch?",
+          "q_ar": "شنو غلط فيه ياسين؟",
+          "options": [
+            "Er scannt eine Palette zweimal.",
+            "Er kommt zu spät.",
+            "Er verliert den Scanner."
+          ],
+          "answer": 0,
+          "why_ar": "مسح نفس الباليط جوج مرات."
+        },
+        {
+          "q_de": "Wie reagiert Amina?",
+          "q_ar": "كيفاش تفاعلات أمينة؟",
+          "options": [
+            "Sie wird böse.",
+            "Sie sagt, das passiert am Anfang oft.",
+            "Sie ruft die Chefin."
+          ],
+          "answer": 1,
+          "why_ar": "قالت ليه بلي هادشي كيوقع بزاف فالبداية."
+        },
+        {
+          "q_de": "Was lernt Yassine aus dem Fehler?",
+          "q_ar": "شنو تعلّم ياسين من الغلطة؟",
+          "options": [
+            "Dass Fehler normal sind und man sie reparieren kann.",
+            "Dass er den Scanner nicht mag.",
+            "Dass er schneller arbeiten muss."
+          ],
+          "answer": 0,
+          "why_ar": "فهم بلي الغلطة ماشي النهاية، وتقدر تصلّحها إذا عترفت."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_de": "Kaffee mit den Kollegen",
+      "title_ar": "قهوة مع الكوليك",
+      "paragraphs": [
+        {
+          "de": "Um halb zehn ist Pause. Amina zeigt ihm den Pausenraum: ein Tisch, eine Kaffeemaschine, ein Radio. Zwei Männer sitzen schon da und essen Brot mit Käse.",
+          "ar": "فالنص ديال العشرة هي البوز (الاستراحة). ورّاتو أمينة بيت الراحة: طاولة، ماشين القهوة، راديو. جوج رجال كانو قاعدين وكياكلو خبز مع فرماج."
+        },
+        {
+          "de": "„Das ist Yassine, er fängt heute an“, sagt Amina. Der ältere Mann stellt seine Tasse ab und sagt: „Willkommen. Ich bin Mehmet. Wenn du etwas nicht verstehst, frag einfach.“ Yassine bedankt sich auf Deutsch und auf Türkisch, und alle lachen.",
+          "ar": "«هادا ياسين، بدا اليوم»، قالت أمينة. الراجل الكبير حطّ الكاس ديالو وقال: «مرحبا. أنا محمد. إذا ما فهمتيش شي حاجة، غير سول.» شكرهم ياسين بالألماني وبالتركية، وكلهم ضحكو."
+        },
+        {
+          "de": "Sie reden über die Arbeit, über das Wetter und über ihre Familien. Yassine versteht etwa die Hälfte. Aber niemand lacht ihn aus, wenn er nach einem Wort fragt. Mehmet sagt: „So habe ich auch angefangen.“",
+          "ar": "هدرو على الخدمة، على الطقس، وعلى عائلاتهم. ياسين فهم تقريباً النص. ولكن حتى واحد ما ضحك عليه ملي سول على كلمة. قال محمد: «حتى أنا بهاد الطريقة بديت.»"
+        },
+        {
+          "de": "Am Abend sitzt Yassine im Bus nach Hause. Seine Füße tun weh und seine Hände sind schmutzig, aber er lächelt. Er schreibt seiner Mutter: „Erster Tag fertig. Es war gut.“ Dann schläft er fast im Bus ein.",
+          "ar": "بالليل كان ياسين فالطوبيس راجع للدار. رجليه كيوجعوه ويديه موسخين، ولكن كان متبسّم. كتب لمو: «أول نهار سالا. كان مزيان.» من بعد كاد ينام فالطوبيس."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Pause",
+          "ar": "الاستراحة"
+        },
+        {
+          "de": "der Pausenraum",
+          "ar": "بيت الاستراحة"
+        },
+        {
+          "de": "die Kaffeemaschine",
+          "ar": "ماشين القهوة"
+        },
+        {
+          "de": "die Tasse",
+          "ar": "الكاس"
+        },
+        {
+          "de": "abstellen",
+          "ar": "يحطّ"
+        },
+        {
+          "de": "sich bedanken",
+          "ar": "يشكر"
+        },
+        {
+          "de": "auslachen",
+          "ar": "يضحك على شي واحد"
+        },
+        {
+          "de": "etwa",
+          "ar": "تقريباً"
+        },
+        {
+          "de": "die Hälfte",
+          "ar": "النص"
+        },
+        {
+          "de": "wehtun",
+          "ar": "يوجع"
+        }
+      ],
+      "grammar": {
+        "title_ar": "als و wenn: الماضي والحاضر",
+        "body_ar": "als كتستعمل لحادثة واحدة فالماضي، وwenn للحوايج اللي كتعاود. هاد الفرق كيبان بزاف فقصص الماضي.",
+        "examples": [
+          {
+            "de": "Als er nach Hause kam, war es schon dunkel.",
+            "ar": "ملي رجع للدار، كان ظلام ديجا."
+          },
+          {
+            "de": "Wenn er ein Wort nicht versteht, fragt er.",
+            "ar": "إذا ما فهمش شي كلمة، كيسول."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Wer ist Mehmet?",
+          "q_ar": "شكون هو محمد؟",
+          "options": [
+            "Der Chef der Firma",
+            "Ein Kollege im Pausenraum",
+            "Ein Fahrer"
+          ],
+          "answer": 1,
+          "why_ar": "كان كوليك قاعد فبيت الاستراحة كياكل الخبز."
+        },
+        {
+          "q_de": "Wie viel versteht Yassine von dem Gespräch?",
+          "q_ar": "شحال فهم ياسين من الهدرة؟",
+          "options": [
+            "Alles",
+            "Nichts",
+            "Etwa die Hälfte"
+          ],
+          "answer": 2,
+          "why_ar": "النص قال: «فهم تقريباً النص»."
+        },
+        {
+          "q_de": "Was schreibt er seiner Mutter?",
+          "q_ar": "شنو كتب لمو؟",
+          "options": [
+            "Ich will zurückkommen.",
+            "Erster Tag fertig. Es war gut.",
+            "Ich habe keine Arbeit."
+          ],
+          "answer": 1,
+          "why_ar": "كتب ليها: «أول نهار سالا. كان مزيان.»"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_de": "Der erste Lohn",
+      "title_ar": "أول خلاص",
+      "paragraphs": [
+        {
+          "de": "Vier Wochen später liegt ein Brief im Briefkasten: die erste Lohnabrechnung. Yassine öffnet ihn am Küchentisch und schaut auf die Zahlen. Unten steht ein Betrag, der viel kleiner ist als der Betrag oben.",
+          "ar": "أربعة أسابيع من بعد، جا خطاب فالبوسط: أول ورقة خلاص. حلّها ياسين على طاولة الكوزينة وشاڤ فالأرقام. فالأسفل مكتوب مبلغ أصغر بزاف من اللي فوق."
+        },
+        {
+          "de": "Er ruft Amina an. „Warum steht oben 2.400 Euro und unten 1.680?“ Amina lacht. „Das ist normal. Oben ist Brutto, unten ist Netto. Der Staat nimmt Steuern, und die Versicherungen nehmen auch etwas.“",
+          "ar": "عيّط على أمينة. «علاش فوق 2400 يورو وتحت 1680؟» ضحكت أمينة. «هادي عادية. فوق هو Brutto (قبل الخصم)، وتحت هو Netto (بعد الخصم). الدولة كتاخد الضرائب، والتأمينات حتى هي كتاخد شي حاجة.»"
+        },
+        {
+          "de": "„Und was ist das hier: Lohnsteuer, Solidaritätszuschlag, Krankenversicherung, Rentenversicherung?“ fragt er. „Das sind die Abzüge. Die Rentenversicherung ist für später, wenn du alt bist. Das ist kein verlorenes Geld.“",
+          "ar": "«وهادشي شنو هو: ضريبة الأجر، التضامن، التأمين الصحي، تأمين التقاعد؟» سول. «هادو الخصومات. تأمين التقاعد لليوم اللي كتكبر فيه. ماشي فلوس خسرانة.»"
+        },
+        {
+          "de": "Yassine rechnet: Nach der Miete, dem Essen und dem Ticket bleibt nicht viel. Aber es bleibt etwas. Zum ersten Mal in seinem Leben verdient er genug, um zu sparen. Er überweist hundert Euro auf ein zweites Konto und schreibt in sein Heft: „Erster Monat. Ich habe es geschafft.“",
+          "ar": "حسب ياسين: من بعد الكرا، الماكلة، والتيكي، ما كيبقاش بزاف. ولكن كيبقى شي حاجة. أول مرة فحياتو كيربح بش يكفيه باش يوفر. صيفط مية يورو لحساب آخر وكتب فكرّاستو: «أول شهر. وصلت.»"
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Lohnabrechnung",
+          "ar": "ورقة الأجر"
+        },
+        {
+          "de": "der Betrag",
+          "ar": "المبلغ"
+        },
+        {
+          "de": "brutto",
+          "ar": "قبل الخصم"
+        },
+        {
+          "de": "netto",
+          "ar": "بعد الخصم"
+        },
+        {
+          "de": "die Steuer",
+          "ar": "الضريبة"
+        },
+        {
+          "de": "die Versicherung",
+          "ar": "التأمين"
+        },
+        {
+          "de": "der Abzug",
+          "ar": "الخصم"
+        },
+        {
+          "de": "die Rente",
+          "ar": "التقاعد"
+        },
+        {
+          "de": "sparen",
+          "ar": "يوفّر"
+        },
+        {
+          "de": "überweisen",
+          "ar": "يصيفط بالبنك"
+        }
+      ],
+      "grammar": {
+        "title_ar": "Brutto وNetto: كلمة كتسمعها كل شهر",
+        "body_ar": "Brutto هو الأجر قبل الخصومات، Netto هو اللي كيوصل للحساب. الفرق كيتسمى Abzüge (الخصومات): Steuern (ضرائب)، Krankenversicherung، Rentenversicherung، Arbeitslosenversicherung.",
+        "examples": [
+          {
+            "de": "Brutto verdiene ich 2.400 Euro, netto bekomme ich 1.680.",
+            "ar": "قبل الخصم كنربح 2400، وبعد الخصم كناخد 1680."
+          },
+          {
+            "de": "Die Rentenversicherung ist kein verlorenes Geld.",
+            "ar": "تأمين التقاعد ماشي فلوس خسرانة."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was ist der Unterschied zwischen brutto und netto?",
+          "q_ar": "شنو الفرق بين brutto وnetto؟",
+          "options": [
+            "Brutto ist vor den Abzügen, netto danach",
+            "Netto ist mehr Geld",
+            "Es ist dasselbe"
+          ],
+          "answer": 0,
+          "why_ar": "Brutto قبل الخصم، Netto بعد الخصم."
+        },
+        {
+          "q_de": "Wofür ist die Rentenversicherung?",
+          "q_ar": "علاش كتصلح Rentenversicherung؟",
+          "options": [
+            "Für das Alter",
+            "Für die Miete",
+            "Für das Essen"
+          ],
+          "answer": 0,
+          "why_ar": "لليوم اللي كتكبر فيه."
+        },
+        {
+          "q_de": "Was macht Yassine mit hundert Euro?",
+          "q_ar": "شنو دار ياسين بالميّة يورو؟",
+          "options": [
+            "Er spart sie",
+            "Er kauft Schuhe",
+            "Er schickt sie nach Hause"
+          ],
+          "answer": 0,
+          "why_ar": "صيفطهم لحساب آخر باش يوفّر."
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "q_de": "Warum ist Yassine am Anfang nervös?",
+      "q_ar": "علاش ياسين كان متوتّر فالبداية؟",
+      "options": [
+        "Weil es sein erster Arbeitstag ist.",
+        "Weil er den Bus verpasst hat.",
+        "Weil er kein Geld hat."
+      ],
+      "answer": 0,
+      "why_ar": "كان خايف يغلط حيت أول نهار خدمة ليه."
+    },
+    {
+      "q_de": "Was gibt ihm Frau Krause?",
+      "q_ar": "شنو عطاتو مدام كراوزه؟",
+      "options": [
+        "Ein Handy",
+        "Eine Weste, Handschuhe und Schuhe",
+        "Ein Auto"
+      ],
+      "answer": 1,
+      "why_ar": "عطاتو ڤيست، ڭان، وحذاء السلامة."
+    },
+    {
+      "q_de": "Was bedeutet „in dieser Reihenfolge“?",
+      "q_ar": "شنو كتعني «in dieser Reihenfolge»؟",
+      "options": [
+        "Sehr schnell",
+        "In dieser Ordnung",
+        "Ohne Pause"
+      ],
+      "answer": 1,
+      "why_ar": "كتعني «بهاد الترتيب»."
+    },
+    {
+      "q_de": "Was macht Amina, als der Fehler passiert?",
+      "q_ar": "شنو دارت أمينة ملي وقعت الغلطة؟",
+      "options": [
+        "Sie hilft ihm ruhig.",
+        "Sie schimpft mit ihm.",
+        "Sie geht weg."
+      ],
+      "answer": 0,
+      "why_ar": "بقات هادية وعاونتو يصلّح الغلطة."
+    },
+    {
+      "q_de": "Ergänze: Er hat Angst, ___ er einen Fehler macht.",
+      "q_ar": "كمّل: خايف ___ يغلط.",
+      "options": [
+        "dass",
+        "weil",
+        "wenn"
+      ],
+      "answer": 1,
+      "why_ar": "هنا كنبينو السبب، إذن «weil»."
+    },
+    {
+      "q_de": "Ergänze: Er merkt, ___ ein Fehler nicht das Ende ist.",
+      "q_ar": "كمّل: فهم ___ الغلطة ماشي النهاية.",
+      "options": [
+        "dass",
+        "weil",
+        "als"
+      ],
+      "answer": 0,
+      "why_ar": "من بعد أفعال الرأي والمعرفة كنجيبو «dass»."
+    },
+    {
+      "q_de": "Welches Wort passt? Am Abend ___ Yassine im Bus fast ein.",
+      "q_ar": "أشمن كلمة كتمشي؟ بالليل ياسين ___ فالطوبيس.",
+      "options": [
+        "schläft",
+        "arbeitet",
+        "isst"
+      ],
+      "answer": 0,
+      "why_ar": "«einschlafen» = ينام، والمعنى: كاد ينام فالطوبيس."
+    },
+    {
+      "q_de": "Was ist die wichtigste Lehre der Geschichte?",
+      "q_ar": "شنو هو أهم درس فالقصة؟",
+      "options": [
+        "Fehler sind normal, man kann sie reparieren.",
+        "Man darf nie Fragen stellen.",
+        "Deutsch ist zu schwer."
+      ],
+      "answer": 0,
+      "why_ar": "القصة كلها على بلي الغلطة كتصلّح، والسؤال كيتعلّم."
+    }
+  ]
+}

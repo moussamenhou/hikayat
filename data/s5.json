@@ -1,0 +1,681 @@
+{
+  "id": "ausbildung",
+  "no": "05",
+  "title_de": "Eine Ausbildung in der Pflege",
+  "title_ar": "تكوين مهني فالتمريض",
+  "theme_de": "Ausbildung",
+  "theme_ar": "التكوين",
+  "level": "B1",
+  "minutes": 19,
+  "words": 678,
+  "palette": {
+    "bg": "#0f3b3f",
+    "ink": "#082628",
+    "accent": "#f2c9a8",
+    "paper": "#eef4f3"
+  },
+  "summary_ar": "إيمان بدات تكوينها فتمريض فمستشفى فهامبورغ. من أول نهار فالقسم، للتسليم بين الورديات، لمريض غضبان ما فهماتوش، حتى لامتحان نص السنة. قصة على الطريق الصعب اللي كيبدّل الحياة.",
+  "summary_de": "Imane beginnt ihre Ausbildung zur Pflegefachfrau in einem Krankenhaus in Hamburg. Vom ersten Tag auf der Station über die Übergabe und einen schwierigen Patienten bis zur Zwischenprüfung.",
+  "chapters": [
+    {
+      "n": 1,
+      "title_de": "Der erste Tag auf der Station",
+      "title_ar": "أول نهار فالقسم",
+      "paragraphs": [
+        {
+          "de": "Imane steht um halb fünf auf. Ihr Zug fährt um sechs, und sie will nicht zu spät kommen. Heute ist ihr erster Tag auf der Station 4B. Sie hat zwei Jahre auf diesen Tag gewartet: zuerst der Sprachkurs, dann die Papiere, dann die Zusage.",
+          "ar": "إيمان فاقات فالنص ديال الخمسة. الطرين كيمشي فالسيتة، وما بغاتش توصل متأخرة. اليوم هو أول نهار ليها فالقسم 4B. تسنّات عامين على هاد النهار: الأول كورس الألمانية، من بعد الورقات، من بعد القبول."
+        },
+        {
+          "de": "Die Praxisanleiterin heißt Schwester Katrin. Sie ist ruhig und spricht deutlich. „Du musst heute nichts können“, sagt sie. „Du musst nur zuhören und fragen. Fragen ist hier keine Schwäche.“",
+          "ar": "المسؤولة على التكوين سميتها الأخت كاترين. هادية وكتّهدر بوضوح. «اليوم ما خاصكش تعرفي تديري والو،» قالت. «خاصك غير تسمعي وتسولي. السؤال هنا ماشي ضعف.»"
+        },
+        {
+          "de": "Katrin zeigt ihr die Station: das Zimmer der Patienten, den Aufenthaltsraum, den Schrank mit den Materialien, den Raum für die Übergabe. Imane schreibt alles in ein kleines Heft. Ihre Hand zittert ein bisschen.",
+          "ar": "ورّاتها كاترين القسم: بيت المرضى، بيت الجلوس، الخزانة ديال المواد، وبيت التسليم. كتبات إيمان كلشي فكرّاسة صغيرة. يدها كانت كترتعش شوية."
+        },
+        {
+          "de": "Um acht Uhr kommt der erste Patient. Er ist alt, freundlich und heißt Herr Petersen. „Sie sind neu, oder?“ fragt er. Imane nickt. „Dann machen Sie das gut. Ich war auch mal neu.“",
+          "ar": "فالثمانية جا أول مريض. كبير، طيب، وسميتو السيد بيترسن. «نتي جديدة، صحيح؟» سول. هزّات راسها إيمان. «إذن غادي تديريها مزيان. حتى أنا كنت جديد مرة.»"
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Station",
+          "ar": "القسم (فالمستشفى)"
+        },
+        {
+          "de": "die Praxisanleiterin",
+          "ar": "المسؤولة على التكوين العملي"
+        },
+        {
+          "de": "deutlich",
+          "ar": "بوضوح"
+        },
+        {
+          "de": "zuhören",
+          "ar": "يسمع"
+        },
+        {
+          "de": "die Schwäche",
+          "ar": "الضعف"
+        },
+        {
+          "de": "der Aufenthaltsraum",
+          "ar": "بيت الجلوس"
+        },
+        {
+          "de": "das Material",
+          "ar": "المواد"
+        },
+        {
+          "de": "die Übergabe",
+          "ar": "التسليم بين الورديات"
+        },
+        {
+          "de": "zittern",
+          "ar": "يرتعش"
+        },
+        {
+          "de": "die Zusage",
+          "ar": "القبول"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Ich muss nur zuhören» — müssen + الفعل فالأخير",
+        "body_ar": "مع müssen، الفعل الرئيسي كيمشي لآخر الجملة فالمصدر: «Du musst zuhören.» وإذا كانت الجملة فيها نفي، النفي كيجي قبل: «Du musst nichts können.»",
+        "examples": [
+          {
+            "de": "Du musst nur zuhören und fragen.",
+            "ar": "خاصك غير تسمعي وتسولي."
+          },
+          {
+            "de": "Sie muss heute früh aufstehen.",
+            "ar": "خاصها تفيق بكري اليوم."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Warum steht Imane so früh auf?",
+          "q_ar": "علاش فاقات إيمان بكري؟",
+          "options": [
+            "Weil sie nicht zu spät kommen will.",
+            "Weil sie Sport macht.",
+            "Weil der Zug ausgefallen ist."
+          ],
+          "answer": 0,
+          "why_ar": "بغات توصل ف الوقت للقسم."
+        },
+        {
+          "q_de": "Was sagt Katrin über Fragen?",
+          "q_ar": "شنو قالت كاترين على السؤال؟",
+          "options": [
+            "Fragen ist keine Schwäche.",
+            "Man soll nicht fragen.",
+            "Nur der Arzt darf fragen."
+          ],
+          "answer": 0,
+          "why_ar": "قالت: السؤال هنا ماشي ضعف."
+        },
+        {
+          "q_de": "Wie reagiert Herr Petersen?",
+          "q_ar": "كيفاش تفاعل السيد بيترسن؟",
+          "options": [
+            "Er ist freundlich und ermutigt sie.",
+            "Er beschwert sich.",
+            "Er sagt nichts."
+          ],
+          "answer": 0,
+          "why_ar": "قال ليها بلي غادي تديرها مزيان، حيت حتى هو كان جديد."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_de": "Die Übergabe",
+      "title_ar": "التسليم",
+      "paragraphs": [
+        {
+          "de": "Um halb sieben Uhr morgens treffen sich alle im kleinen Raum. Die Nachtschicht übergibt an die Tagschicht. Eine Kollegin liest vor: „Zimmer 12, Frau Yilmaz, gestern operiert, viel Schmerz, wenig getrunken.“",
+          "ar": "فالنص ديال السبع ديال الصباح كيتلاقاو كلهم فالبيت الصغير. وردية الليل كتسلّم لوردية النهار. وحدة من الكوليك قرأت: «البيت 12، السيدة يلماز، تعمّلت البارح، وجع بزاف، شربات قليل.»"
+        },
+        {
+          "de": "Imane versteht nicht jedes Wort. „Operiert“ kennt sie, „Schmerz“ auch. Aber „Blutzucker“ und „Verband“ muss sie im Heft nachschauen. Sie schreibt sie groß auf und unterstreicht sie rot.",
+          "ar": "إيمان ما فهماتش كل كلمة. «operiert» كتعرفها، و«Schmerz» حتى هي. ولكن «Blutzucker» (السكر فالدم) و«Verband» (الرباطة) خاصها تقلّب عليهم فالكرّاسة. كتباتهم بحروف كبيرة وسطّرات عليهم بالأحمر."
+        },
+        {
+          "de": "Katrin sagt: „Wenn du ein Wort nicht kennst, frag sofort. Bei uns ist es gefährlich, etwas nicht zu verstehen und nichts zu sagen.“ Imane nickt. Diese Regel versteht sie sehr gut.",
+          "ar": "كاترين قالت: «إذا ما عرفتيش شي كلمة، سولي دغيا. عندنا خطير ملي ما تفهمش حاجة وما تقولش والو.» هزّات إيمان راسها. هاد القاعدة فهماتها مزيان."
+        },
+        {
+          "de": "Nach der Übergabe gehen sie zu den Patienten. Imane misst Blutdruck und Fieber, notiert alles und bringt Wasser. Es ist einfache Arbeit, aber sie macht sie langsam und genau. Am Ende der Schicht sind ihre Füße müde und ihr Kopf voll.",
+          "ar": "من بعد التسليم مشاو عند المرضى. قاست إيمان الضغط والسخانة، كتبات كلشي، وجابت الما. خدمة بسيطة، ولكن كانت كتديرها بشوية وبدقة. فآخر الوردية رجليها عييّين وراسها عامر."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Nachtschicht",
+          "ar": "وردية الليل"
+        },
+        {
+          "de": "die Tagschicht",
+          "ar": "وردية النهار"
+        },
+        {
+          "de": "übergeben",
+          "ar": "يسلّم"
+        },
+        {
+          "de": "operieren",
+          "ar": "يعمّل عملية"
+        },
+        {
+          "de": "der Schmerz",
+          "ar": "الوجع"
+        },
+        {
+          "de": "der Blutzucker",
+          "ar": "السكر فالدم"
+        },
+        {
+          "de": "der Verband",
+          "ar": "الرباطة"
+        },
+        {
+          "de": "nachschauen",
+          "ar": "يقلّب / يتأكد"
+        },
+        {
+          "de": "unterstreichen",
+          "ar": "يسطّر تحت"
+        },
+        {
+          "de": "gefährlich",
+          "ar": "خطير"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الكلمات المركّبة: Blutzucker",
+        "body_ar": "الألمانية كتخلق كلمات جديدة بتركيب جوج: Blut + Zucker = Blutzucker. فالمجال الطبي هادشي بزاف: Krankenhaus (دار المرض)، Blutdruck (الضغط)، Notfall (الحالة المستعجلة).",
+        "examples": [
+          {
+            "de": "Der Blutzucker ist zu hoch.",
+            "ar": "السكر فالدم عالي بزاف."
+          },
+          {
+            "de": "Sie braucht einen neuen Verband.",
+            "ar": "خاصها رباطة جديدة."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was macht die Nachtschicht um halb sieben?",
+          "q_ar": "شنو كتدير وردية الليل فالنص ديال السبع؟",
+          "options": [
+            "Sie übergibt an die Tagschicht.",
+            "Sie geht nach Hause ohne Worte.",
+            "Sie putzt die Zimmer."
+          ],
+          "answer": 0,
+          "why_ar": "كتسلّم لوردية النهار."
+        },
+        {
+          "q_de": "Was macht Imane mit unbekannten Wörtern?",
+          "q_ar": "شنو كتدير إيمان بالكلمات اللي ما كتعرفهاش؟",
+          "options": [
+            "Sie schreibt sie auf und fragt.",
+            "Sie ignoriert sie.",
+            "Sie schreibt sie auf Englisch."
+          ],
+          "answer": 0,
+          "why_ar": "كتباتهم وسطّرات عليهم، وكاترين قالت ليها تسول."
+        },
+        {
+          "q_de": "Warum ist es gefährlich, nichts zu sagen?",
+          "q_ar": "علاش خطير ملي ما تقولش والو؟",
+          "options": [
+            "Weil man dann Fehler bei Patienten machen kann.",
+            "Weil der Chef böse wird.",
+            "Weil man weniger Geld bekommt."
+          ],
+          "answer": 0,
+          "why_ar": "فالطب، عدم الفهم كيسبب غلطات فالمريض."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_de": "Frau Yilmaz weint",
+      "title_ar": "السيدة يلماز كتبكي",
+      "paragraphs": [
+        {
+          "de": "Am dritten Tag geht Imane allein in Zimmer 12. Frau Yilmaz liegt im Bett und weint. „Ich habe solche Schmerzen“, sagt sie schnell. „Und niemand kommt. Ich rufe und niemand kommt.“",
+          "ar": "فالنهار الثالث مشات إيمان بوحدها للبيت 12. السيدة يلماز متمدّدة فالفراش وكتُبكي. «عندي وجع كبير،» قالت بالزربة. «وحتى واحد ما كيجي. كنعيّط وحتى واحد ما كيجي.»"
+        },
+        {
+          "de": "Imane versteht die Wörter, aber sie weiß nicht, was sie tun soll. Ihr Herz klopft. Sie will helfen, aber sie hat Angst, etwas falsch zu machen. Für einen Moment steht sie einfach da.",
+          "ar": "إيمان فهمات الكلمات، ولكن ما عرفاتش شنو تدير. قلبها كيدق. بغات تعاون، ولكن خايفة تغلط. لشي لحظة بقات واقفة بلا حركة."
+        },
+        {
+          "de": "Dann denkt sie an Katrins Satz. Sie atmet tief ein und sagt langsam: „Ich verstehe Sie. Ich hole sofort Hilfe. Bitte warten Sie eine Minute.“ Sie geht schnell zur Kollegin und sagt: „Zimmer 12 hat starke Schmerzen. Bitte komm.“",
+          "ar": "من بعد فكرات فكلام كاترين. تنفّست بعمق وقالت بشوية: «فهمتك. غادي نجيب المساعدة دغيا. عافاك تسنّي دقيقة.» مشات بالزربة للكوليك وقالت: «البيت 12 عندها وجع قوي. عافاك جي.»"
+        },
+        {
+          "de": "Die Kollegin kommt mit einem Schmerzmittel. Zwanzig Minuten später ist Frau Yilmaz ruhiger. Sie nimmt Imans Hand und sagt: „Danke, dass du geblieben bist.“ Imane merkt: Ihre Worte waren einfach, aber sie haben gereicht.",
+          "ar": "جات الكوليك بدوا ضد الوجع. عشرين دقيقة من بعد، السيدة يلماز ولّات هادية. قبضات يد إيمان وقالت: «شكراً حيت بقيتي معايا.» فهمت إيمان: كلامها كان بسيط، ولكن كفى."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "weinen",
+          "ar": "يبكي"
+        },
+        {
+          "de": "der Schmerz / die Schmerzen",
+          "ar": "الوجع"
+        },
+        {
+          "de": "die Hilfe",
+          "ar": "المساعدة"
+        },
+        {
+          "de": "holen",
+          "ar": "يجيب"
+        },
+        {
+          "de": "das Schmerzmittel",
+          "ar": "دوا الوجع"
+        },
+        {
+          "de": "ruhig",
+          "ar": "هادي"
+        },
+        {
+          "de": "reichen",
+          "ar": "يكفي"
+        },
+        {
+          "de": "die Angst",
+          "ar": "الخوف"
+        },
+        {
+          "de": "sofort",
+          "ar": "دغيا"
+        },
+        {
+          "de": "bleiben",
+          "ar": "يبقى"
+        }
+      ],
+      "grammar": {
+        "title_ar": "جملة مفيدة: «Ich hole sofort Hilfe»",
+        "body_ar": "فالحالات المستعجلة، جمل قصيرة وواضحة أحسن من كلام طويل. «Ich hole Hilfe» (غادي نجيب المساعدة) و«Bitte warten Sie» (تسنّى عافاك) كافيين.",
+        "examples": [
+          {
+            "de": "Ich verstehe Sie. Ich hole sofort Hilfe.",
+            "ar": "فهمتك. غادي نجيب المساعدة دغيا."
+          },
+          {
+            "de": "Bitte warten Sie eine Minute.",
+            "ar": "تسنّى دقيقة عافاك."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Warum weint Frau Yilmaz?",
+          "q_ar": "علاش كتّبكي السيدة يلماز؟",
+          "options": [
+            "Sie hat starke Schmerzen und fühlt sich allein.",
+            "Sie hat Hunger.",
+            "Sie will nach Hause."
+          ],
+          "answer": 0,
+          "why_ar": "عندها وجع كبير وكتحسّ براسها بوحدها."
+        },
+        {
+          "q_de": "Was macht Imane zuerst?",
+          "q_ar": "شنو دارت إيمان فالأول؟",
+          "options": [
+            "Sie holt eine Kollegin.",
+            "Sie ruft die Polizei.",
+            "Sie geht weg."
+          ],
+          "answer": 0,
+          "why_ar": "مشات جابت الكوليك باش تعاون."
+        },
+        {
+          "q_de": "Was sagt Frau Yilmaz am Ende?",
+          "q_ar": "شنو قالت السيدة يلماز فالأخير؟",
+          "options": [
+            "Danke, dass du geblieben bist.",
+            "Ich will einen anderen Arzt.",
+            "Ich gehe nach Hause."
+          ],
+          "answer": 0,
+          "why_ar": "شكراتها حيت بقات معاها."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_de": "Nach sechs Monaten",
+      "title_ar": "من بعد ستة أشهر",
+      "paragraphs": [
+        {
+          "de": "Sechs Monate später sitzt Imane in der Pause mit einem Kaffee. Sie versteht jetzt fast die ganze Übergabe. Sie kennt die Abkürzungen, die Namen der Medikamente und die kleinen Regeln der Station.",
+          "ar": "ستة أشهر من بعد، قعدات إيمان فالبوز مع قهوة. دابا كتفهم تقريباً التسليم كامل. كتعرف الاختصارات، سميات الأدوية، والقواعد الصغيرة ديال القسم."
+        },
+        {
+          "de": "Katrin sagt: „Du hast dich verändert. Am Anfang hast du bei jedem Wort gezittert. Jetzt fragst du ruhig, und du merkst selbst, wenn etwas nicht stimmt.“ Imane lächelt. Das ist das schönste Lob, das sie hören konnte.",
+          "ar": "كاترين قالت: «تبدّلتي. فالبداية كنتي كترتعشي على كل كلمة. دابا كتسولي بهدوء، وكتفيقي براسك ملي شي حاجة ماشي مزيانة.» تبسّمت إيمان. هادا أحسن مدح قدرت تسمعو."
+        },
+        {
+          "de": "Am Abend ruft sie ihre Mutter in Marokko an. „Mama, ich habe die Zwischenprüfung bestanden.“ Ihre Mutter schweigt kurz, dann sagt sie: „Ich wusste, dass du es schaffst.“ Imane hört, dass ihre Mutter weint.",
+          "ar": "بالليل عيّطات على مو فالمغرب: «أمي، نجحت فالامتحان ديال نص السنة.» سكتت مو شي لحظة، من بعد قالت: «كنت عارفة بلي غادي تنجحي.» سمعات إيمان بلي مو كتّبكي."
+        },
+        {
+          "de": "Imane schaut aus dem Fenster. Vor zwei Jahren war sie in Casablanca und sprach kaum Deutsch. Heute arbeitet sie in einem Hamburger Krankenhaus und hilft Menschen. Es war nicht leicht. Aber es war möglich.",
+          "ar": "شافت إيمان من الشرجم. عامين هادي كانت فالدار البيضاء وبصعوبة كتهدر الألمانية. اليوم كتخدم فمستشفى فهامبورغ وكتعاون الناس. ما كانش ساهل. ولكن كان ممكن."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Abkürzung",
+          "ar": "الاختصار"
+        },
+        {
+          "de": "bemerken",
+          "ar": "يلاحظ"
+        },
+        {
+          "de": "stimmen",
+          "ar": "يكون صحيح"
+        },
+        {
+          "de": "sich verändern",
+          "ar": "يتبدّل"
+        },
+        {
+          "de": "das Lob",
+          "ar": "المدح"
+        },
+        {
+          "de": "die Zwischenprüfung",
+          "ar": "امتحان نص السنة"
+        },
+        {
+          "de": "bestehen",
+          "ar": "ينجح"
+        },
+        {
+          "de": "schweigen",
+          "ar": "يسكت"
+        },
+        {
+          "de": "schaffen",
+          "ar": "يوصل / ينجح"
+        },
+        {
+          "de": "möglich",
+          "ar": "ممكن"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Ich habe die Prüfung bestanden» — Perfekt",
+        "body_ar": "الأفعال اللي ما كتاخدش sein كتاخد haben: ich habe bestanden, ich habe gearbeitet, ich habe gefragt. الـ Partizip كيمشي لآخر الجملة.",
+        "examples": [
+          {
+            "de": "Ich habe die Zwischenprüfung bestanden.",
+            "ar": "نجحت فامتحان نص السنة."
+          },
+          {
+            "de": "Sie hat zwei Jahre darauf gewartet.",
+            "ar": "تسنّات عامين على هادشي."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was versteht Imane nach sechs Monaten?",
+          "q_ar": "شنو كتفهم إيمان من بعد ستة أشهر؟",
+          "options": [
+            "Fast die ganze Übergabe",
+            "Nur die Namen",
+            "Noch nichts"
+          ],
+          "answer": 0,
+          "why_ar": "كتفهم تقريباً التسليم كامل."
+        },
+        {
+          "q_de": "Was sagt Katrin über sie?",
+          "q_ar": "شنو قالت كاترين عليها؟",
+          "options": [
+            "Du hast dich verändert.",
+            "Du musst mehr arbeiten.",
+            "Du sollst gehen."
+          ],
+          "answer": 0,
+          "why_ar": "قالت ليها بلي تبدّلات وولّات كتسول بهدوء."
+        },
+        {
+          "q_de": "Was hat sie bestanden?",
+          "q_ar": "فاش نجحت؟",
+          "options": [
+            "Die Zwischenprüfung",
+            "Den Führerschein",
+            "Einen Sprachtest"
+          ],
+          "answer": 0,
+          "why_ar": "نجحت فامتحان نص السنة."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_de": "Die praktische Prüfung",
+      "title_ar": "الامتحان العملي",
+      "paragraphs": [
+        {
+          "de": "Am Morgen der Prüfung steht Imane eine Stunde früher auf. Sie hat ihre weiße Uniform gebügelt und ihre Haare zusammengebunden. In der Tasche liegen ein Notizbuch, ein Kugelschreiber und zwei Tablettenschachteln zum Üben.",
+          "ar": "صباح الامتحان فاقات إيمان ساعة قبل. كوّتت الڤيست البيضا وربطات شعرها. فالجيب كاين كرّاسة، ستيلو، وجوج علب دوا للتمرين."
+        },
+        {
+          "de": "Die Prüferin heißt Frau Böhm. Sie sitzt mit einem Klemmbrett am Rand des Zimmers und schaut zu. Imane wäscht sich die Hände, stellt sich vor und erklärt dem Patienten jeden Schritt, den sie macht.",
+          "ar": "الممتحنة سميتها مدام بوهم. قعدات بكلّيبورد فجنب البيت وكتشوف. غسلت إيمان يديها، عرّفات براسها، وشرحت للمريض كل خطوة كتدير."
+        },
+        {
+          "de": "Ihre Hände zittern ein bisschen, aber ihre Stimme ist ruhig. „Ich messe jetzt Ihren Blutdruck. Sie spüren einen leichten Druck am Arm.“ Der Patient lächelt. Frau Böhm schreibt etwas auf.",
+          "ar": "يديها كانو كترتعشو شوية، ولكن صوتها كان هادي. «دابا غادي نقيس الضغط ديالك. غادي تحسّ بشي ضغط خفيف فدراعك.» تبسّم المريض. مدام بوهم كتبات شي حاجة."
+        },
+        {
+          "de": "Nach zwanzig Minuten sagt Frau Böhm: „Danke, das war gut. Sie haben ruhig gesprochen und den Patienten einbezogen. Beim nächsten Mal achten Sie mehr auf die Dokumentation.“ Imane nickt. Es war nicht perfekt. Aber es war gut.",
+          "ar": "من بعد عشرين دقيقة قالت مدام بوهم: «شكراً، كان مزيان. هدرتي بهدوء وشركتي المريض. فالمرة الجاية ديري تركيز أكثر على التوثيق.» هزّات إيمان راسها. ما كانش كامل. ولكن كان مزيان."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Prüfung",
+          "ar": "الامتحان"
+        },
+        {
+          "de": "bügeln",
+          "ar": "يكوي"
+        },
+        {
+          "de": "die Prüferin",
+          "ar": "الممتحنة"
+        },
+        {
+          "de": "zuschauen",
+          "ar": "يشوف / يراقب"
+        },
+        {
+          "de": "sich vorstellen",
+          "ar": "يعرّف براسو"
+        },
+        {
+          "de": "der Schritt",
+          "ar": "الخطوة"
+        },
+        {
+          "de": "der Blutdruck",
+          "ar": "ضغط الدم"
+        },
+        {
+          "de": "einbeziehen",
+          "ar": "يشرك"
+        },
+        {
+          "de": "achten auf",
+          "ar": "يدير بالو لـ"
+        },
+        {
+          "de": "die Dokumentation",
+          "ar": "التوثيق"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Ich messe jetzt Ihren Blutdruck» — الترتيب",
+        "body_ar": "فالجملة الألمانية، الفعل فالمكان الثاني. إذا بدات الجملة بزمان ولا مكان، الفاعل كيجي مورا الفعل: «Jetzt messe ich...». و«Ihren» هي الملكية الرسمية (ديالك المؤدبة).",
+        "examples": [
+          {
+            "de": "Jetzt messe ich Ihren Blutdruck.",
+            "ar": "دابا غادي نقيس الضغط ديالك."
+          },
+          {
+            "de": "Beim nächsten Mal achten Sie mehr auf die Dokumentation.",
+            "ar": "فالمرة الجاية ديري تركيز أكثر على التوثيق."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Wer prüft Imane?",
+          "q_ar": "شكون كيمتحن إيمان؟",
+          "options": [
+            "Frau Böhm",
+            "Katrin",
+            "Ein Arzt"
+          ],
+          "answer": 0,
+          "why_ar": "مدام بوهم، بالمكتبورد."
+        },
+        {
+          "q_de": "Was macht Imane vor dem Patienten?",
+          "q_ar": "شنو كتدير إيمان قدّام المريض؟",
+          "options": [
+            "Sie wäscht die Hände und stellt sich vor",
+            "Sie ruft den Chef",
+            "Sie liest ein Buch"
+          ],
+          "answer": 0,
+          "why_ar": "غسلت يديها وعرّفات براسها."
+        },
+        {
+          "q_de": "Was soll sie beim nächsten Mal besser machen?",
+          "q_ar": "شنو خاصها تحسّن فالمرة الجاية؟",
+          "options": [
+            "Die Dokumentation",
+            "Das Sprechen",
+            "Die Uniform"
+          ],
+          "answer": 0,
+          "why_ar": "قالت ليها ديري تركيز على التوثيق."
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "q_de": "Was ist eine Ausbildung?",
+      "q_ar": "شنو هي Ausbildung؟",
+      "options": [
+        "Eine praktische Berufsausbildung",
+        "Ein Studium",
+        "Ein Praktikum ohne Vertrag"
+      ],
+      "answer": 0,
+      "why_ar": "تكوين مهني عملي مع عقد."
+    },
+    {
+      "q_de": "Was bedeutet „Praxisanleiterin“?",
+      "q_ar": "شنو كتعني «Praxisanleiterin»؟",
+      "options": [
+        "Die Person, die die Ausbildung im Alltag begleitet",
+        "Die Ärztin",
+        "Die Chefin der Klinik"
+      ],
+      "answer": 0,
+      "why_ar": "هي اللي كتتابع التكوين فالخدمة اليومية."
+    },
+    {
+      "q_de": "Warum ist die Übergabe wichtig?",
+      "q_ar": "علاش التسليم مهم؟",
+      "options": [
+        "Weil man Informationen über Patienten weitergibt",
+        "Weil man Kaffee trinkt",
+        "Weil man die Kleidung wechselt"
+      ],
+      "answer": 0,
+      "why_ar": "فيها كيتعطاو المعلومات على المرضى."
+    },
+    {
+      "q_de": "Ergänze: Du ___ heute nichts können.",
+      "q_ar": "كمّل: اليوم ما ___ والو.",
+      "options": [
+        "musst",
+        "willst",
+        "darfst"
+      ],
+      "answer": 0,
+      "why_ar": "المعنى: ما خاصكش تعرف والو — «musst»."
+    },
+    {
+      "q_de": "Ergänze: Sie ___ die Prüfung bestanden.",
+      "q_ar": "كمّل: هي ___ الامتحان.",
+      "options": [
+        "hat",
+        "ist",
+        "wird"
+      ],
+      "answer": 0,
+      "why_ar": "«bestehen» كتاخد haben فالماضي."
+    },
+    {
+      "q_de": "Welches Wort passt? Ich ___ sofort Hilfe.",
+      "q_ar": "أشمن كلمة كتمشي؟ غادي ___ المساعدة دغيا.",
+      "options": [
+        "hole",
+        "verkaufe",
+        "vergesse"
+      ],
+      "answer": 0,
+      "why_ar": "«holen» = يجيب."
+    },
+    {
+      "q_de": "Was bedeutet „Schmerzmittel“?",
+      "q_ar": "شنو كتعني «Schmerzmittel»؟",
+      "options": [
+        "Medikament gegen Schmerzen",
+        "Ein Verband",
+        "Ein Arzt"
+      ],
+      "answer": 0,
+      "why_ar": "دوا ضد الوجع."
+    },
+    {
+      "q_de": "Was ist die Botschaft der Geschichte?",
+      "q_ar": "شنو رسالة القصة؟",
+      "options": [
+        "Mit Geduld und Fragen kommt man weit.",
+        "Man muss alles allein schaffen.",
+        "Sprache ist nicht wichtig."
+      ],
+      "answer": 0,
+      "why_ar": "بالصبر والسؤال كتوصل بعيد."
+    }
+  ]
+}

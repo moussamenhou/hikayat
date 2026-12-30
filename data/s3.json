@@ -1,0 +1,681 @@
+{
+  "id": "arzt",
+  "no": "03",
+  "title_de": "Beim Arzt: die Krankschreibung",
+  "title_ar": "عند الطبيب: الشهادة المرضية",
+  "theme_de": "Gesundheit",
+  "theme_ar": "الصحة",
+  "level": "B1",
+  "minutes": 18,
+  "words": 629,
+  "palette": {
+    "bg": "#1f3557",
+    "ink": "#101d31",
+    "accent": "#cfe0f2",
+    "paper": "#eef3f8"
+  },
+  "summary_ar": "عمر فيق فالصباح بالحمّى وحلق كيوجعو. فهاد النهار خاصو يعلّم المشغّل، يلقى موعد عند الطبيب، يشرح الأعراض بالألمانية، وياخد الشهادة المرضية والوصفة. قصة على كلمات كتحتاجها ملي كتمرض فألمانيا.",
+  "summary_de": "Omar wacht mit Fieber und Halsschmerzen auf. Er muss sich bei der Arbeit krankmelden, einen Termin beim Arzt finden, seine Symptome beschreiben und am Ende die Krankschreibung und ein Rezept bekommen.",
+  "chapters": [
+    {
+      "n": 1,
+      "title_de": "Der Morgen, an dem nichts geht",
+      "title_ar": "الصباح اللي فيه والو ما كيمشي",
+      "paragraphs": [
+        {
+          "de": "Omar wacht um sechs Uhr auf und weiß sofort: Heute kann er nicht arbeiten. Sein Kopf tut weh, sein Hals brennt, und ihm ist kalt und heiß gleichzeitig. Er misst Fieber: 38,7 Grad.",
+          "ar": "عمر فاق فالساعة ستة وعرف دغيا: اليوم ما يقدرش يخدم. راسو كيوجعو، حلقو كيحريق، وحسّ بالبرد والسخانة فنفس الوقت. قاس السخانة: 38.7 درجة."
+        },
+        {
+          "de": "Er nimmt das Handy und ruft seinen Chef an. „Guten Morgen, Herr Wolf. Ich bin krank. Ich kann heute nicht kommen.“ Sein Chef sagt: „Gute Besserung. Bring bitte eine Krankschreibung mit.“",
+          "ar": "خدا التيليفون وعيّط على الشيف ديالو: «صباح الخير أ السيد ڤولف. أنا مريض. اليوم ما نقدرش نجي.» الشيف قال: «الله يشافيك. جيب معاك الشهادة المرضية.»"
+        },
+        {
+          "de": "In Deutschland muss man sich am ersten Tag krankmelden. Das ist wichtig, sonst bekommt man Probleme mit dem Geld. Omar kennt die Regel, aber er hat sie noch nie benutzt.",
+          "ar": "فألمانيا خاصك تعلم بلي نتا مريض فأول نهار. هادشي مهم، وإلا غادي يكون عندك مشكل فالفلوس. عمر كيعرف القاعدة، ولكن عمره ما استعملها."
+        },
+        {
+          "de": "Er legt sich wieder ins Bett und sucht auf dem Handy nach einem Arzt in der Nähe. Die meisten Praxen sind schon voll. Nach zwanzig Minuten findet er eine Praxis, die heute noch einen Termin frei hat.",
+          "ar": "عاود تمدّد فالفراش وقلّب فالتيليفون على طبيب قريب. أغلب العيادات عامرة ديجا. من بعد عشرين دقيقة لقى عيادة مازال فيها موعد اليوم."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "der Hals",
+          "ar": "الحلق"
+        },
+        {
+          "de": "brennen",
+          "ar": "يحريق"
+        },
+        {
+          "de": "das Fieber",
+          "ar": "السخانة / الحمّى"
+        },
+        {
+          "de": "messen",
+          "ar": "يقيس"
+        },
+        {
+          "de": "der Chef",
+          "ar": "الشيف"
+        },
+        {
+          "de": "krank",
+          "ar": "مريض"
+        },
+        {
+          "de": "sich krankmelden",
+          "ar": "يعلم بلي مريض"
+        },
+        {
+          "de": "Gute Besserung",
+          "ar": "الله يشافيك"
+        },
+        {
+          "de": "die Krankschreibung",
+          "ar": "الشهادة المرضية"
+        },
+        {
+          "de": "die Praxis",
+          "ar": "العيادة"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«mir ist kalt» — الإحساس بالجسم",
+        "body_ar": "باش تعبّر على إحساس الجسم كتستعمل mir + sein: Mir ist kalt (عندي البرد)، Mir ist schlecht (حسّيت بغثيان)، Mir ist schwindlig (راسي كيدور). ماشي «أنا بارد».",
+        "examples": [
+          {
+            "de": "Mir ist kalt und heiß gleichzeitig.",
+            "ar": "حسّيت بالبرد والسخانة فنفس الوقت."
+          },
+          {
+            "de": "Mir ist schwindlig.",
+            "ar": "راسي كيدور."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Wie viel Fieber hat Omar?",
+          "q_ar": "شحال عندو من سخانة؟",
+          "options": [
+            "37,0 Grad",
+            "38,7 Grad",
+            "40,2 Grad"
+          ],
+          "answer": 1,
+          "why_ar": "قاس السخانة وكانت 38.7."
+        },
+        {
+          "q_de": "Was verlangt sein Chef?",
+          "q_ar": "شنو طلب منو الشيف؟",
+          "options": [
+            "Eine Krankschreibung",
+            "Ein Foto",
+            "Einen Anruf am Abend"
+          ],
+          "answer": 0,
+          "why_ar": "قال ليه: «جيب معاك الشهادة المرضية»."
+        },
+        {
+          "q_de": "Wann muss man sich in Deutschland krankmelden?",
+          "q_ar": "إيمتى خاصك تعلم بلي مريض؟",
+          "options": [
+            "Am ersten Tag",
+            "Nach einer Woche",
+            "Am Ende des Monats"
+          ],
+          "answer": 0,
+          "why_ar": "فأول نهار، وإلا كيكون مشكل فالفلوس."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_de": "Im Wartezimmer",
+      "title_ar": "فبيت الانتظار",
+      "paragraphs": [
+        {
+          "de": "Die Praxis liegt im Erdgeschoss eines alten Hauses. Am Empfang sitzt eine Frau mit Brille. „Guten Tag, ich habe einen Termin um zehn Uhr. Mein Name ist Omar Benali.“",
+          "ar": "العيادة فالطابق الأرضي فدار قديمة. فالاستقبال قعدات وحدة عندها نضاضر. «نهار مزيان، عندي موعد فالعشرة. سميتي عمر بنعلي.»"
+        },
+        {
+          "de": "„Ihre Versichertenkarte, bitte.“ Omar sucht in seiner Tasche. Für eine Sekunde hat er Angst, dass er sie vergessen hat. Dann findet er sie zwischen seinem Portemonnaie und einem Kugelschreiber.",
+          "ar": "«بطاقة التأمين، عافاك.» قلّب عمر فالجيب ديالو. لثانية خاف يكون نساها. من بعد لقاها بين البورطفاي والستيلو."
+        },
+        {
+          "de": "Das Wartezimmer ist voll. Eine ältere Frau hustet, ein Kind spielt mit einem Auto, ein Mann liest die Zeitung. Omar setzt sich und wartet. Nach zwanzig Minuten öffnet sich die Tür.",
+          "ar": "بيت الانتظار عامر. وحدة كبيرة كتكحّ، دري كيلعب بطوموبيل، راجل كيقرا الجورنال. قعد عمر وتسنا. من بعد عشرين دقيقة تحلّ الباب."
+        },
+        {
+          "de": "„Herr Benali?“ Eine junge Frau in weißer Kleidung schaut in den Raum. Omar steht auf. Sein Hals tut so weh, dass er kaum sprechen kann. Aber er sagt: „Das bin ich.“",
+          "ar": "«السيد بنعلي؟» وحدة شابة لابسة بيض شافت فالبيت. قام عمر. حلقو كيوجعو بزاف حتى كاد ما يقدرش يهدر. ولكن قال: «هادا أنا.»"
+        }
+      ],
+      "vocab": [
+        {
+          "de": "das Erdgeschoss",
+          "ar": "الطابق الأرضي"
+        },
+        {
+          "de": "die Brille",
+          "ar": "النضاضر"
+        },
+        {
+          "de": "der Termin",
+          "ar": "الموعد"
+        },
+        {
+          "de": "die Versichertenkarte",
+          "ar": "بطاقة التأمين"
+        },
+        {
+          "de": "das Portemonnaie",
+          "ar": "البورطفاي"
+        },
+        {
+          "de": "der Kugelschreiber",
+          "ar": "الستيلو"
+        },
+        {
+          "de": "das Wartezimmer",
+          "ar": "بيت الانتظار"
+        },
+        {
+          "de": "husten",
+          "ar": "يكحّ"
+        },
+        {
+          "de": "aufstehen",
+          "ar": "يقوم"
+        },
+        {
+          "de": "kaum",
+          "ar": "بصعوبة / كاد"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Das bin ich» — التعريف بالنفس",
+        "body_ar": "ملي كيعيّطو على سميتك فالعيادة ولا فالإدارة، الجواب الطبيعي هو: «Ja, das bin ich» ولا «Hier». ماشي «أنا هو» حرفياً.",
+        "examples": [
+          {
+            "de": "Herr Benali? — Ja, das bin ich.",
+            "ar": "السيد بنعلي؟ — نعم، هادا أنا."
+          },
+          {
+            "de": "Haben Sie einen Termin? — Ja, um zehn Uhr.",
+            "ar": "عندك موعد؟ — نعم، فالعشرة."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was braucht Omar am Empfang?",
+          "q_ar": "شنو محتاج عمر فالاستقبال؟",
+          "options": [
+            "Seine Versichertenkarte",
+            "Sein Geld",
+            "Seinen Pass"
+          ],
+          "answer": 0,
+          "why_ar": "طلبو منو بطاقة التأمين."
+        },
+        {
+          "q_de": "Wie lange wartet er?",
+          "q_ar": "شحال تسنّى؟",
+          "options": [
+            "Fünf Minuten",
+            "Zwanzig Minuten",
+            "Eine Stunde"
+          ],
+          "answer": 1,
+          "why_ar": "تسنّى عشرين دقيقة."
+        },
+        {
+          "q_de": "Warum kann er kaum sprechen?",
+          "q_ar": "علاش بصعوبة كيهدر؟",
+          "options": [
+            "Sein Hals tut weh.",
+            "Er ist schüchtern.",
+            "Er ist müde."
+          ],
+          "answer": 0,
+          "why_ar": "حلقو كيوجعو بزاف."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_de": "Im Sprechzimmer",
+      "title_ar": "فعند الطبيب",
+      "paragraphs": [
+        {
+          "de": "Der Arzt heißt Doktor Weber. Er ist ungefähr fünfzig und spricht ruhig. „Was fehlt Ihnen?“ fragt er. Omar antwortet: „Ich habe seit zwei Tagen Fieber und Halsschmerzen. Ich huste auch.“",
+          "ar": "الطبيب سميتو الدكتور ڤيبر. عندو تقريباً خمسين وكيهدر بهدوء. «شنو كتحس؟» سول. جاوب عمر: «عندي جوج نهارات بالسخانة وحلق كيوجعني. وكنكحّ حتى أنا.»"
+        },
+        {
+          "de": "„Haben Sie noch andere Beschwerden? Kopfschmerzen? Übelkeit?“ Omar denkt nach. „Ja, Kopfschmerzen. Und ich bin sehr müde.“ Der Arzt nickt und schreibt etwas auf.",
+          "ar": "«عندك شي حاجة أخرى؟ راسك كيوجعك؟ كتحس بغثيان؟» فكّر عمر. «إيه، راسي كيوجعني. وكنحس براسي عييت بزاف.» هزّ الطبيب راسو وكتب شي حاجة."
+        },
+        {
+          "de": "Dann untersucht er ihn: Er schaut in den Hals, hört die Lunge ab und misst das Fieber noch einmal. „Das ist eine starke Erkältung, vielleicht eine Mandelentzündung. Ich schreibe Sie für drei Tage krank.“",
+          "ar": "من بعد فحصو: شاف لحلقو، سمع الرية، وعاود قاس السخانة. «هادي زكام قوي، ويمكن التهاب اللوزتين. غادي نكتب ليك ثلاثة نهارات راحة.»"
+        },
+        {
+          "de": "Er gibt Omar zwei Papiere: die Krankschreibung für die Arbeit und ein Rezept für die Apotheke. „Trinken Sie viel Wasser, und bleiben Sie im Bett. Wenn es nicht besser wird, kommen Sie am Montag wieder.“",
+          "ar": "عطاه جوج ورقات: الشهادة المرضية للخدمة، والوصفة للفارماسيان. «شرب الما بزاف، وبقا فالفراش. إذا ما تحسّنتش، رجع الاثنين.»"
+        }
+      ],
+      "vocab": [
+        {
+          "de": "der Arzt / die Ärztin",
+          "ar": "الطبيب / الطبيبة"
+        },
+        {
+          "de": "Was fehlt Ihnen?",
+          "ar": "شنو كتحس؟ (شنو عندك؟)"
+        },
+        {
+          "de": "die Halsschmerzen",
+          "ar": "وجع الحلق"
+        },
+        {
+          "de": "die Beschwerden",
+          "ar": "الأعراض / الشكاوي"
+        },
+        {
+          "de": "die Übelkeit",
+          "ar": "الغثيان"
+        },
+        {
+          "de": "untersuchen",
+          "ar": "يفحص"
+        },
+        {
+          "de": "die Lunge",
+          "ar": "الرية"
+        },
+        {
+          "de": "die Erkältung",
+          "ar": "الزكام"
+        },
+        {
+          "de": "die Mandelentzündung",
+          "ar": "التهاب اللوزتين"
+        },
+        {
+          "de": "das Rezept",
+          "ar": "الوصفة الطبية"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«seit» + الداتيف: منذ",
+        "body_ar": "باش تقول شحال من وقت نتا مريض، كتستعمل seit + الداتيف: seit zwei Tagen، seit einer Woche، seit Montag. الفعل كيكون فالحاضر.",
+        "examples": [
+          {
+            "de": "Ich habe seit zwei Tagen Fieber.",
+            "ar": "عندي جوج نهارات بالسخانة."
+          },
+          {
+            "de": "Ich bin seit einer Woche krank.",
+            "ar": "أنا مريض من سيمانة."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Welche Symptome hat Omar?",
+          "q_ar": "شنو الأعراض اللي عندو عمر؟",
+          "options": [
+            "Fieber, Halsschmerzen und Husten",
+            "Bauchschmerzen",
+            "Nur Müdigkeit"
+          ],
+          "answer": 0,
+          "why_ar": "سخانة، حلق كيوجعو، وكحّة."
+        },
+        {
+          "q_de": "Was sagt der Arzt?",
+          "q_ar": "شنو قال الطبيب؟",
+          "options": [
+            "Es ist eine starke Erkältung.",
+            "Es ist ein Beinbruch.",
+            "Er ist gesund."
+          ],
+          "answer": 0,
+          "why_ar": "قال: «هادي زكام قوي، ويمكن التهاب اللوزتين»."
+        },
+        {
+          "q_de": "Wie lange ist Omar krankgeschrieben?",
+          "q_ar": "شحال من نهار كتب ليه راحة؟",
+          "options": [
+            "Einen Tag",
+            "Drei Tage",
+            "Zwei Wochen"
+          ],
+          "answer": 1,
+          "why_ar": "كتب ليه ثلاثة نهارات."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_de": "Die Apotheke und die Ruhe",
+      "title_ar": "الفارماسيان والراحة",
+      "paragraphs": [
+        {
+          "de": "In der Apotheke gibt Omar das Rezept. Die Frau hinter dem Tresen liest es und holt eine kleine Schachtel. „Dreimal täglich eine Tablette, nach dem Essen. Und diese Tropfen für den Hals.“",
+          "ar": "فالفارماسيان عطى عمر الوصفة. الوحدة اللي مورا الكونتوار قراها وجابت علبة صغيرة. «ثلاث مرات فالنهار حبة، من بعد الماكلة. وهاد القطرات للحلق.»"
+        },
+        {
+          "de": "„Was kostet das?“ fragt er. „Mit Ihrer Versicherung fünf Euro.“ Omar ist überrascht. In seiner Heimat hätte er viel mehr bezahlt. Er gibt ihr die Karte und nimmt die Medikamente mit.",
+          "ar": "«شحال الثمن؟» سول. «مع التأمين ديالك خمسة يورو.» تعجّب عمر. فبلادو كان غادي يخلص بزاف أكثر. عطاها الكارط وخدا الدوا."
+        },
+        {
+          "de": "Zu Hause schickt er die Krankschreibung per Foto an seinen Chef und legt sich ins Bett. Er trinkt Tee, schläft vier Stunden und wacht mit einem trockenen Mund auf. Aber der Hals tut weniger weh.",
+          "ar": "فالدار صيفط تصويرة الشهادة للشيف ديالو وتمدّد فالفراش. شرب أتاي، نام أربع سوايع، وفاق بفمو ناشف. ولكن حلقو ولّى كيوجعو أقل."
+        },
+        {
+          "de": "Am dritten Tag steht er auf, duscht und kocht zum ersten Mal wieder etwas. Er merkt: Krank sein in Deutschland ist kein Zeichen von Schwäche. Es ist ein System, das ihn schützt.",
+          "ar": "فالنهار الثالث قام، دوشا، وطيّب أول حاجة من بعد المرض. فهم حاجة: المرض فألمانيا ماشي علامة ضعف. هادا نظام كيحميه."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Apotheke",
+          "ar": "الفارماسيان"
+        },
+        {
+          "de": "der Tresen",
+          "ar": "الكونتوار"
+        },
+        {
+          "de": "die Schachtel",
+          "ar": "العلبة"
+        },
+        {
+          "de": "die Tablette",
+          "ar": "الحبة (الدوا)"
+        },
+        {
+          "de": "die Tropfen",
+          "ar": "القطرات"
+        },
+        {
+          "de": "kosten",
+          "ar": "يدير الثمن"
+        },
+        {
+          "de": "überrascht",
+          "ar": "متعجّب"
+        },
+        {
+          "de": "die Medikamente",
+          "ar": "الأدوية"
+        },
+        {
+          "de": "aufwachen",
+          "ar": "يفيق"
+        },
+        {
+          "de": "die Schwäche",
+          "ar": "الضعف"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الوصفة: «dreimal täglich»",
+        "body_ar": "كتابة الدوا كتجي بهاد الشكل: dreimal täglich (3 مرات فالنهار)، nach dem Essen (من بعد الماكلة)، vor dem Schlafen (قبل النعاس)، morgens/abends (فالصباح/بالليل).",
+        "examples": [
+          {
+            "de": "Dreimal täglich eine Tablette nach dem Essen.",
+            "ar": "ثلاث مرات فالنهار حبة من بعد الماكلة."
+          },
+          {
+            "de": "Zweimal täglich zehn Tropfen.",
+            "ar": "جوج مرات فالنهار عشر قطرات."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was kostet das Medikament mit Versicherung?",
+          "q_ar": "شحال ثمن الدوا مع التأمين؟",
+          "options": [
+            "Fünf Euro",
+            "Fünfzig Euro",
+            "Nichts"
+          ],
+          "answer": 0,
+          "why_ar": "قالت ليه: خمسة يورو مع التأمين."
+        },
+        {
+          "q_de": "Was macht er mit der Krankschreibung?",
+          "q_ar": "شنو دار بالشهادة المرضية؟",
+          "options": [
+            "Er schickt ein Foto an seinen Chef.",
+            "Er wirft sie weg.",
+            "Er schickt sie an den Arzt."
+          ],
+          "answer": 0,
+          "why_ar": "صيفط تصويرة للشيف ديالو."
+        },
+        {
+          "q_de": "Wie fühlt er sich am dritten Tag?",
+          "q_ar": "كيفاش حسّ فاليوم الثالث؟",
+          "options": [
+            "Besser",
+            "Schlechter",
+            "Genau gleich"
+          ],
+          "answer": 0,
+          "why_ar": "قام، دوشا، وطيّب — حسّ بتحسّن."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_de": "Die Karte kommt per Post",
+      "title_ar": "الكارط كتوصل بالبوسط",
+      "paragraphs": [
+        {
+          "de": "Zehn Tage später kommt ein Brief von der Krankenkasse. Darin ist eine kleine Karte mit seinem Foto und einer Nummer: die elektronische Gesundheitskarte. Omar dreht sie in der Hand und liest die Rückseite.",
+          "ar": "عشر نهارات من بعد جا خطاب من صندوق المرض. فيه كارط صغيرة فيها تصويرتو ورقم: البطاقة الصحية الإلكترونية. قلّبها عمر ف يدو وقرا اللي مورا."
+        },
+        {
+          "de": "Auf dem Brief steht: „Ihre Mitgliedsnummer. Bitte zeigen Sie die Karte bei jedem Arztbesuch.“ Omar versteht jetzt, warum die Frau in der Praxis danach gefragt hat. Ohne diese Karte zahlt man selbst.",
+          "ar": "فالخطاب مكتوب: «رقم العضوية ديالك. عافاك ورّي الكارط عند كل زيارة للطبيب.» دابا فهم عمر علاش المرا فالعيادة سولات عليها. بلا هاد الكارط، كتخلّص من جيبك."
+        },
+        {
+          "de": "Er liest weiter: „Ihre Beiträge zahlen Sie automatisch mit dem Lohn.“ Das erklärt die Zahl auf der Lohnabrechnung, die er nicht verstanden hat. Alles hängt zusammen: Arbeit, Versicherung, Steuer.",
+          "ar": "قرا زيادة: «الاشتراك كتخلّصو أوتوماتيكياً مع الأجر.» هادشي شرح ليه الرقم اللي كان فورقة الخلاص وما فهموش. كلشي مربوط: الخدمة، التأمين، الضريبة."
+        },
+        {
+          "de": "Er steckt die Karte in sein Portemonnaie, hinter den Personalausweis. Am Abend erklärt er seinem Mitbewohner, der neu in Deutschland ist, was die Karte bedeutet. Jetzt ist er derjenige, der erklärt.",
+          "ar": "حطّ الكارط فالبورطفاي، مورا البطاقة الوطنية. بالليل شرح لخوه فالدار، اللي جديد فألمانيا، شنو كتعني هاد الكارط. دابا هو اللي كيشرح."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "per Post",
+          "ar": "بالبوسط"
+        },
+        {
+          "de": "die Krankenkasse",
+          "ar": "صندوق المرض"
+        },
+        {
+          "de": "die Gesundheitskarte",
+          "ar": "البطاقة الصحية"
+        },
+        {
+          "de": "die Rückseite",
+          "ar": "الوجه الآخر"
+        },
+        {
+          "de": "die Mitgliedsnummer",
+          "ar": "رقم العضوية"
+        },
+        {
+          "de": "der Arztbesuch",
+          "ar": "زيارة الطبيب"
+        },
+        {
+          "de": "der Beitrag / die Beiträge",
+          "ar": "الاشتراك"
+        },
+        {
+          "de": "der Lohn",
+          "ar": "الأجر"
+        },
+        {
+          "de": "zusammenpassen",
+          "ar": "يكونو مربوطين"
+        },
+        {
+          "de": "der Mitbewohner",
+          "ar": "اللي كيسكن معاك"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«ohne diese Karte» — ohne + Akkusativ",
+        "body_ar": "ohne (بلا) كتاخد الأكوساتيف دايماً: ohne die Karte، ohne einen Termin، ohne mich. ومعاها النفي كيتحيّد: «ohne Karte» ماشي «ohne keine Karte».",
+        "examples": [
+          {
+            "de": "Ohne diese Karte zahlt man selbst.",
+            "ar": "بلا هاد الكارط، كتخلّص من جيبك."
+          },
+          {
+            "de": "Ohne Termin kommt man nicht weit.",
+            "ar": "بلا موعد ما كتوصلش بعيد."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was kommt per Post?",
+          "q_ar": "شنو جا بالبوسط؟",
+          "options": [
+            "Die Gesundheitskarte",
+            "Ein Rezept",
+            "Eine Rechnung"
+          ],
+          "answer": 0,
+          "why_ar": "البطاقة الصحية."
+        },
+        {
+          "q_de": "Warum fragt die Praxis nach der Karte?",
+          "q_ar": "علاش العيادة كتسول على الكارط؟",
+          "options": [
+            "Weil man ohne Karte selbst zahlt",
+            "Weil sie ein Foto brauchen",
+            "Weil es ein Gesetz von 1990 ist"
+          ],
+          "answer": 0,
+          "why_ar": "بلا الكارط كتخلّص من جيبك."
+        },
+        {
+          "q_de": "Wem erklärt Omar die Karte?",
+          "q_ar": "لمن شرح عمر الكارط؟",
+          "options": [
+            "Seinem Mitbewohner",
+            "Seinem Chef",
+            "Dem Arzt"
+          ],
+          "answer": 0,
+          "why_ar": "لخوه اللي كيسكن معاه."
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "q_de": "Was sagt man am Telefon, wenn man krank ist?",
+      "q_ar": "شنو كتقول فالتيليفون ملي كتكون مريض؟",
+      "options": [
+        "Ich bin krank und kann heute nicht kommen.",
+        "Ich habe keine Lust.",
+        "Ich komme später."
+      ],
+      "answer": 0,
+      "why_ar": "هادي الصيغة العادية والمؤدبة."
+    },
+    {
+      "q_de": "Was ist eine Krankschreibung?",
+      "q_ar": "شنو هي Krankschreibung؟",
+      "options": [
+        "Ein Papier vom Arzt für die Arbeit",
+        "Ein Rezept für Medikamente",
+        "Eine Rechnung"
+      ],
+      "answer": 0,
+      "why_ar": "شهادة من الطبيب للخدمة."
+    },
+    {
+      "q_de": "Was ist eine Versichertenkarte?",
+      "q_ar": "شنو هي Versichertenkarte؟",
+      "options": [
+        "Die Karte der Krankenversicherung",
+        "Die Bankkarte",
+        "Der Personalausweis"
+      ],
+      "answer": 0,
+      "why_ar": "بطاقة التأمين الصحي."
+    },
+    {
+      "q_de": "Ergänze: Ich habe ___ drei Tagen Husten.",
+      "q_ar": "كمّل: عندي الكحّة ___ ثلاثة نهارات.",
+      "options": [
+        "seit",
+        "für",
+        "vor"
+      ],
+      "answer": 0,
+      "why_ar": "مع المدة اللي بدات ومازالة: seit."
+    },
+    {
+      "q_de": "Ergänze: Wenn es nicht besser ___, kommen Sie wieder.",
+      "q_ar": "كمّل: إذا ما تحسّنش، رجع.",
+      "options": [
+        "wird",
+        "werden",
+        "ist"
+      ],
+      "answer": 0,
+      "why_ar": "«es wird besser» — والفاعل es كياخد wird."
+    },
+    {
+      "q_de": "Welches Wort passt? Der Arzt ___ ihn und hört die Lunge ab.",
+      "q_ar": "أشمن كلمة كتمشي؟ الطبيب ___ وسمع الرية.",
+      "options": [
+        "untersucht",
+        "verkauft",
+        "vergisst"
+      ],
+      "answer": 0,
+      "why_ar": "«untersuchen» = يفحص."
+    },
+    {
+      "q_de": "Wo bekommt man Medikamente?",
+      "q_ar": "فين كتاخد الدوا؟",
+      "options": [
+        "In der Apotheke",
+        "Im Supermarkt",
+        "Beim Chef"
+      ],
+      "answer": 0,
+      "why_ar": "فالفارماسيان (Apotheke)."
+    },
+    {
+      "q_de": "Was bedeutet „Gute Besserung“?",
+      "q_ar": "شنو كتعني «Gute Besserung»؟",
+      "options": [
+        "الله يشافيك",
+        "صباح الخير",
+        "بالتوفيق"
+      ],
+      "answer": 0,
+      "why_ar": "دعاء للمريض باش يشفى."
+    }
+  ]
+}

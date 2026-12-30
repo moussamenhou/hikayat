@@ -1,0 +1,681 @@
+{
+  "id": "nachbarn",
+  "no": "06",
+  "title_de": "Der Abend mit den Nachbarn",
+  "title_ar": "العشية مع الجيران",
+  "theme_de": "Alltag",
+  "theme_ar": "الحياة اليومية",
+  "level": "B1",
+  "minutes": 19,
+  "words": 676,
+  "palette": {
+    "bg": "#3b3a12",
+    "ink": "#26250b",
+    "accent": "#e8d9a8",
+    "paper": "#f5f1e2"
+  },
+  "summary_ar": "رشيد ساكن فدار فدورتموند، وجارو الألماني عيّطو لـ«Grillabend». ما عرفش شنو يجيب، ووصل ف السبعة بالضبط، وبقاو غير هوما بجوج. قصة على الصغيرات اللي كتفرق بين الثقافات، وعلى كيفاش كتولّي جار مزيان.",
+  "summary_de": "Rachid wohnt in Dortmund. Sein Nachbar lädt ihn zum Grillabend ein. Er weiß nicht, was er mitbringen soll, kommt punkt sieben, und steht mit dem Nachbarn allein im Garten. Eine Geschichte über kleine kulturelle Unterschiede.",
+  "chapters": [
+    {
+      "n": 1,
+      "title_de": "Der Zettel im Briefkasten",
+      "title_ar": "الورقة فالبوسط",
+      "paragraphs": [
+        {
+          "de": "Rachid findet einen Zettel im Briefkasten. „Hallo Nachbar, am Samstag machen wir einen Grillabend im Garten. Ab 19 Uhr. Bring gern etwas mit. Viele Grüße, Thomas.“ Rachid liest den Zettel dreimal.",
+          "ar": "لقى رشيد ورقة فالبوسط: «السلام جاري، السبت غادي نديرو عشية شواء فجنينة الدار. من الساعة 7. جيب معاك شي حاجة. تحياتي، توماس.» قرا رشيد الورقة ثلاثة مرات."
+        },
+        {
+          "de": "Er kennt Thomas nur vom Sehen. Sie sagen sich „Guten Tag“ im Treppenhaus, mehr nicht. Warum lädt ihn jemand ein, den er kaum kennt? In seiner Heimat würde man das anders machen.",
+          "ar": "كيعرف توماس غير ملي كيشوفو. كيقولو لبعضهم «نهار مزيان» فالدرج، وصافي. علاش شي واحد كيعيّط لواحد ما كيعرفوش مزيان؟ فبلادو هادشي كيتدار بطريقة أخرى."
+        },
+        {
+          "de": "Er ruft seinen Freund Karim an. „Was soll ich mitbringen?“ Karim lacht. „In Deutschland bringt man Getränke oder etwas für den Grill mit. Aber frag lieber deinen Nachbarn.“",
+          "ar": "عيّط على صاحبو كريم. «شنو خاصني نجيب؟» ضحك كريم. «فألمانيا كتجيب مشروبات ولا شي حاجة للشواء. ولكن أحسن سول الجار ديالك.»"
+        },
+        {
+          "de": "Rachid geht zu Thomas und fragt direkt: „Soll ich etwas mitbringen?“ Thomas überlegt kurz und sagt: „Bring einen Salat mit, wenn du möchtest. Und etwas zu trinken.“ Rachid ist erleichtert. Jetzt weiß er, was er tun muss.",
+          "ar": "مشى رشيد عند توماس وسول نيشان: «واش نجيب شي حاجة؟» فكّر توماس شوية وقال: «جيب سلطة إذا بغيت. وشي حاجة للشرب.» ارتاح رشيد. دابا عرف شنو خاصو يدير."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "der Briefkasten",
+          "ar": "البوسط (صندوق الرسائل)"
+        },
+        {
+          "de": "der Nachbar",
+          "ar": "الجار"
+        },
+        {
+          "de": "der Grillabend",
+          "ar": "عشية الشواء"
+        },
+        {
+          "de": "der Garten",
+          "ar": "الجنينة"
+        },
+        {
+          "de": "mitbringen",
+          "ar": "يجيب معاه"
+        },
+        {
+          "de": "vom Sehen kennen",
+          "ar": "يعرفو غير بالشوفة"
+        },
+        {
+          "de": "einladen",
+          "ar": "يعيّط / يدعو"
+        },
+        {
+          "de": "die Getränke",
+          "ar": "المشروبات"
+        },
+        {
+          "de": "erleichtert",
+          "ar": "مرتاح"
+        },
+        {
+          "de": "überlegen",
+          "ar": "يفكّر"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Bring gern etwas mit» — الفعل المنفصل فالأمر",
+        "body_ar": "مع mitbringen، البادئة mit كتمشي لآخر الجملة: «Bring etwas mit!». فالأمر مع du كتحيّد -en وكتبقى الجذر: bring.",
+        "examples": [
+          {
+            "de": "Bring gern etwas mit.",
+            "ar": "جيب معاك شي حاجة (بكل سرور)."
+          },
+          {
+            "de": "Ich bringe einen Salat mit.",
+            "ar": "غادي نجيب سلطة معايا."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was steht auf dem Zettel?",
+          "q_ar": "شنو مكتوب فالورقة؟",
+          "options": [
+            "Eine Einladung zum Grillabend",
+            "Eine Rechnung",
+            "Eine Beschwerde"
+          ],
+          "answer": 0,
+          "why_ar": "دعوة لعشية شواء نهار السبت."
+        },
+        {
+          "q_de": "Wie gut kennt Rachid seinen Nachbarn?",
+          "q_ar": "شحال كيعرف رشيد الجار ديالو؟",
+          "options": [
+            "Nur vom Sehen",
+            "Sehr gut",
+            "Gar nicht"
+          ],
+          "answer": 0,
+          "why_ar": "غير كيسلّمو على بعضهم فالدرج."
+        },
+        {
+          "q_de": "Was soll er mitbringen?",
+          "q_ar": "شنو خاصو يجيب؟",
+          "options": [
+            "Einen Salat und Getränke",
+            "Fleisch für alle",
+            "Nichts"
+          ],
+          "answer": 0,
+          "why_ar": "توماس قال ليه جيب سلطة وشي حاجة للشرب."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_de": "Punkt sieben",
+      "title_ar": "فالسبعة بالضبط",
+      "paragraphs": [
+        {
+          "de": "Am Samstag macht Rachid einen Salat. Er schneidet Tomaten, Gurken und Zwiebeln und gibt Öl und Zitrone dazu. Um zehn vor sieben steht er fertig in der Küche, mit der Schüssel in der Hand.",
+          "ar": "السبت وجّد رشيد سلطة. قطّع المطيشة، الخيار، والبصلة وزاد الزيت والحامض. فالعشرة قبل السبعة كان واجد فالكوزينة، بالسلطانية ف يدو."
+        },
+        {
+          "de": "Er klingelt um sieben Uhr genau. Thomas öffnet die Tür. Er trägt ein altes T-Shirt und hat noch keine Schuhe an. „Oh, du bist ja schon da“, sagt er überrascht. „Komm rein, ich bin noch nicht fertig.“",
+          "ar": "رنّ الجرس فالسبعة بالضبط. توماس حلّ الباب. كان لابس تيشرت قديم ومازال ما لبسش الصباط. «آه، نتا ديجا هنا،» قال متعجّب. «دخل، أنا مازال ما وجّدتش.»"
+        },
+        {
+          "de": "Rachid sitzt allein im Garten. Der Grill ist noch kalt, die Stühle stehen schief, und Thomas läuft zwischen Küche und Terrasse hin und her. Rachid denkt: Habe ich einen Fehler gemacht?",
+          "ar": "قعد رشيد بوحدو فالجردة. الشواية مازال باردة، الكراسي مقلوبة، وتوماس كيدور بين الكوزينة والتيراس. فكّر رشيد: واش درت غلطة؟"
+        },
+        {
+          "de": "Eine halbe Stunde später kommen die anderen Gäste. Sie bringen Bier, Brot und einen Kuchen mit. Niemand war um sieben da. In Deutschland sagt man eine Zeit, aber die Gäste kommen oft etwas später. Rachid lernt das an diesem Abend.",
+          "ar": "نص ساعة من بعد جاو الضيوف الآخرين. جابو بيرا، خبز، وكيك. حتى واحد ما جا فالسبعة. فألمانيا كيتقال الوقت، ولكن الضيوف كيجيو شي شوية من بعد. هادشي تعلمو رشيد فهاد العشية."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "schneiden",
+          "ar": "يقطّع"
+        },
+        {
+          "de": "die Zwiebel",
+          "ar": "البصلة"
+        },
+        {
+          "de": "die Schüssel",
+          "ar": "السلطانية"
+        },
+        {
+          "de": "klingeln",
+          "ar": "يرن"
+        },
+        {
+          "de": "überrascht",
+          "ar": "متعجّب"
+        },
+        {
+          "de": "fertig sein",
+          "ar": "يكون واجد / سالا"
+        },
+        {
+          "de": "der Grill",
+          "ar": "الشواية"
+        },
+        {
+          "de": "schief",
+          "ar": "مقلوب / مايل"
+        },
+        {
+          "de": "hin und her",
+          "ar": "جي وروح"
+        },
+        {
+          "de": "der Gast / die Gäste",
+          "ar": "الضيف / الضيوف"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الوقت: «um sieben» و«gegen sieben»",
+        "body_ar": "um كتعني فالضبط، gegen كتعني حوالي، ab كتعني انطلاقاً من. «Um sieben» هو الوقت المحدد، ولكن فالحفلات الناس كيجيو «gegen sieben».",
+        "examples": [
+          {
+            "de": "Der Grillabend beginnt um 19 Uhr.",
+            "ar": "عشية الشواء كتبدا فالساعة 7."
+          },
+          {
+            "de": "Die Gäste kommen gegen halb acht.",
+            "ar": "الضيوف كيجيو حوالي السبع والنص."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Wann klingelt Rachid?",
+          "q_ar": "إيمتى رنّ رشيد؟",
+          "options": [
+            "Um sieben Uhr genau",
+            "Um halb acht",
+            "Um acht"
+          ],
+          "answer": 0,
+          "why_ar": "رنّ فالسبعة بالضبط."
+        },
+        {
+          "q_de": "Wie ist Thomas angezogen?",
+          "q_ar": "كيفاش كان لابس توماس؟",
+          "options": [
+            "Im alten T-Shirt, ohne Schuhe",
+            "Im Anzug",
+            "In einem Mantel"
+          ],
+          "answer": 0,
+          "why_ar": "تيشرت قديم وبلا صباط."
+        },
+        {
+          "q_de": "Wann kommen die anderen Gäste?",
+          "q_ar": "إيمتى جاو الضيوف الآخرين؟",
+          "options": [
+            "Eine halbe Stunde später",
+            "Genau um sieben",
+            "Am nächsten Tag"
+          ],
+          "answer": 0,
+          "why_ar": "جاو نص ساعة من بعد."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_de": "Small Talk über Fußball",
+      "title_ar": "هدرة صغيرة على الكورة",
+      "paragraphs": [
+        {
+          "de": "Am Grill steht ein Mann namens Jörg. Er fragt: „Und, wo kommst du her?“ Rachid sagt: „Aus Marokko, aus Casablanca.“ Jörg sagt: „Ah, schön. Warst du schon mal im Stadion?“ Und das Gespräch beginnt.",
+          "ar": "حدا الشواية واقف راجل سميتو يورغ. سول: «وانت، منين نتا؟» قال رشيد: «من المغرب، من الدار البيضاء.» قال يورغ: «آه، زوين. عمرك مشيتي للستاد؟» ومن تما بدات الهدرة."
+        },
+        {
+          "de": "Sie reden über Fußball, über das Wetter und über die Arbeit. Rachid versteht nicht alles, aber er stellt Fragen. „Wer ist dein Lieblingsspieler?“ fragt er. Jörg lacht und redet zehn Minuten ohne Pause.",
+          "ar": "هدرو على الكورة، على الطقس، وعلى الخدمة. رشيد ما فهمش كلشي، ولكن كان كيسول. «شكون اللاعب اللي كتفضّل؟» سول. ضحك يورغ وهدر عشر دقايق بلا ما يحبس."
+        },
+        {
+          "de": "Eine Frau fragt ihn: „Wie geht's dir denn so?“ Rachid antwortet ehrlich: „Nicht so gut. Die Arbeit ist stressig und ich schlafe schlecht.“ Die Frau schaut kurz verwirrt, dann sagt sie: „Oh, das tut mir leid.“",
+          "ar": "وحدة سولاتو: «كيفاش داير؟» جاوب رشيد بصدق: «ماشي مزيان. الخدمة كتوتّر ونعس بشكل خايب.» شافت فيه المرا شوية متحيّرة، من بعد قالت: «آه، سمح ليا.»"
+        },
+        {
+          "de": "Später erklärt ihm Thomas: „Wenn wir ‚Wie geht's‘ fragen, erwarten wir meistens eine kurze Antwort: gut, danke. Es ist eine Begrüßung, keine echte Frage.“ Rachid lacht. „Das ist wie bei uns mit dem Essen. Man sagt immer: iss mehr!“",
+          "ar": "من بعد شرح ليه توماس: «ملي كنسولو ‹كيفاش داير›، غالباً كنسناو جواب قصير: مزيان، شكراً. هي تحية، ماشي سؤال حقيقي.» ضحك رشيد. «هادشي بحال عندنا فالماكلة: دايماً كتقول: كل أكثر!»"
+        }
+      ],
+      "vocab": [
+        {
+          "de": "der Small Talk",
+          "ar": "الهدرة الصغيرة / الكلام العادي"
+        },
+        {
+          "de": "das Stadion",
+          "ar": "الستاد"
+        },
+        {
+          "de": "der Lieblingsspieler",
+          "ar": "اللاعب المفضّل"
+        },
+        {
+          "de": "ohne Pause",
+          "ar": "بلا ما يحبس"
+        },
+        {
+          "de": "ehrlich",
+          "ar": "بصدق"
+        },
+        {
+          "de": "stressig",
+          "ar": "كيوتّر"
+        },
+        {
+          "de": "verwirrt",
+          "ar": "متحيّر"
+        },
+        {
+          "de": "erwarten",
+          "ar": "يتسنّى / كيتوقع"
+        },
+        {
+          "de": "die Begrüßung",
+          "ar": "التحية"
+        },
+        {
+          "de": "meistens",
+          "ar": "غالباً"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Wie geht's dir?» — الجواب القصير",
+        "body_ar": "فألمانيا «Wie geht's?» هي تحية. الجواب العادي: «Gut, danke. Und dir?». الجواب الطويل كيتقال غير مع الأصحاب القريبين.",
+        "examples": [
+          {
+            "de": "Wie geht's dir? — Gut, danke. Und dir?",
+            "ar": "كيفاش داير؟ — مزيان، شكراً. ونتا؟"
+          },
+          {
+            "de": "Nicht so gut, ehrlich gesagt.",
+            "ar": "ماشي مزيان، بصراحة."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Worüber reden Rachid und Jörg?",
+          "q_ar": "على شنو هدرو رشيد ويورغ؟",
+          "options": [
+            "Über Fußball, Wetter und Arbeit",
+            "Über Politik",
+            "Über die Miete"
+          ],
+          "answer": 0,
+          "why_ar": "الكورة، الطقس، والخدمة."
+        },
+        {
+          "q_de": "Was antwortet Rachid auf „Wie geht's dir?“",
+          "q_ar": "شنو جاوب رشيد على «كيفاش داير»؟",
+          "options": [
+            "Er antwortet ehrlich, dass es nicht gut geht.",
+            "Er sagt nur gut, danke.",
+            "Er sagt nichts."
+          ],
+          "answer": 0,
+          "why_ar": "جاوب بصدق بلي ماشي مزيان."
+        },
+        {
+          "q_de": "Was erklärt Thomas ihm danach?",
+          "q_ar": "شنو شرح ليه توماس من بعد؟",
+          "options": [
+            "Dass „Wie geht's“ oft nur eine Begrüßung ist.",
+            "Dass man nicht über Arbeit redet.",
+            "Dass man immer Bier mitbringt."
+          ],
+          "answer": 0,
+          "why_ar": "شرح ليه بلي هي تحية ماشي سؤال حقيقي."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_de": "Der nächste Grillabend",
+      "title_ar": "عشية الشواء الجاية",
+      "paragraphs": [
+        {
+          "de": "Drei Wochen später kommt wieder ein Zettel. Dieses Mal weiß Rachid, was er tun soll. Er bringt einen Salat mit, aber auch eine Schüssel mit Süßigkeiten aus Marokko: Mandeln, Honig und Sesam.",
+          "ar": "ثلاثة أسابيع من بعد عاودت جات ورقة. هاد المرة رشيد عارف شنو خاصو يدير. جاب سلطة، ولكن حتى سلطانية فيها حلويات من المغرب: اللوز، العسل، والجلجلان."
+        },
+        {
+          "de": "Die Nachbarn probieren die Süßigkeiten. Eine Frau sagt: „Das ist ja fantastisch! Kannst du mir das Rezept geben?“ Rachid erklärt es auf Deutsch, mit Händen und mit Geduld. Alle lachen und hören zu.",
+          "ar": "الجران جرّبو الحلويات. وحدة قالت: «هادي رائعة! واش تعطيني الوصفة؟» شرحها رشيد بالألمانية، بيديه وبالصبر. كلهم ضحكو وكيسمعو."
+        },
+        {
+          "de": "Am Ende des Abends sagt Thomas: „Du bist ein guter Nachbar, Rachid.“ Rachid denkt an den ersten Zettel, an seine Angst und an den Salat, den er um sieben Uhr in der Hand hielt.",
+          "ar": "فآخر العشية قال توماس: «نتا جار مزيان، رشيد.» فكّر رشيد فالورقة الأولى، فالخوف ديالو، وفالسلطة اللي كان ماسكها ف يدو فالسبعة."
+        },
+        {
+          "de": "Zu Hause schreibt er seiner Schwester: „Die Leute hier sind nicht kalt. Sie haben nur andere Regeln. Wenn du die Regeln kennst, öffnen sie sich.“ Dann schläft er ruhig ein.",
+          "ar": "فالدار كتب لخوتو: «الناس هنا ماشي باردين. غير عندهم قواعد أخرى. إذا عرفتي القواعد، كيتحلو ليك.» من بعد نام بهدوء."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "probieren",
+          "ar": "يجرّب / يذوق"
+        },
+        {
+          "de": "das Rezept",
+          "ar": "الوصفة (فالطياب)"
+        },
+        {
+          "de": "die Geduld",
+          "ar": "الصبر"
+        },
+        {
+          "de": "der Sesam",
+          "ar": "الجلجلان"
+        },
+        {
+          "de": "die Mandeln",
+          "ar": "اللوز"
+        },
+        {
+          "de": "der Honig",
+          "ar": "العسل"
+        },
+        {
+          "de": "sich öffnen",
+          "ar": "يتحلّ / ينفتح"
+        },
+        {
+          "de": "einschlafen",
+          "ar": "ينعس"
+        },
+        {
+          "de": "die Regel",
+          "ar": "القاعدة"
+        },
+        {
+          "de": "kalt",
+          "ar": "بارد"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الجملة الثانوية مع wenn: «Wenn du die Regeln kennst, ...»",
+        "body_ar": "إذا بدات الجملة بـ wenn، الفعل كيمشي لآخرها، والجملة الرئيسية كتبدا بالفعل: «Wenn du die Regeln kennst, öffnen sie sich.»",
+        "examples": [
+          {
+            "de": "Wenn du die Regeln kennst, öffnen sie sich.",
+            "ar": "إذا عرفتي القواعد، كيتحلو ليك."
+          },
+          {
+            "de": "Wenn du etwas nicht verstehst, frag einfach.",
+            "ar": "إذا ما فهمتيش شي حاجة، غير سول."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was bringt Rachid beim zweiten Mal mit?",
+          "q_ar": "شنو جاب رشيد فالمرة الثانية؟",
+          "options": [
+            "Einen Salat und Süßigkeiten aus Marokko",
+            "Nur Bier",
+            "Nichts"
+          ],
+          "answer": 0,
+          "why_ar": "سلطة وحلويات مغربية."
+        },
+        {
+          "q_de": "Wie reagieren die Nachbarn?",
+          "q_ar": "كيفاش تفاعلو الجيران؟",
+          "options": [
+            "Sie wollen das Rezept.",
+            "Sie mögen es nicht.",
+            "Sie sagen nichts."
+          ],
+          "answer": 0,
+          "why_ar": "عجبهم بزاف وبغاو الوصفة."
+        },
+        {
+          "q_de": "Was schreibt er seiner Schwester?",
+          "q_ar": "شنو كتب لخوتو؟",
+          "options": [
+            "Die Leute sind nicht kalt, sie haben andere Regeln.",
+            "Deutschland ist zu schwer.",
+            "Ich komme zurück."
+          ],
+          "answer": 0,
+          "why_ar": "كتب ليها بلي الناس ماشي باردين، غير عندهم قواعد أخرى."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_de": "Herr Weber zieht um",
+      "title_ar": "السيد ڤيبر كينقل",
+      "paragraphs": [
+        {
+          "de": "Am Samstagmorgen sieht Rachid, wie Herr Weber aus dem Erdgeschoss Kisten die Treppe hinunterträgt. Herr Weber ist über siebzig und wohnt allein. Rachid zieht seine Schuhe an und geht hinüber.",
+          "ar": "صباح السبت شاف رشيد السيد ڤيبر من الطابق الأرضي كيهبط الكرطونات فالدرج. السيد ڤيبر فوق السبعين وكيسكن بوحدو. لبس رشيد صباطو ومشى ليه."
+        },
+        {
+          "de": "„Kann ich helfen?“ fragt er. Herr Weber schaut überrascht auf. „Das ist sehr freundlich. Aber ich kann das nicht bezahlen.“ Rachid lacht: „Ich will kein Geld. Wir sind Nachbarn.“",
+          "ar": "«واش نقدر نعاون؟» سول. شاف فيه السيد ڤيبر متعجّب. «هادي طيبة بزاف. ولكن ما نقدرش نخلّصك.» ضحك رشيد: «ما بغيتش فلوس. حنا جيران.»"
+        },
+        {
+          "de": "Sie tragen drei Stunden lang Kisten, einen Stuhl und eine alte Standuhr. Rachid schwitzt, und Herr Weber erzählt dabei von seiner Frau, die vor zwei Jahren gestorben ist. Rachid hört zu und sagt wenig.",
+          "ar": "حمّلو ثلاث سوايع كرطونات، كرسي، وساعة قديمة واقفة. رشيد كان كيعرّق، والسيد ڤيبر كان كيحكي على مراتو اللي ماتت عامين هادي. رشيد كان كيسمع وكيهدر قليل."
+        },
+        {
+          "de": "Am Ende gibt ihm Herr Weber eine Tüte mit Äpfeln aus seinem Garten. „Die sind von meinem Baum“, sagt er. „Nimm sie für deine Kinder.“ Rachid hat keine Kinder. Aber er nimmt die Äpfel und sagt: „Danke. Ich komme nächste Woche wieder.“",
+          "ar": "فالأخير عطاه السيد ڤيبر كيس فيه التفاح من جنينتو. «هادو من الشجرة ديالي،» قال. «خدهم لوليداتك.» رشيد ما عندوش وليدات. ولكن خدا التفاح وقال: «شكراً. غادي نجي السيمانة الجاية.»"
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Kiste",
+          "ar": "الكرطونة"
+        },
+        {
+          "de": "hinuntertragen",
+          "ar": "يهبط شي حاجة"
+        },
+        {
+          "de": "allein",
+          "ar": "بوحدو"
+        },
+        {
+          "de": "hinübergehen",
+          "ar": "يدوز للجهة الأخرى"
+        },
+        {
+          "de": "überrascht",
+          "ar": "متعجّب"
+        },
+        {
+          "de": "bezahlen",
+          "ar": "يخلّص"
+        },
+        {
+          "de": "schwitzen",
+          "ar": "يعرّق"
+        },
+        {
+          "de": "erzählen",
+          "ar": "يحكي"
+        },
+        {
+          "de": "sterben",
+          "ar": "يموت"
+        },
+        {
+          "de": "die Tüte",
+          "ar": "الكيس"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الملكية: «meinem Baum» (الداتيف)",
+        "body_ar": "ملي كتهدر على حاجة ديال شي واحد، كتستعمل ضمائر الملكية: mein، dein، sein، ihr. وفالداتيف كتاخد اللاحقة -em: von meinem Baum، mit seiner Frau.",
+        "examples": [
+          {
+            "de": "Die Äpfel sind von meinem Baum.",
+            "ar": "التفاح من الشجرة ديالي."
+          },
+          {
+            "de": "Er erzählt von seiner Frau.",
+            "ar": "كيحكي على مراتو."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was macht Herr Weber am Samstagmorgen?",
+          "q_ar": "شنو كيدير السيد ڤيبر صباح السبت؟",
+          "options": [
+            "Er zieht um",
+            "Er kocht",
+            "Er arbeitet"
+          ],
+          "answer": 0,
+          "why_ar": "كان كينقل الكرطونات."
+        },
+        {
+          "q_de": "Was will Rachid für die Hilfe?",
+          "q_ar": "شنو باغي رشيد مقابل المساعدة؟",
+          "options": [
+            "Kein Geld",
+            "Zwanzig Euro",
+            "Ein Essen"
+          ],
+          "answer": 0,
+          "why_ar": "قال: «ما بغيتش فلوس، حنا جيران.»"
+        },
+        {
+          "q_de": "Was gibt Herr Weber ihm?",
+          "q_ar": "شنو عطاه السيد ڤيبر؟",
+          "options": [
+            "Äpfel aus seinem Garten",
+            "Geld",
+            "Ein Buch"
+          ],
+          "answer": 0,
+          "why_ar": "كيس فيه التفاح من جنينتو."
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "q_de": "Was ist ein Grillabend?",
+      "q_ar": "شنو هي Grillabend؟",
+      "options": [
+        "Ein Abend mit Grillen im Garten",
+        "Ein Abend im Restaurant",
+        "Ein Fest im Büro"
+      ],
+      "answer": 0,
+      "why_ar": "عشية شواء فالجنينة."
+    },
+    {
+      "q_de": "Was bringt man in Deutschland oft mit?",
+      "q_ar": "شنو كتجيب معاك بزاف فألمانيا؟",
+      "options": [
+        "Getränke oder etwas zu essen",
+        "Blumen für den Chef",
+        "Nichts"
+      ],
+      "answer": 0,
+      "why_ar": "مشروبات ولا شي حاجة للماكلة."
+    },
+    {
+      "q_de": "Warum ist Rachid um sieben allein?",
+      "q_ar": "علاش رشيد بقى بوحدو فالسبعة؟",
+      "options": [
+        "Weil die Gäste oft etwas später kommen.",
+        "Weil er am falschen Tag gekommen ist.",
+        "Weil Thomas krank ist."
+      ],
+      "answer": 0,
+      "why_ar": "الضيوف كيجيو شي شوية من بعد."
+    },
+    {
+      "q_de": "Ergänze: ___ du die Regeln kennst, öffnen sie sich.",
+      "q_ar": "كمّل: ___ عرفتي القواعد، كيتحلو ليك.",
+      "options": [
+        "Wenn",
+        "Dass",
+        "Weil"
+      ],
+      "answer": 0,
+      "why_ar": "شرط: «إذا» = wenn."
+    },
+    {
+      "q_de": "Ergänze: Ich ___ einen Salat mit.",
+      "q_ar": "كمّل: غادي ___ سلطة معايا.",
+      "options": [
+        "bringe",
+        "bringen",
+        "gebracht"
+      ],
+      "answer": 0,
+      "why_ar": "أنا (ich) كتاخد bringe."
+    },
+    {
+      "q_de": "Welches Wort passt? Die Nachbarn ___ die Süßigkeiten.",
+      "q_ar": "أشمن كلمة كتمشي؟ الجيران ___ الحلويات.",
+      "options": [
+        "probieren",
+        "verkaufen",
+        "vergessen"
+      ],
+      "answer": 0,
+      "why_ar": "«probieren» = يذوق / يجرّب."
+    },
+    {
+      "q_de": "Was bedeutet „Wie geht's?“ oft in Deutschland?",
+      "q_ar": "شنو كتعني «Wie geht's» غالباً فألمانيا؟",
+      "options": [
+        "Eine kurze Begrüßung",
+        "Eine medizinische Frage",
+        "Eine Einladung"
+      ],
+      "answer": 0,
+      "why_ar": "تحية قصيرة، ماشي سؤال حقيقي."
+    },
+    {
+      "q_de": "Was ist die Botschaft der Geschichte?",
+      "q_ar": "شنو رسالة القصة؟",
+      "options": [
+        "Wer die Regeln kennt, findet Freunde.",
+        "Man soll nicht mit Nachbarn reden.",
+        "Salat ist das wichtigste Essen."
+      ],
+      "answer": 0,
+      "why_ar": "ملي تعرف القواعد، كتلقى الصحاب."
+    }
+  ]
+}

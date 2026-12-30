@@ -1,0 +1,681 @@
+{
+  "id": "amt",
+  "no": "04",
+  "title_de": "Der Termin beim Bürgeramt",
+  "title_ar": "الموعد فمكتب التسجيل",
+  "theme_de": "Behörden",
+  "theme_ar": "الإدارة",
+  "level": "B1",
+  "minutes": 19,
+  "words": 653,
+  "palette": {
+    "bg": "#3a2340",
+    "ink": "#251429",
+    "accent": "#e6c9d2",
+    "paper": "#f4edf1"
+  },
+  "summary_ar": "حمزة ساكن فبرلين من جوج سيمانة، وخاصو يسجّل عند الدائرة فمدة 14 يوم. غادي يقلّب على موعد فالإنترنت، يجيب الوثائق، ينسى ورقة، ويرجع. قصة على البيروقراطية الألمانية، وعلى كيفاش ما تتخلاّش.",
+  "summary_de": "Hamza wohnt seit zwei Wochen in Berlin und muss sich innerhalb von 14 Tagen anmelden. Er sucht einen Termin online, bringt seine Dokumente mit, vergisst ein Papier und muss noch einmal kommen. Eine Geschichte über deutsche Bürokratie.",
+  "chapters": [
+    {
+      "n": 1,
+      "title_de": "Vierzehn Tage",
+      "title_ar": "أربعتاش نهار",
+      "paragraphs": [
+        {
+          "de": "Hamza wohnt seit zwei Wochen in Berlin. Er hat ein Zimmer, eine Arbeit und einen Koffer. Aber er hat noch keine Anmeldung. Sein Vermieter hat ihm gesagt: „Du musst dich innerhalb von 14 Tagen beim Bürgeramt anmelden.“",
+          "ar": "حمزة ساكن فبرلين من جوج سيمانة. عندو بيت، خدمة، وحقيبة. ولكن مازال ما سجّلش. المالك ديال الدار قال ليه: «خاصك تسجّل عند مكتب التسجيل فمدة 14 يوم.»"
+        },
+        {
+          "de": "„Warum ist das so wichtig?“ fragt Hamza seinen Kollegen. „Ohne Anmeldung bekommst du kein Bankkonto, keine Steuer-ID und keinen Vertrag“, sagt der Kollege. „In Deutschland ist die Anmeldung der Anfang von allem.“",
+          "ar": "«علاش هادشي مهم بزاف؟» سول حمزة الكوليك ديالو. «بلا تسجيل ما تقدرش تفتح حساب بنكي، ولا تاخد رقم ضريبي، ولا عقد،» قال الكوليك. «فألمانيا التسجيل هو بداية كلشي.»"
+        },
+        {
+          "de": "Am Abend sitzt Hamza vor dem Laptop und sucht einen Termin. Die Website zeigt: „Keine freien Termine in den nächsten Wochen.“ Er versucht es jeden Morgen um sieben Uhr. Am vierten Tag hat er Glück: ein Termin in drei Wochen.",
+          "ar": "بالليل قعد حمزة قدّام اللابتوب وقلّب على موعد. الموقع كيبين: «ما كاين حتى موعد فالسيمانة الجاية.» كان كيعاود كل صباح فالساعة سبعة. فالنهار الرابع كان المحظوظ: موعد من بعد ثلاثة أسابيع."
+        },
+        {
+          "de": "Er druckt den Termin aus und legt ihn auf den Tisch. Daneben legt er seinen Pass, den Mietvertrag und ein Formular, das sein Vermieter unterschrieben hat. Er will nichts vergessen.",
+          "ar": "طبع الموعد وحطّو على الطاولة. حداه حطّ الباسبور ديالو، عقد الكرا، وورقة عمّرها المالك بالتوقيع. ما بغاش ينسى والو."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Anmeldung",
+          "ar": "التسجيل"
+        },
+        {
+          "de": "sich anmelden",
+          "ar": "يسجّل"
+        },
+        {
+          "de": "innerhalb von",
+          "ar": "فمدة / فحدود"
+        },
+        {
+          "de": "das Bürgeramt",
+          "ar": "مكتب التسجيل البلدي"
+        },
+        {
+          "de": "das Bankkonto",
+          "ar": "الحساب البنكي"
+        },
+        {
+          "de": "die Steuer-ID",
+          "ar": "الرقم الضريبي"
+        },
+        {
+          "de": "der Vertrag",
+          "ar": "العقد"
+        },
+        {
+          "de": "die Website",
+          "ar": "الموقع"
+        },
+        {
+          "de": "frei",
+          "ar": "متاح / خاوي"
+        },
+        {
+          "de": "ausdrucken",
+          "ar": "يطبع"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«innerhalb von 14 Tagen» — الوقت والحدود",
+        "body_ar": "الكلمات اللي كتحدّد الوقت: innerhalb (فمدة)، nach (من بعد)، vor (قبل)، während (خلال)، ab (انطلاقاً من). كلهم كيتعاملو مع الداتيف.",
+        "examples": [
+          {
+            "de": "Sie müssen sich innerhalb von 14 Tagen anmelden.",
+            "ar": "خاصك تسجّل فمدة 14 يوم."
+          },
+          {
+            "de": "Nach drei Wochen bekommt er einen Termin.",
+            "ar": "من بعد ثلاثة أسابيع كياخد موعد."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Wie lange muss man sich in Deutschland anmelden?",
+          "q_ar": "فشحال خاصك تسجّل فألمانيا؟",
+          "options": [
+            "Innerhalb von 14 Tagen",
+            "Innerhalb von 6 Monaten",
+            "Sofort am ersten Tag"
+          ],
+          "answer": 0,
+          "why_ar": "المالك قال ليه: فمدة 14 يوم."
+        },
+        {
+          "q_de": "Was bekommt man ohne Anmeldung nicht?",
+          "q_ar": "شنو ما تقدرش تاخدو بلا تسجيل؟",
+          "options": [
+            "Ein Bankkonto",
+            "Ein Handy",
+            "Einen Kaffee"
+          ],
+          "answer": 0,
+          "why_ar": "بلا تسجيل ما كاين حساب بنكي، رقم ضريبي، ولا عقد."
+        },
+        {
+          "q_de": "Wann findet Hamza einen Termin?",
+          "q_ar": "إيمتى لقى حمزة موعد؟",
+          "options": [
+            "Am vierten Tag",
+            "Am ersten Tag",
+            "Nach einem Monat"
+          ],
+          "answer": 0,
+          "why_ar": "عاود كل صباح، وفالنهار الرابع لقى موعد."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_de": "Das Amt um acht Uhr",
+      "title_ar": "الإدارة فالثمانية",
+      "paragraphs": [
+        {
+          "de": "Das Bürgeramt ist ein großes graues Gebäude. Vor der Tür stehen zwanzig Menschen. Hamza zeigt seine Terminbestätigung, und ein Mann am Eingang lässt ihn hinein. Ohne Termin kommt man hier nicht weit.",
+          "ar": "مكتب التسجيل بناء رمادي كبير. قدّام الباب واقفين عشرين واحد. ورّى حمزة ورقة الموعد، والراجل اللي فالباب خلاه يدخل. بلا موعد ما كتوصلش بعيد هنا."
+        },
+        {
+          "de": "Drinnen ist es still. Es riecht nach Papier und Desinfektionsmittel. Auf einem Bildschirm erscheinen Nummern. Hamza setzt sich auf einen der blauen Stühle und wartet.",
+          "ar": "لداخل هادي. الريحة ديال الورق والديزانفيكسون. فشي شاشة كيطلعو الأرقام. قعد حمزة على واحد من الكراسي الزرق وتسنا."
+        },
+        {
+          "de": "Nach fünfzehn Minuten erscheint seine Nummer. „Schalter 7“, sagt eine Stimme. Er geht zu einem kleinen Fenster, hinter dem eine Frau mit kurzen Haaren sitzt. „Guten Tag. Ich möchte mich anmelden.“",
+          "ar": "من بعد ربع ساعة طلع الرقم ديالو. «الشباك 7»، قال شي صوت. مشى لشي شباك صغير، موراه قعدات وحدة شعرها قصير. «نهار مزيان. بغيت نسجّل.»"
+        },
+        {
+          "de": "Die Frau ist freundlich, aber sachlich. „Ihren Pass, den Mietvertrag und die Wohnungsgeberbestätigung, bitte.“ Hamza gibt ihr die Papiere. Sie schaut sie an, langsam, eine nach der anderen.",
+          "ar": "المرا طيبة، ولكن رسمية. «الباسبور، عقد الكرا، وشهادة المالك، عافاك.» عطاها حمزة الورقات. شافت فيهم، بشوية، وحدة بوحدة."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Terminbestätigung",
+          "ar": "تأكيد الموعد"
+        },
+        {
+          "de": "der Eingang",
+          "ar": "المدخل"
+        },
+        {
+          "de": "drinnen",
+          "ar": "لداخل"
+        },
+        {
+          "de": "das Desinfektionsmittel",
+          "ar": "الديزانفيكسون"
+        },
+        {
+          "de": "der Schalter",
+          "ar": "الشباك"
+        },
+        {
+          "de": "die Stimme",
+          "ar": "الصوت"
+        },
+        {
+          "de": "sachlich",
+          "ar": "رسمي / موضوعي"
+        },
+        {
+          "de": "die Wohnungsgeberbestätigung",
+          "ar": "شهادة المالك بالسكن"
+        },
+        {
+          "de": "die Papiere",
+          "ar": "الوثائق"
+        },
+        {
+          "de": "warten",
+          "ar": "يتسنّى"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الأمر المؤدب: «bitte»",
+        "body_ar": "فالإدارة كيستعملو صيغة قصيرة بلا فعل: «Ihren Pass, bitte.» هادي ماشي وقاحة، هي الاختصار الرسمي. نتا تجاوب: «Hier, bitte.»",
+        "examples": [
+          {
+            "de": "Ihre Versichertenkarte, bitte. — Hier, bitte.",
+            "ar": "بطاقة التأمين، عافاك. — ها هي، عافاك."
+          },
+          {
+            "de": "Ihren Ausweis, bitte.",
+            "ar": "البطاقة، عافاك."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was zeigt Hamza am Eingang?",
+          "q_ar": "شنو ورّى حمزة فالباب؟",
+          "options": [
+            "Seine Terminbestätigung",
+            "Seinen Pass",
+            "Seine Bankkarte"
+          ],
+          "answer": 0,
+          "why_ar": "ورّى ورقة تأكيد الموعد."
+        },
+        {
+          "q_de": "Welche Papiere will die Frau?",
+          "q_ar": "شنو الورقات اللي بغات المرا؟",
+          "options": [
+            "Pass, Mietvertrag, Wohnungsgeberbestätigung",
+            "Nur den Pass",
+            "Ein Foto"
+          ],
+          "answer": 0,
+          "why_ar": "طلبات هاد الثلاثة."
+        },
+        {
+          "q_de": "Wie ist die Frau?",
+          "q_ar": "كيفاش هي المرا؟",
+          "options": [
+            "Freundlich, aber sachlich",
+            "Böse",
+            "Sehr laut"
+          ],
+          "answer": 0,
+          "why_ar": "طيبة ولكن رسمية."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_de": "Das fehlende Papier",
+      "title_ar": "الورقة الناقصة",
+      "paragraphs": [
+        {
+          "de": "Die Frau blättert in den Papieren und hält inne. „Die Wohnungsgeberbestätigung ist nicht dabei.“ Hamza sucht in seiner Mappe. Er findet den Mietvertrag, die Bestätigung des Termins, ein Foto — aber nicht dieses Blatt.",
+          "ar": "المرا قلّبات فالورقات وحبسات. «شهادة المالك ما كاينة.» قلّب حمزة فالملف. لقى عقد الكرا، تأكيد الموعد، تصويرة — ولكن ماشي هاد الورقة."
+        },
+        {
+          "de": "„Ohne dieses Formular kann ich die Anmeldung nicht machen“, sagt sie ruhig. „Ihr Vermieter muss unterschreiben, dass Sie dort wohnen.“ Hamza spürt, wie ihm warm wird. Drei Wochen gewartet, und jetzt das.",
+          "ar": "«بلا هاد الورقة ما نقدرش نسجّلك،» قالت بهدوء. «المالك خاصو يوقّع بلي نتا ساكن تما.» حسّ حمزة بالسخانة طالعة فيه. تسنّى ثلاثة أسابيع، ودابا هادشي."
+        },
+        {
+          "de": "„Kann ich es per E-Mail schicken?“ fragt er. „Nein. Sie brauchen einen neuen Termin.“ Sie druckt ihm einen Zettel mit den Öffnungszeiten und einem Link. „Machen Sie das Formular heute fertig. Termine sind morgens schneller frei.“",
+          "ar": "«واش نقدر نصيفطو بالإيميل؟» سول. «لا. خاصك موعد جديد.» طبعت ليه ورقة فيها أوقات العمل ولينك. «وجّد الورقة اليوم. المواعيد كيتفكّو بسرعة فالصباح.»"
+        },
+        {
+          "de": "Draußen ruft Hamza seinen Vermieter an. Der Mann ist nett und sagt: „Komm heute Abend vorbei, ich unterschreibe das sofort.“ Hamza atmet aus. Es ist ein Problem, aber es ist lösbar.",
+          "ar": "برّا عيّط حمزة على المالك ديال الدار. الراجل طيب وقال: «دوز اليوم بالليل، غادي نوقّع ليك دغيا.» تنفّس حمزة. مشكل، ولكن كيتصلّح."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "blättern",
+          "ar": "يقلّب الصفحات"
+        },
+        {
+          "de": "innehalten",
+          "ar": "يتوقّف / يحبس"
+        },
+        {
+          "de": "fehlen",
+          "ar": "ينقص / ما يكونش"
+        },
+        {
+          "de": "unterschreiben",
+          "ar": "يوقّع"
+        },
+        {
+          "de": "spüren",
+          "ar": "يحسّ"
+        },
+        {
+          "de": "der Zettel",
+          "ar": "الورقة الصغيرة"
+        },
+        {
+          "de": "die Öffnungszeiten",
+          "ar": "أوقات العمل"
+        },
+        {
+          "de": "der Link",
+          "ar": "الرابط"
+        },
+        {
+          "de": "lösbar",
+          "ar": "قابل للحل"
+        },
+        {
+          "de": "vorbeikommen",
+          "ar": "يدوز / يجي"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Ich muss» — الإلزام",
+        "body_ar": "müssen كتعني «خاصني». مع الفعل الآخر كيمشي لآخر الجملة: «Ich muss das Formular unterschreiben lassen.» و«lassen» كتعني «نخلي شي واحد يدير».",
+        "examples": [
+          {
+            "de": "Ihr Vermieter muss unterschreiben.",
+            "ar": "المالك خاصو يوقّع."
+          },
+          {
+            "de": "Ich muss einen neuen Termin machen.",
+            "ar": "خاصني ندير موعد جديد."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Welches Papier fehlt?",
+          "q_ar": "أشمن ورقة ناقصة؟",
+          "options": [
+            "Die Wohnungsgeberbestätigung",
+            "Der Pass",
+            "Der Mietvertrag"
+          ],
+          "answer": 0,
+          "why_ar": "شهادة المالك هي اللي كانت ناقصة."
+        },
+        {
+          "q_de": "Kann er das Papier per E-Mail schicken?",
+          "q_ar": "واش يقدر يصيفط الورقة بالإيميل؟",
+          "options": [
+            "Nein, er braucht einen neuen Termin.",
+            "Ja, das ist erlaubt.",
+            "Ja, aber nur per Fax."
+          ],
+          "answer": 0,
+          "why_ar": "قالت ليه لا، خاصو موعد جديد."
+        },
+        {
+          "q_de": "Was macht der Vermieter?",
+          "q_ar": "شنو دار المالك؟",
+          "options": [
+            "Er unterschreibt sofort.",
+            "Er sagt nein.",
+            "Er ist im Urlaub."
+          ],
+          "answer": 0,
+          "why_ar": "قال ليه دوز بالليل ونوقّع ليك."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_de": "Die Meldebescheinigung",
+      "title_ar": "شهادة السكن",
+      "paragraphs": [
+        {
+          "de": "Zehn Tage später sitzt Hamza wieder im Bürgeramt. Dieses Mal hat er alle Papiere, in der richtigen Reihenfolge, in einer Klarsichthülle. Die Frau am Schalter erkennt ihn und lächelt kurz.",
+          "ar": "عشر نهارات من بعد عاود قعد حمزة فمكتب التسجيل. هاد المرة عندو كل الورقات، فالترتيب، فغلاف شفاف. المرا اللي فالشباك عرفاتو وتبسّمت شوية."
+        },
+        {
+          "de": "Nach zehn Minuten hat sie alles eingegeben. „So, fertig. Hier ist Ihre Meldebescheinigung. Bewahren Sie sie gut auf.“ Hamza schaut auf das Papier. Darauf steht sein Name, seine Adresse, sein Geburtsdatum.",
+          "ar": "من بعد عشر دقايق دخلت كلشي فالحاسوب. «هاك، سالا. هادي شهادة السكن ديالك. حافظ عليها مزيان.» شاف حمزة الورقة. مكتوب فيها سميتو، العنوان ديالو، وتاريخ الميلاد."
+        },
+        {
+          "de": "Es ist nur ein Blatt Papier, aber es fühlt sich schwer an. Mit diesem Blatt kann er ein Bankkonto eröffnen, einen Handyvertrag machen und sich bei einer Krankenkasse anmelden. Er ist jetzt offiziell hier.",
+          "ar": "ماهي غير ورقة، ولكن كتحسّ ثقيلة. بهاد الورقة يقدر يفتح حساب بنكي، يدير عقد تيليفون، ويسجّل فصندوق المرض. دابا هو رسمياً هنا."
+        },
+        {
+          "de": "Am Abend hängt er eine Kopie an die Innenseite seiner Schranktür. Nicht weil er Angst hat, sie zu verlieren, sondern weil er sie jeden Morgen sehen will. Ein kleines Papier, das sagt: Du gehörst dazu.",
+          "ar": "بالليل علّق كوپي من الداخل فباب الخزانة ديالو. ماشي حيت خايف يضيّعها، ولكن حيت باغي يشوفها كل صباح. ورقة صغيرة كتقول: نتا واحد منهم."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Klarsichthülle",
+          "ar": "الغلاف الشفاف"
+        },
+        {
+          "de": "erkennen",
+          "ar": "يعرف / يتعرّف"
+        },
+        {
+          "de": "eingeben",
+          "ar": "يدخل (فالحاسوب)"
+        },
+        {
+          "de": "die Meldebescheinigung",
+          "ar": "شهادة السكن"
+        },
+        {
+          "de": "aufbewahren",
+          "ar": "يحافظ على"
+        },
+        {
+          "de": "das Geburtsdatum",
+          "ar": "تاريخ الميلاد"
+        },
+        {
+          "de": "eröffnen",
+          "ar": "يفتح (حساب)"
+        },
+        {
+          "de": "die Krankenkasse",
+          "ar": "صندوق المرض"
+        },
+        {
+          "de": "offiziell",
+          "ar": "رسمي"
+        },
+        {
+          "de": "dazugehören",
+          "ar": "يكون واحد منهم"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Mit diesem Blatt kann er...» — الفعل المساعد فالأول",
+        "body_ar": "مع können وmüssen وwollen، الفعل الرئيسي كيمشي لآخر الجملة. هادي بنية أساسية فـ B1 وكتستعمل بزاف فالحياة اليومية.",
+        "examples": [
+          {
+            "de": "Mit diesem Blatt kann er ein Konto eröffnen.",
+            "ar": "بهاد الورقة يقدر يفتح حساب."
+          },
+          {
+            "de": "Er will die Kopie jeden Morgen sehen.",
+            "ar": "باغي يشوف الكوپي كل صباح."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Was bekommt Hamza am Ende?",
+          "q_ar": "شنو خدا حمزة فالأخير؟",
+          "options": [
+            "Die Meldebescheinigung",
+            "Einen Pass",
+            "Eine Wohnung"
+          ],
+          "answer": 0,
+          "why_ar": "عطاتو شهادة السكن."
+        },
+        {
+          "q_de": "Was kann er mit dem Papier machen?",
+          "q_ar": "شنو يقدر يدير بالورقة؟",
+          "options": [
+            "Ein Bankkonto eröffnen",
+            "Ein Auto kaufen ohne Führerschein",
+            "Nach Hause fliegen"
+          ],
+          "answer": 0,
+          "why_ar": "بها كيقدر يفتح حساب بنكي ويعقد تيليفون."
+        },
+        {
+          "q_de": "Wohin hängt er die Kopie?",
+          "q_ar": "فين علّق الكوپي؟",
+          "options": [
+            "An die Innenseite seiner Schranktür",
+            "An die Haustür",
+            "In die Küche"
+          ],
+          "answer": 0,
+          "why_ar": "من الداخل فباب الخزانة ديالو."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_de": "Der Brief mit der Nummer",
+      "title_ar": "الخطاب اللي فيه الرقم",
+      "paragraphs": [
+        {
+          "de": "Drei Wochen nach der Anmeldung kommt ein Brief vom Finanzamt. Hamza öffnet ihn vorsichtig. Darin steht eine lange Nummer und ein Wort, das er nicht kennt: „Steueridentifikationsnummer“.",
+          "ar": "ثلاثة أسابيع من بعد التسجيل جا خطاب من إدارة الضرائب. حلّو حمزة بالعقل. فيه رقم طويل وكلمة ما كيعرفهاش: «Steueridentifikationsnummer» (رقم التعريف الضريبي)."
+        },
+        {
+          "de": "Er fotografiert den Brief und schickt das Foto seinem Kollegen. Der schreibt zurück: „Das ist deine Steuer-ID. Die brauchst du für die Arbeit. Gib sie deinem Chef, wenn er danach fragt.“",
+          "ar": "صوّر الخطاب وصيفط التصويرة للكوليك ديالو. جاوبو: «هادا رقمك الضريبي. خاصك فالخدمة. عطيه للشيف إذا سولك عليه.»"
+        },
+        {
+          "de": "Hamza versteht nur die Hälfte. Warum braucht der Staat eine Nummer für ihn? Sein Kollege erklärt: „Jeder Mensch in Deutschland hat eine. Damit weiß das Amt, wie viel Steuern du zahlst. Wenn du zu viel zahlst, bekommst du es zurück.“",
+          "ar": "حمزة فهم غير النص. علاش الدولة محتاجة رقم ليه؟ شرح ليه الكوليك: «كل واحد فألمانيا عندو واحد. بها الإدارة كتعرف شحال كتخلّص ضرائب. وإذا خلّصتي بزاف، كيرجعو ليك.»"
+        },
+        {
+          "de": "Hamza legt den Brief in seine Mappe, neben die Meldebescheinigung. Langsam hat er ein System: eine Mappe, beschriftete Fächer, eine Kopie für alles. Die Bürokratie ist nicht mehr sein Feind. Sie ist eine Sprache, die er lernt.",
+          "ar": "حطّ حمزة الخطاب فالملف، حدا شهادة السكن. بشوية بدا عندو نظام: ملف، خانات مسمّيين، كوپي لكل حاجة. البيروقراطية مابقاتش عدو. ولّات لغة كيتعلمها."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "das Finanzamt",
+          "ar": "إدارة الضرائب"
+        },
+        {
+          "de": "vorsichtig",
+          "ar": "بحذر"
+        },
+        {
+          "de": "die Steuer-ID",
+          "ar": "رقم التعريف الضريبي"
+        },
+        {
+          "de": "das Amt",
+          "ar": "الإدارة"
+        },
+        {
+          "de": "zurückbekommen",
+          "ar": "يرجع ليه"
+        },
+        {
+          "de": "beschriften",
+          "ar": "يسمّي / يكتب على"
+        },
+        {
+          "de": "das Fach",
+          "ar": "الخانة / الجيب"
+        },
+        {
+          "de": "die Kopie",
+          "ar": "الكوپي"
+        },
+        {
+          "de": "der Feind",
+          "ar": "العدو"
+        },
+        {
+          "de": "die Sprache",
+          "ar": "اللغة"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«Wenn du zu viel zahlst, bekommst du es zurück»",
+        "body_ar": "الجملة الشرطية بـ wenn: الفعل كيمشي لآخر الجملة الأولى، والجملة الثانية كتبدا بالفعل. هادي بنية كتستعملها كل نهار.",
+        "examples": [
+          {
+            "de": "Wenn du zu viel zahlst, bekommst du es zurück.",
+            "ar": "إذا خلّصتي بزاف، كيرجعو ليك."
+          },
+          {
+            "de": "Wenn er danach fragt, gibst du ihm die Nummer.",
+            "ar": "إذا سولك، كتعطيه الرقم."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Von wem kommt der Brief?",
+          "q_ar": "من عند شكون جا الخطاب؟",
+          "options": [
+            "Vom Finanzamt",
+            "Von der Bank",
+            "Vom Arbeitgeber"
+          ],
+          "answer": 0,
+          "why_ar": "من إدارة الضرائب."
+        },
+        {
+          "q_de": "Wofür braucht er die Nummer?",
+          "q_ar": "علاش محتاج الرقم؟",
+          "options": [
+            "Für die Arbeit und die Steuern",
+            "Für die Wohnung",
+            "Für den Führerschein"
+          ],
+          "answer": 0,
+          "why_ar": "للخدمة والضرائب."
+        },
+        {
+          "q_de": "Wie ordnet er seine Papiere?",
+          "q_ar": "كيفاش رتّب وثائقو؟",
+          "options": [
+            "In einer Mappe mit Fächern",
+            "In einer Schublade ohne Ordnung",
+            "In seinem Auto"
+          ],
+          "answer": 0,
+          "why_ar": "ملف بخانات مسمّيين."
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "q_de": "Wie lange hat man Zeit für die Anmeldung?",
+      "q_ar": "شحال من وقت عندك للتسجيل؟",
+      "options": [
+        "14 Tage",
+        "3 Monate",
+        "1 Jahr"
+      ],
+      "answer": 0,
+      "why_ar": "14 يوم من بعد السكن."
+    },
+    {
+      "q_de": "Was ist die Wohnungsgeberbestätigung?",
+      "q_ar": "شنو هي Wohnungsgeberbestätigung؟",
+      "options": [
+        "Eine Bestätigung des Vermieters, dass man dort wohnt",
+        "Ein Rezept",
+        "Eine Rechnung"
+      ],
+      "answer": 0,
+      "why_ar": "شهادة من المالك بلي نتا ساكن تما."
+    },
+    {
+      "q_de": "Was braucht man für die Anmeldung?",
+      "q_ar": "شنو خاصك للتسجيل؟",
+      "options": [
+        "Pass, Mietvertrag, Wohnungsgeberbestätigung",
+        "Nur ein Foto",
+        "Nur die Bankkarte"
+      ],
+      "answer": 0,
+      "why_ar": "هاد الثلاثة هوما الأساس."
+    },
+    {
+      "q_de": "Ergänze: Sie müssen sich ___ 14 Tagen anmelden.",
+      "q_ar": "كمّل: خاصك تسجّل ___ 14 يوم.",
+      "options": [
+        "innerhalb von",
+        "seit",
+        "trotz"
+      ],
+      "answer": 0,
+      "why_ar": "«innerhalb von» = فمدة."
+    },
+    {
+      "q_de": "Ergänze: ___ dem Papier kann er ein Konto eröffnen.",
+      "q_ar": "كمّل: ___ الورقة يقدر يفتح حساب.",
+      "options": [
+        "Mit",
+        "Für",
+        "Ohne"
+      ],
+      "answer": 0,
+      "why_ar": "المعنى: بهاد الورقة."
+    },
+    {
+      "q_de": "Welches Wort passt? Der Vermieter muss das Formular ___.",
+      "q_ar": "أشمن كلمة كتمشي؟ المالك خاصو ___ الورقة.",
+      "options": [
+        "unterschreiben",
+        "lesen",
+        "kopieren"
+      ],
+      "answer": 0,
+      "why_ar": "«unterschreiben» = يوقّع."
+    },
+    {
+      "q_de": "Was ist eine Meldebescheinigung?",
+      "q_ar": "شنو هي Meldebescheinigung؟",
+      "options": [
+        "Ein Beweis, dass man an einer Adresse wohnt",
+        "Ein Führerschein",
+        "Ein Arbeitsvertrag"
+      ],
+      "answer": 0,
+      "why_ar": "دليل بلي نتا ساكن فشي عنوان."
+    },
+    {
+      "q_de": "Was zeigt die Geschichte über die deutsche Bürokratie?",
+      "q_ar": "شنو كتقول القصة على البيروقراطية الألمانية؟",
+      "options": [
+        "Sie ist streng, aber mit Geduld machbar.",
+        "Sie ist unmöglich.",
+        "Sie ist nicht wichtig."
+      ],
+      "answer": 0,
+      "why_ar": "صعيبة ولكن بالصبر والورقات الصحيحة كتسالا."
+    }
+  ]
+}

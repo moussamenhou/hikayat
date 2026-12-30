@@ -1,0 +1,131 @@
+{
+  "stories": [
+    {
+      "id": "lager",
+      "no": "01",
+      "title_de": "Der erste Tag im Lager",
+      "title_ar": "أول يوم في المخزن",
+      "theme_de": "Arbeit",
+      "theme_ar": "العمل",
+      "level": "B1",
+      "minutes": 19,
+      "words": 703,
+      "chapters": 5,
+      "palette": {
+        "bg": "#123c33",
+        "ink": "#0a231e",
+        "accent": "#d9b26a",
+        "paper": "#f4efe4"
+      },
+      "summary_ar": "ياسين وصل من الدار البيضاء وبدأ أول خدمة ليه فمخزن كبير فـلودفيغسهافن. أول يوم: ساعة بكري، حذاء السلامة، غلطة فالباركود، وقعدة قهوة مع الكوليك. قصة على الخوف من البدايات، وعلى كيفاش كتولي جزء من الفريق.",
+      "summary_de": "Yassine kommt aus Casablanca und hat seinen ersten Arbeitstag in einem großen Lager in Ludwigshafen. Ein Tag zwischen Nervosität, Sicherheitsschuhen, einem Fehler mit dem Scanner und der ersten Pause mit den Kollegen.",
+      "file": "data/s1.json"
+    },
+    {
+      "id": "wohnung",
+      "no": "02",
+      "title_de": "Die Wohnungssuche in Köln",
+      "title_ar": "البحث عن شقة فكولونيا",
+      "theme_de": "Wohnen",
+      "theme_ar": "السكن",
+      "level": "B1",
+      "minutes": 19,
+      "words": 653,
+      "chapters": 5,
+      "palette": {
+        "bg": "#7a2f1e",
+        "ink": "#4a1a10",
+        "accent": "#e8c9a0",
+        "paper": "#f6ece0"
+      },
+      "summary_ar": "سلمى كتقلّب على غرفة فكولونيا. أربعين رسالة، جواب واحد، زيارة مع عشرة ناس، وشي إعلان مزوّر باغي ياخد الفلوس قبل ما تشوف الدار. قصة على الصبر، وعلى الحذر، وعلى كيفاش تقرا العقد.",
+      "summary_de": "Salma sucht ein Zimmer in Köln. Vierzig Nachrichten, eine Antwort, eine Besichtigung mit zehn Leuten und eine falsche Anzeige, die Geld vor der Besichtigung will. Eine Geschichte über Geduld und über das Kleingedruckte im Vertrag.",
+      "file": "data/s2.json"
+    },
+    {
+      "id": "arzt",
+      "no": "03",
+      "title_de": "Beim Arzt: die Krankschreibung",
+      "title_ar": "عند الطبيب: الشهادة المرضية",
+      "theme_de": "Gesundheit",
+      "theme_ar": "الصحة",
+      "level": "B1",
+      "minutes": 18,
+      "words": 629,
+      "chapters": 5,
+      "palette": {
+        "bg": "#1f3557",
+        "ink": "#101d31",
+        "accent": "#cfe0f2",
+        "paper": "#eef3f8"
+      },
+      "summary_ar": "عمر فيق فالصباح بالحمّى وحلق كيوجعو. فهاد النهار خاصو يعلّم المشغّل، يلقى موعد عند الطبيب، يشرح الأعراض بالألمانية، وياخد الشهادة المرضية والوصفة. قصة على كلمات كتحتاجها ملي كتمرض فألمانيا.",
+      "summary_de": "Omar wacht mit Fieber und Halsschmerzen auf. Er muss sich bei der Arbeit krankmelden, einen Termin beim Arzt finden, seine Symptome beschreiben und am Ende die Krankschreibung und ein Rezept bekommen.",
+      "file": "data/s3.json"
+    },
+    {
+      "id": "amt",
+      "no": "04",
+      "title_de": "Der Termin beim Bürgeramt",
+      "title_ar": "الموعد فمكتب التسجيل",
+      "theme_de": "Behörden",
+      "theme_ar": "الإدارة",
+      "level": "B1",
+      "minutes": 19,
+      "words": 653,
+      "chapters": 5,
+      "palette": {
+        "bg": "#3a2340",
+        "ink": "#251429",
+        "accent": "#e6c9d2",
+        "paper": "#f4edf1"
+      },
+      "summary_ar": "حمزة ساكن فبرلين من جوج سيمانة، وخاصو يسجّل عند الدائرة فمدة 14 يوم. غادي يقلّب على موعد فالإنترنت، يجيب الوثائق، ينسى ورقة، ويرجع. قصة على البيروقراطية الألمانية، وعلى كيفاش ما تتخلاّش.",
+      "summary_de": "Hamza wohnt seit zwei Wochen in Berlin und muss sich innerhalb von 14 Tagen anmelden. Er sucht einen Termin online, bringt seine Dokumente mit, vergisst ein Papier und muss noch einmal kommen. Eine Geschichte über deutsche Bürokratie.",
+      "file": "data/s4.json"
+    },
+    {
+      "id": "ausbildung",
+      "no": "05",
+      "title_de": "Eine Ausbildung in der Pflege",
+      "title_ar": "تكوين مهني فالتمريض",
+      "theme_de": "Ausbildung",
+      "theme_ar": "التكوين",
+      "level": "B1",
+      "minutes": 19,
+      "words": 678,
+      "chapters": 5,
+      "palette": {
+        "bg": "#0f3b3f",
+        "ink": "#082628",
+        "accent": "#f2c9a8",
+        "paper": "#eef4f3"
+      },
+      "summary_ar": "إيمان بدات تكوينها فتمريض فمستشفى فهامبورغ. من أول نهار فالقسم، للتسليم بين الورديات، لمريض غضبان ما فهماتوش، حتى لامتحان نص السنة. قصة على الطريق الصعب اللي كيبدّل الحياة.",
+      "summary_de": "Imane beginnt ihre Ausbildung zur Pflegefachfrau in einem Krankenhaus in Hamburg. Vom ersten Tag auf der Station über die Übergabe und einen schwierigen Patienten bis zur Zwischenprüfung.",
+      "file": "data/s5.json"
+    },
+    {
+      "id": "nachbarn",
+      "no": "06",
+      "title_de": "Der Abend mit den Nachbarn",
+      "title_ar": "العشية مع الجيران",
+      "theme_de": "Alltag",
+      "theme_ar": "الحياة اليومية",
+      "level": "B1",
+      "minutes": 19,
+      "words": 676,
+      "chapters": 5,
+      "palette": {
+        "bg": "#3b3a12",
+        "ink": "#26250b",
+        "accent": "#e8d9a8",
+        "paper": "#f5f1e2"
+      },
+      "summary_ar": "رشيد ساكن فدار فدورتموند، وجارو الألماني عيّطو لـ«Grillabend». ما عرفش شنو يجيب، ووصل ف السبعة بالضبط، وبقاو غير هوما بجوج. قصة على الصغيرات اللي كتفرق بين الثقافات، وعلى كيفاش كتولّي جار مزيان.",
+      "summary_de": "Rachid wohnt in Dortmund. Sein Nachbar lädt ihn zum Grillabend ein. Er weiß nicht, was er mitbringen soll, kommt punkt sieben, und steht mit dem Nachbarn allein im Garten. Eine Geschichte über kleine kulturelle Unterschiede.",
+      "file": "data/s6.json"
+    }
+  ],
+  "updated": "2026-12-30"
+}

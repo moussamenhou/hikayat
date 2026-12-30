@@ -1,0 +1,681 @@
+{
+  "id": "wohnung",
+  "no": "02",
+  "title_de": "Die Wohnungssuche in Köln",
+  "title_ar": "البحث عن شقة فكولونيا",
+  "theme_de": "Wohnen",
+  "theme_ar": "السكن",
+  "level": "B1",
+  "minutes": 19,
+  "words": 653,
+  "palette": {
+    "bg": "#7a2f1e",
+    "ink": "#4a1a10",
+    "accent": "#e8c9a0",
+    "paper": "#f6ece0"
+  },
+  "summary_ar": "سلمى كتقلّب على غرفة فكولونيا. أربعين رسالة، جواب واحد، زيارة مع عشرة ناس، وشي إعلان مزوّر باغي ياخد الفلوس قبل ما تشوف الدار. قصة على الصبر، وعلى الحذر، وعلى كيفاش تقرا العقد.",
+  "summary_de": "Salma sucht ein Zimmer in Köln. Vierzig Nachrichten, eine Antwort, eine Besichtigung mit zehn Leuten und eine falsche Anzeige, die Geld vor der Besichtigung will. Eine Geschichte über Geduld und über das Kleingedruckte im Vertrag.",
+  "chapters": [
+    {
+      "n": 1,
+      "title_de": "Vierzig Nachrichten",
+      "title_ar": "أربعين رسالة",
+      "paragraphs": [
+        {
+          "de": "Salma wohnt seit drei Monaten bei einer Freundin auf dem Sofa. Das ist nett, aber es ist kein Zuhause. Jeden Abend sitzt sie mit dem Handy auf dem Bett und sucht Zimmer in Köln.",
+          "ar": "سلمى ساكنة عند صاحبتها على الكنبة منذ ثلاثة أشهر. هادشي زوين، ولكن ماشي دار. كل عشية كتقعد بالتيليفون فالفراش وكتقلّب على بيوت فكولونيا."
+        },
+        {
+          "de": "Sie schreibt vierzig Nachrichten. „Hallo, ich interessiere mich für das Zimmer. Ich bin 23, arbeite als Verkäuferin und suche etwas Ruhiges.“ Von vierzig Nachrichten bekommt sie drei Antworten, und nur eine lädt sie zur Besichtigung ein.",
+          "ar": "كتبات أربعين رسالة: «السلام، مهتمة بالبيت. عندي 23 عام، كنخدم فالبيع وكنقلّب على شي حاجة هادية.» من أربعين رسالة جاوبوها ثلاثة، وواحد فقط عيّطها للزيارة."
+        },
+        {
+          "de": "Ihre Freundin sagt: „In Köln ist das normal. Es gibt mehr Menschen als Zimmer.“ Salma seufzt. Sie hat das Gefühl, dass sie etwas falsch macht, aber sie weiß nicht, was.",
+          "ar": "صاحبتها قالت ليها: «فكولونيا هادشي عادي. كاينين ناس أكثر من البيوت.» تنفّست سلمى. كانت حاسة بلي كتغلط فشي حاجة، ولكن ما عرفاتش شنو."
+        },
+        {
+          "de": "Am nächsten Tag ruft sie eine Nummer an. Ein Mann sagt: „Die Wohnung ist noch frei. Aber wir zeigen sie nur diesen Samstag.“ Salma notiert die Adresse und legt auf. Ihr Herz klopft ein bisschen schneller.",
+          "ar": "النهار من بعد عيّطات على رقم. راجل قال ليها: «الدار مازال خاوية. ولكن كنوريها غير هاد السبت.» كتبات سلمى العنوان وحبست التيليفون. قلبها بدا يدق شوية."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Wohnung",
+          "ar": "الدار / الشقة"
+        },
+        {
+          "de": "das Zimmer",
+          "ar": "البيت (الغرفة)"
+        },
+        {
+          "de": "der Sofa / das Sofa",
+          "ar": "الكنبة"
+        },
+        {
+          "de": "sich interessieren für",
+          "ar": "يهتم بـ"
+        },
+        {
+          "de": "die Verkäuferin",
+          "ar": "البيّاعة"
+        },
+        {
+          "de": "einladen",
+          "ar": "يعيّط / يدعو"
+        },
+        {
+          "de": "die Besichtigung",
+          "ar": "الزيارة (المعاينة)"
+        },
+        {
+          "de": "normal",
+          "ar": "عادي"
+        },
+        {
+          "de": "seufzen",
+          "ar": "يتنفّس بقهر"
+        },
+        {
+          "de": "notieren",
+          "ar": "يكتب / يسجّل"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الاسم المؤنّث والمذكّر: die Wohnung / der Raum",
+        "body_ar": "فالبحث على الدار كتسمع بزاف كلمات: die Wohnung (شقة)، das Zimmer (بيت)، der Vertrag (العقد)، die Miete (الكرا). حيّد لراسك الجنس مع الكلمة، ماشي مع المعنى.",
+        "examples": [
+          {
+            "de": "Die Wohnung ist groß, aber die Miete ist hoch.",
+            "ar": "الشقة كبيرة، ولكن الكرا غالي."
+          },
+          {
+            "de": "Das Zimmer ist klein und ruhig.",
+            "ar": "البيت صغير وهادي."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Wo wohnt Salma im Moment?",
+          "q_ar": "فين ساكنة سلمى دابا؟",
+          "options": [
+            "In einem Hotel",
+            "Bei einer Freundin",
+            "In einer Wohnung allein"
+          ],
+          "answer": 1,
+          "why_ar": "ساكنة عند صاحبتها على الكنبة."
+        },
+        {
+          "q_de": "Wie viele Antworten bekommt sie auf vierzig Nachrichten?",
+          "q_ar": "شحال من جواب وصلها على أربعين رسالة؟",
+          "options": [
+            "Drei",
+            "Zehn",
+            "Zwanzig"
+          ],
+          "answer": 0,
+          "why_ar": "جاوبوها ثلاثة فقط، وواحد عيّطها للزيارة."
+        },
+        {
+          "q_de": "Wann kann sie die Wohnung sehen?",
+          "q_ar": "إيمتى تقدر تشوف الدار؟",
+          "options": [
+            "Heute",
+            "Am Samstag",
+            "Nächsten Monat"
+          ],
+          "answer": 1,
+          "why_ar": "قال ليها بلي كيوريها غير هاد السبت."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_de": "Zehn Leute, ein Zimmer",
+      "title_ar": "عشرة ناس، بيت واحد",
+      "paragraphs": [
+        {
+          "de": "Am Samstag steht Salma vor dem Haus. Sie ist nicht allein: Zehn Leute warten im Treppenhaus. Alle wollen dasselbe Zimmer sehen. Eine Frau sagt leise: „Ich suche seit sechs Monaten.“",
+          "ar": "السبت وقفات سلمى قدّام العمارة. ماشي بوحدها: عشرة ناس كيتسناو فالدرج. كلهم باغيين يشوفو نفس البيت. وحدة قالت بشوية: «أنا كنقلّب من ستة أشهر.»"
+        },
+        {
+          "de": "Der Vermieter heißt Herr Bauer. Er ist freundlich, aber er stellt viele Fragen: „Wo arbeiten Sie? Wie viel verdienen Sie? Haben Sie eine Schufa-Auskunft?“ Salma hat alles in einer Mappe vorbereitet.",
+          "ar": "المالك سميتو السيد باور. طيب، ولكن كيسول بزاف: «فين كتخدمي؟ شحال كتخلصي؟ عندك شهادة Schufa؟» سلمى وجّدت كلشي فملف."
+        },
+        {
+          "de": "„Die Miete ist 650 Euro warm“, erklärt er. „Dazu kommen drei Monatsmieten Kaution.“ Salma rechnet im Kopf. Das ist viel Geld, aber sie hat gespart. Sie sagt: „Das ist machbar.“",
+          "ar": "«الكرا 650 يورو شامل التسخين»، شرح. «وزيد عليها ثلاثة أشهر ضمانة.» حسبات سلمى فراسها. هادي فلوس بزاف، ولكن كانت كاتبة. قالت: «هادشي ممكن.»"
+        },
+        {
+          "de": "Als sie geht, denkt sie: Ich habe keine Chance. Zehn Leute, und alle haben vielleicht mehr Erfahrung. Trotzdem schickt sie am Abend eine kurze, höfliche E-Mail und bedankt sich für die Besichtigung.",
+          "ar": "ملي خرجات، فكرات: ما عنديش فرصة. عشرة ناس، ويمكن كلهم عندهم خبرة أكثر. ولكن بالرغم من هادشي، صيفطات بالليل إيميل قصير ومؤدب كتشكر فيه على الزيارة."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "das Treppenhaus",
+          "ar": "الدرج"
+        },
+        {
+          "de": "der Vermieter",
+          "ar": "المالك (اللي كيكري)"
+        },
+        {
+          "de": "verdienen",
+          "ar": "يخلّص / يربح"
+        },
+        {
+          "de": "die Schufa-Auskunft",
+          "ar": "شهادة الملاءة المالية"
+        },
+        {
+          "de": "die Mappe",
+          "ar": "الملف"
+        },
+        {
+          "de": "die Miete",
+          "ar": "الكرا"
+        },
+        {
+          "de": "warm",
+          "ar": "شامل التسخين"
+        },
+        {
+          "de": "die Kaution",
+          "ar": "الضمانة"
+        },
+        {
+          "de": "rechnen",
+          "ar": "يحسب"
+        },
+        {
+          "de": "machbar",
+          "ar": "ممكن / قابل"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الأرقام والفلوس فالألمانية",
+        "body_ar": "650 € كتقرى «sechshundertfünfzig Euro». الكرا كيتقال warm (شامل) ولا kalt (بلا تسخين). Kaution هي الضمانة، وكتكون عادةً 2 ولا 3 أشهر.",
+        "examples": [
+          {
+            "de": "Die Miete ist 650 Euro warm.",
+            "ar": "الكرا 650 يورو شاملة."
+          },
+          {
+            "de": "Die Kaution ist drei Monatsmieten.",
+            "ar": "الضمانة ثلاثة أشهر كرا."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Wie viele Leute wollen das Zimmer sehen?",
+          "q_ar": "شحال من واحد باغي يشوف البيت؟",
+          "options": [
+            "Zwei",
+            "Zehn",
+            "Dreißig"
+          ],
+          "answer": 1,
+          "why_ar": "عشرة ناس كانو كيتسناو فالدرج."
+        },
+        {
+          "q_de": "Was will der Vermieter wissen?",
+          "q_ar": "شنو باغي يعرف المالك؟",
+          "options": [
+            "Arbeit, Einkommen und Schufa",
+            "Ihre Hobbys",
+            "Ihren Geburtstag"
+          ],
+          "answer": 0,
+          "why_ar": "سولها على الخدمة، على المدخول، وعلى Schufa."
+        },
+        {
+          "q_de": "Wie hoch ist die Kaution?",
+          "q_ar": "شحال الضمانة؟",
+          "options": [
+            "Eine Monatsmiete",
+            "Drei Monatsmieten",
+            "650 Euro"
+          ],
+          "answer": 1,
+          "why_ar": "قال ليها ثلاثة أشهر كرا."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_de": "Die Anzeige, die zu gut war",
+      "title_ar": "الإعلان اللي كان زوين بزاف",
+      "paragraphs": [
+        {
+          "de": "Am Montag findet Salma eine Anzeige: „Schöne Wohnung in der Altstadt, 55 Quadratmeter, nur 480 Euro warm.“ Das ist viel zu billig für Köln. Aber sie schreibt trotzdem.",
+          "ar": "الاثنين لقاوات سلمى إعلان: «شقة زوينة فالبلدة القديمة، 55 متر، غير 480 يورو شاملة.» رخيصة بزاف على كولونيا. ولكن كتبات ليهم بالرغم من هادشي."
+        },
+        {
+          "de": "Die Antwort kommt schnell. „Leider bin ich in Spanien. Schicken Sie bitte 400 Euro als Reservierung, dann schicke ich Ihnen den Schlüssel.“ Salma ist unsicher. Sie ruft ihre Cousine in Deutschland an.",
+          "ar": "الجواب جا بالزربة: «للأسف أنا فإسبانيا. صيفطي 400 يورو كحجز، ومن بعد نصيفط ليك المفتاح.» سلمى بقات متردّدة. عيّطات على بنت خالتها فالمانيا."
+        },
+        {
+          "de": "Ihre Cousine sagt sofort: „Nein. Das ist ein Betrug. Niemals Geld schicken, bevor du die Wohnung gesehen hast.“ Salma löscht die Nachricht. Zwei Tage später liest sie in einer Gruppe, dass jemand genau so 400 Euro verloren hat.",
+          "ar": "بنت خالتها قالت ليها دغيا: «لا. هادا نصب. عمرك ما تصيفطي فلوس قبل ما تشوفي الدار.» مسحات سلمى الرسالة. جوج نهارات من بعد، قرات فشي ڭروب بلي شي واحد خسّر 400 يورو بنفس الطريقة."
+        },
+        {
+          "de": "Sie merkt: In Deutschland gibt es Regeln, die sie schützen. Man muss sie kennen. Sie schreibt in ihr Notizbuch: „Nie Geld ohne Vertrag. Nie Geld ohne Besichtigung.“",
+          "ar": "فهمت حاجة: فألمانيا كاينين قوانين كتحميها. خاصك غير تعرفهم. كتبات فكرّاستها: «عمرك فلوس بلا عقد. عمرك فلوس بلا زيارة.»"
+        }
+      ],
+      "vocab": [
+        {
+          "de": "die Anzeige",
+          "ar": "الإعلان"
+        },
+        {
+          "de": "die Altstadt",
+          "ar": "البلدة القديمة"
+        },
+        {
+          "de": "der Quadratmeter",
+          "ar": "المتر المربع"
+        },
+        {
+          "de": "zu billig",
+          "ar": "رخيص بزاف (مشكوك)"
+        },
+        {
+          "de": "leider",
+          "ar": "للأسف"
+        },
+        {
+          "de": "die Reservierung",
+          "ar": "الحجز"
+        },
+        {
+          "de": "unsicher",
+          "ar": "متردّد / ماشي متأكد"
+        },
+        {
+          "de": "der Betrug",
+          "ar": "النصب"
+        },
+        {
+          "de": "niemals",
+          "ar": "عمرك / أبداً"
+        },
+        {
+          "de": "schützen",
+          "ar": "يحمي"
+        }
+      ],
+      "grammar": {
+        "title_ar": "الفعل المساعد فالماضي: habe + Partizip",
+        "body_ar": "فالماضي القريب (Perfekt) كنسعملو haben ولا sein + Partizip II. الأفعال اللي كتدل على الحركة كتاخد sein: gegangen، gefahren، gekommen.",
+        "examples": [
+          {
+            "de": "Jemand hat genau so 400 Euro verloren.",
+            "ar": "شي واحد خسّر بنفس الطريقة 400 يورو."
+          },
+          {
+            "de": "Sie ist nach Köln gefahren.",
+            "ar": "سافرت لكولونيا."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Warum ist die Wohnung verdächtig?",
+          "q_ar": "علاش الشقة مشبوهة؟",
+          "options": [
+            "Sie ist zu billig.",
+            "Sie ist zu groß.",
+            "Sie ist zu weit weg."
+          ],
+          "answer": 0,
+          "why_ar": "480 يورو على 55 متر فكولونيا رخيصة بزاف."
+        },
+        {
+          "q_de": "Was will der Mann von Salma?",
+          "q_ar": "شنو باغي منها الراجل؟",
+          "options": [
+            "Ihre Dokumente",
+            "400 Euro vor der Besichtigung",
+            "Ein Foto"
+          ],
+          "answer": 1,
+          "why_ar": "باغي 400 يورو كحجز قبل ما تشوف الدار."
+        },
+        {
+          "q_de": "Was rät ihre Cousine?",
+          "q_ar": "شنو نصحاتها بنت خالتها؟",
+          "options": [
+            "Sie soll schnell bezahlen.",
+            "Sie soll niemals vorher Geld schicken.",
+            "Sie soll nach Spanien fahren."
+          ],
+          "answer": 1,
+          "why_ar": "قالت ليها عمرها ما تصيفط فلوس قبل الزيارة."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_de": "Der Schlüssel",
+      "title_ar": "الساروت (المفتاح)",
+      "paragraphs": [
+        {
+          "de": "Am Donnerstag klingelt ihr Handy. Herr Bauer sagt: „Frau Salma, wir haben uns für Sie entschieden.“ Sie kann es zuerst nicht glauben und fragt: „Wirklich?“ Er lacht: „Wirklich. Ihre Unterlagen waren vollständig.“",
+          "ar": "الخميس رنّ التيليفون. السيد باور قال: «أ السيدة سلمى، اخترناك نتيا.» ما قدراتش تصدّق وسولات: «بصح؟» ضحك: «بصح. ملفك كان كامل.»"
+        },
+        {
+          "de": "Eine Woche später sitzt sie in einem kleinen Büro und liest den Vertrag. Sie liest langsam, Zeile für Zeile. Bei „Nebenkosten“ fragt sie nach: „Was ist darin enthalten?“ Der Vermieter erklärt es ihr ruhig.",
+          "ar": "سيمانة من بعد قعدات فمكتب صغير وقرات العقد. قرات بشوية، سطر بسطر. فكلمة «Nebenkosten» سولات: «شنو داخل فيها؟» شرح ليها المالك بهدوء."
+        },
+        {
+          "de": "Sie unterschreibt, überweist die Kaution und bekommt zwei Schlüssel. Der erste Schlüssel ist für die Haustür, der zweite für ihre Wohnung. Sie hält sie in der Hand und schaut sie lange an.",
+          "ar": "وقّعات، صيفطات الضمانة، وخدات جوج سواري. الأول لباب العمارة، والثاني لدارها. قبضاتهم ف يدها وشافت فيهم مزيان."
+        },
+        {
+          "de": "Am Abend kauft sie eine Matratze, eine Lampe und eine Tasse. Es ist nicht viel, aber es ist ihr Zimmer. Sie schickt ihrer Mutter ein Foto und schreibt: „Ich habe ein Zuhause.“",
+          "ar": "بالليل شرات ماتلا، لمبة، وكاس. ماشي بزاف، ولكن هادا البيت ديالها. صيفطات لمو تصويرة وكتبات: «عندي دار.»"
+        }
+      ],
+      "vocab": [
+        {
+          "de": "klingeln",
+          "ar": "يرن"
+        },
+        {
+          "de": "sich entscheiden für",
+          "ar": "يختار"
+        },
+        {
+          "de": "die Unterlagen",
+          "ar": "الوثائق / الملف"
+        },
+        {
+          "de": "vollständig",
+          "ar": "كامل"
+        },
+        {
+          "de": "der Vertrag",
+          "ar": "العقد"
+        },
+        {
+          "de": "die Nebenkosten",
+          "ar": "المصاريف الإضافية"
+        },
+        {
+          "de": "enthalten sein",
+          "ar": "يكون داخل فيه"
+        },
+        {
+          "de": "unterschreiben",
+          "ar": "يوقّع"
+        },
+        {
+          "de": "überweisen",
+          "ar": "يصيفط بالبنك"
+        },
+        {
+          "de": "der Schlüssel",
+          "ar": "الساروت"
+        }
+      ],
+      "grammar": {
+        "title_ar": "السؤال بـ «Was ist darin enthalten?»",
+        "body_ar": "فالعقود كتلقى كلمات بحال enthalten (داخل فيه)، inklusive (شامل)، zuzüglich (زيد). سول دايماً: «Was ist in der Miete enthalten?» — هاد السؤال كيوفّر عليك مفاجآت.",
+        "examples": [
+          {
+            "de": "Sind die Nebenkosten in der Miete enthalten?",
+            "ar": "واش المصاريف الإضافية داخلة فالكرا؟"
+          },
+          {
+            "de": "Die Heizung ist inklusive.",
+            "ar": "التسخين شامل."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Warum bekommt Salma die Wohnung?",
+          "q_ar": "علاش خدات سلمى الدار؟",
+          "options": [
+            "Weil ihre Unterlagen vollständig waren.",
+            "Weil sie am meisten bezahlt.",
+            "Weil sie die Cousine des Vermieters ist."
+          ],
+          "answer": 0,
+          "why_ar": "قال ليها المالك بلي الملف كان كامل."
+        },
+        {
+          "q_de": "Was macht sie vor der Unterschrift?",
+          "q_ar": "شنو دارت قبل ما توقّع؟",
+          "options": [
+            "Sie liest den Vertrag langsam und stellt Fragen.",
+            "Sie unterschreibt sofort.",
+            "Sie ruft die Polizei."
+          ],
+          "answer": 0,
+          "why_ar": "قرات العقد سطر بسطر وسولات على Nebenkosten."
+        },
+        {
+          "q_de": "Was schreibt sie ihrer Mutter?",
+          "q_ar": "شنو كتبات لمو؟",
+          "options": [
+            "Ich habe ein Zuhause.",
+            "Ich komme zurück.",
+            "Die Wohnung ist zu teuer."
+          ],
+          "answer": 0,
+          "why_ar": "كتبات ليها: «عندي دار.»"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_de": "Die erste Nacht",
+      "title_ar": "أول ليلة",
+      "paragraphs": [
+        {
+          "de": "Am Umzugstag hilft ihr nur eine Kollegin. Sie tragen eine Matratze, zwei Taschen und eine Lampe die Treppe hinauf. Als die Kollegin geht, ist die Wohnung plötzlich sehr still.",
+          "ar": "نهار النقلة عاونتها غير وحدة من الكوليك. طلّعو ماتلا، جوج شنطات، ولمبة فالدرج. ملي مشات الكوليك، ولّات الدار هادية بزاف فجأة."
+        },
+        {
+          "de": "Salma sitzt auf dem Boden, weil es noch keinen Stuhl gibt. Sie isst Brot mit Käse und hört die Geräusche des Hauses: ein Fernseher, ein Hund, Schritte über ihr. Sie ist nicht mehr Gast. Sie wohnt hier.",
+          "ar": "قعدات سلمى فالأرض حيت مازال ما كاينش كرسي. كلات خبز مع فرماج وسمعات أصوات الدار: تلفازة، كلب، خطوات فوق منها. مابقاتش ضيفة. هي ساكنة هنا."
+        },
+        {
+          "de": "Am nächsten Morgen klopft es. Eine Frau mit grauen Haaren steht vor der Tür. „Ich bin Frau Hoffmann, ich wohne nebenan. Willkommen im Haus.“ Sie bringt einen kleinen Kuchen mit.",
+          "ar": "الصباح من بعد كاين شكون كيدق. وحدة شعرها رمادي واقفة فالباب. «أنا مدام هوفمان، ساكنة حداك. مرحبا فالدار.» جابت معاها كيك صغير."
+        },
+        {
+          "de": "Später geht Salma in ein Möbelhaus und kauft einen Tisch, zwei Stühle und ein Regal. Sie baut alles allein auf, mit einem Schraubenzieher und einem Video auf dem Handy. Am Abend sitzt sie an ihrem Tisch und trinkt Tee. Es ist ihr Tisch.",
+          "ar": "من بعد مشات سلمى لشي محل ديال الأثاث وشرات طاولة، جوج كراسي، ورف. ركّبت كلشي بوحدها، بمنشار صغير وفيديو فالتيليفون. بالليل قعدات على الطاولة ديالها وشربات أتاي. هادي الطاولة ديالها."
+        }
+      ],
+      "vocab": [
+        {
+          "de": "der Umzug",
+          "ar": "النقلة"
+        },
+        {
+          "de": "die Matratze",
+          "ar": "الماتلا"
+        },
+        {
+          "de": "die Treppe",
+          "ar": "الدرج"
+        },
+        {
+          "de": "das Geräusch",
+          "ar": "الصوت"
+        },
+        {
+          "de": "die Schritte",
+          "ar": "الخطوات"
+        },
+        {
+          "de": "nebenan",
+          "ar": "حدا / فالجنب"
+        },
+        {
+          "de": "klopfen",
+          "ar": "يدق (على الباب)"
+        },
+        {
+          "de": "das Möbelhaus",
+          "ar": "محل الأثاث"
+        },
+        {
+          "de": "aufbauen",
+          "ar": "يركّب"
+        },
+        {
+          "de": "der Schraubenzieher",
+          "ar": "المفك (منشار)"
+        }
+      ],
+      "grammar": {
+        "title_ar": "«weil es noch keinen Stuhl gibt» — es gibt + Akkusativ",
+        "body_ar": "«es gibt» كتعني «كاين». الاسم اللي موراها كيكون فالأكوساتيف: es gibt einen Tisch، es gibt keine Stühle. فالنفي: kein/keine.",
+        "examples": [
+          {
+            "de": "Es gibt noch keinen Stuhl.",
+            "ar": "مازال ما كاين حتى كرسي."
+          },
+          {
+            "de": "Es gibt einen kleinen Kuchen.",
+            "ar": "كاين كيك صغير."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "q_de": "Wer hilft Salma beim Umzug?",
+          "q_ar": "شكون عاون سلمى فالنقلة؟",
+          "options": [
+            "Eine Kollegin",
+            "Ihre Familie",
+            "Der Vermieter"
+          ],
+          "answer": 0,
+          "why_ar": "عاونتها وحدة من الكوليك."
+        },
+        {
+          "q_de": "Was bringt Frau Hoffmann?",
+          "q_ar": "شنو جابت مدام هوفمان؟",
+          "options": [
+            "Einen Kuchen",
+            "Einen Schlüssel",
+            "Einen Vertrag"
+          ],
+          "answer": 0,
+          "why_ar": "جابت كيك صغير."
+        },
+        {
+          "q_de": "Was kauft Salma im Möbelhaus?",
+          "q_ar": "شنو شرات سلمى فمحل الأثاث؟",
+          "options": [
+            "Einen Tisch, zwei Stühle und ein Regal",
+            "Ein Bett und einen Schrank",
+            "Nur eine Lampe"
+          ],
+          "answer": 0,
+          "why_ar": "طاولة، جوج كراسي، ورف."
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "q_de": "Wie lange sucht Salma schon ein Zimmer?",
+      "q_ar": "شحال وهي كتقلّب سلمى على بيت؟",
+      "options": [
+        "Drei Monate",
+        "Drei Jahre",
+        "Drei Tage"
+      ],
+      "answer": 0,
+      "why_ar": "ساكنة عند صاحبتها من ثلاثة أشهر وهي كتقلّب."
+    },
+    {
+      "q_de": "Was bedeutet „Kaution“?",
+      "q_ar": "شنو كتعني «Kaution»؟",
+      "options": [
+        "Die Miete",
+        "Die Sicherheitszahlung",
+        "Die Rechnung"
+      ],
+      "answer": 1,
+      "why_ar": "هي الضمانة اللي كترجع ليك فالأخير."
+    },
+    {
+      "q_de": "Warum ist die billige Anzeige gefährlich?",
+      "q_ar": "علاش الإعلان الرخيص خطير؟",
+      "options": [
+        "Weil es ein Betrug ist.",
+        "Weil die Wohnung alt ist.",
+        "Weil sie zu weit weg ist."
+      ],
+      "answer": 0,
+      "why_ar": "كان نصب: باغي فلوس قبل الزيارة."
+    },
+    {
+      "q_de": "Was braucht man in Deutschland oft für eine Wohnung?",
+      "q_ar": "شنو كيطلبوه بزاف فألمانيا على الدار؟",
+      "options": [
+        "Schufa, Einkommensnachweis, Kaution",
+        "Nur einen Ausweis",
+        "Nichts"
+      ],
+      "answer": 0,
+      "why_ar": "Schufa، إثبات المدخول، والضمانة."
+    },
+    {
+      "q_de": "Ergänze: Sie sucht ein Zimmer, ___ ruhig ist.",
+      "q_ar": "كمّل: كتقلّب على بيت ___ هادي.",
+      "options": [
+        "das",
+        "den",
+        "dem"
+      ],
+      "answer": 0,
+      "why_ar": "Zimmer محايد، والفاعل هنا: das."
+    },
+    {
+      "q_de": "Ergänze: ___ sie die Wohnung gesehen hat, schickt sie kein Geld.",
+      "q_ar": "كمّل: ___ شافت الدار، ما تصيفطش فلوس.",
+      "options": [
+        "Bevor",
+        "Nachdem",
+        "Weil"
+      ],
+      "answer": 0,
+      "why_ar": "المعنى: قبل ما تشوف الدار."
+    },
+    {
+      "q_de": "Welches Wort passt? Sie ___ den Vertrag Zeile für Zeile.",
+      "q_ar": "أشمن كلمة كتمشي؟ هي ___ العقد سطر بسطر.",
+      "options": [
+        "liest",
+        "schreibt",
+        "verliert"
+      ],
+      "answer": 0,
+      "why_ar": "«lesen» = يقرا."
+    },
+    {
+      "q_de": "Was ist die Lehre der Geschichte?",
+      "q_ar": "شنو الدرس من القصة؟",
+      "options": [
+        "Geduld und Vorsicht bringen dich ans Ziel.",
+        "Billige Wohnungen sind immer gut.",
+        "Man soll nie Fragen stellen."
+      ],
+      "answer": 0,
+      "why_ar": "الصبر والحذر هوما اللي وصّلوها."
+    }
+  ]
+}
