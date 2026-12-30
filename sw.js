@@ -1,4 +1,4 @@
-const CACHE = 'hikayat-v1';
+const CACHE = 'hikayat-v2';
 const CORE = ['./', 'index.html', 'assets/css/style.css', 'assets/js/app.js', 'assets/fonts/fonts.css', 'data/stories.json'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
